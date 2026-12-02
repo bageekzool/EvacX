@@ -1,0 +1,90 @@
+{
+    "network_type": "synthetic_grid",
+    "mapper": {
+        "cached_nodes": 100,
+        "cached_edges": 360,
+        "distance_method": "Haversine",
+        "edge_representation": "endpoint_midpoint",
+        "risk_aggregation": "maximum"
+    },
+    "scenarios": [
+        {
+            "nodes": 100,
+            "total_edges": 360,
+            "affected_edges": 8,
+            "unaffected_edges": 352,
+            "closed_edges": 0,
+            "feasible_edges": 360,
+            "infeasible_edges": 0,
+            "affected_percent": 2.2222222222222223,
+            "minimum_risk": 0.0,
+            "maximum_risk": 0.4440245830988676,
+            "mean_risk": 0.009867212938557768,
+            "total_network_cost": 162.49084104027565,
+            "radius_m": 100
+        },
+        {
+            "nodes": 100,
+            "total_edges": 360,
+            "affected_edges": 32,
+            "unaffected_edges": 328,
+            "closed_edges": 0,
+            "feasible_edges": 360,
+            "infeasible_edges": 0,
+            "affected_percent": 8.88888888888889,
+            "minimum_risk": 0.0,
+            "maximum_risk": 0.7220122915494338,
+            "mean_risk": 0.03655222970100431,
+            "total_network_cost": 168.90008520399124,
+            "radius_m": 200
+        },
+        {
+            "nodes": 100,
+            "total_edges": 360,
+            "affected_edges": 104,
+            "unaffected_edges": 256,
+            "closed_edges": 0,
+            "feasible_edges": 352,
+            "infeasible_edges": 8,
+            "affected_percent": 28.88888888888889,
+            "minimum_risk": 0.0,
+            "maximum_risk": 0.8146748610329558,
+            "mean_risk": 0.08420847705258647,
+            "total_network_cost": 180.34622847980697,
+            "radius_m": 300
+        },
+        {
+            "nodes": 100,
+            "total_edges": 360,
+            "affected_edges": 160,
+            "unaffected_edges": 200,
+            "closed_edges": 0,
+            "feasible_edges": 352,
+            "infeasible_edges": 8,
+            "affected_percent": 44.44444444444444,
+            "minimum_risk": 0.0,
+            "maximum_risk": 0.8610061457747169,
+            "mean_risk": 0.15074128493386404,
+            "total_network_cost": 196.32617011990897,
+            "radius_m": 400
+        },
+        {
+            "nodes": 100,
+            "total_edges": 360,
+            "affected_edges": 240,
+            "unaffected_edges": 120,
+            "closed_edges": 0,
+            "feasible_edges": 352,
+            "infeasible_edges": 8,
+            "affected_percent": 66.66666666666667,
+            "minimum_risk": 0.0,
+            "maximum_risk": 0.8888049166197736,
+            "mean_risk": 0.2352156123704198,
+            "total_network_cost": 216.6153306905989,
+            "radius_m": 500
+        }
+    ],
+    "baseline_preserved": true,
+    "monotonicity_checks_passed": true,
+    "demonstration_passed": true
+}

@@ -341,4 +341,4 @@ Birinci hafta sonunda projenin temel veri altyapısı, matematiksel optimizasyon
 
 Bu çalışmalar sonucunda mevcut statik rota optimizasyonu motorunun, zamanla değişen sentetik riskler ve yol kullanılabilirliği koşulları altında çalışabilen dinamik bir optimizasyon sistemine dönüştürülmesi hedeflenmektedir.
 
-**Not:** Geliştirilen sistem akademik araştırma ve simülasyon amaçlıdır. Gerçek afet koşullarında acil durum navigasyonu veya tahliye yönlendirmesi amacıyla kullanılmak üzere doğrulanmamıştır.
+**Not:** Geliştirilen sistem akademik araştırma ve simülasyon amaçlıdır. Gerçek afet koşullarında acil durum navigasyonu veya tahliye yönlendirmesi amacıyla kullanılmak üzere doğrulanmamıştır.New-Item -ItemType Directory -Force .\docs\week1_results

@@ -1,0 +1,6 @@
+{
+    "distance_weight": 0.4,
+    "risk_weight": 0.6,
+    "distance_reference_m": 100.0,
+    "maximum_edge_risk": 0.8
+}

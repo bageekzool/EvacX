@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "simulation_only": true,
+    "hazard_type": "synthetic_fire",
+    "scenarios": [
+        {
+            "scenario_id": "fire_increasing_v1",
+            "name": "Increasing synthetic risk",
+            "description": "Monotonically increasing test profile",
+            "intensities": [
+                0.0,
+                0.2,
+                0.4,
+                0.6,
+                0.8,
+                0.9,
+                1.0
+            ]
+        },
+        {
+            "scenario_id": "fire_recovery_v1",
+            "name": "Increasing and decreasing synthetic risk",
+            "description": "Recovery test profile",
+            "intensities": [
+                0.1,
+                0.4,
+                0.7,
+                1.0,
+                0.6,
+                0.3,
+                0.0
+            ]
+        },
+        {
+            "scenario_id": "fire_fluctuating_v1",
+            "name": "Fluctuating synthetic risk",
+            "description": "Non-monotonic test profile",
+            "intensities": [
+                0.2,
+                0.8,
+                0.3,
+                1.0,
+                0.5,
+                0.9,
+                0.1
+            ]
+        }
+    ]
+}

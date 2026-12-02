@@ -1,0 +1,50 @@
+{
+    "network_type": "synthetic_grid",
+    "network_nodes": 100,
+    "network_edges": 360,
+    "scenario_count": 3,
+    "total_snapshots": 21,
+    "pairs_per_snapshot": 10,
+    "optimization_cases": 210,
+    "measured_searches": 630,
+    "maximum_objective_error": 0.0,
+    "constraint_violations": 0,
+    "feasibility_transitions": {
+        "newly_infeasible": 24,
+        "newly_feasible": 16
+    },
+    "algorithms": {
+        "A* Cached": {
+            "searches": 210,
+            "found": 210,
+            "not_found": 0,
+            "mean_runtime_ms": 1.3544009517534592,
+            "mean_expanded_nodes": 16.87142857142857,
+            "mean_examined_edges": 60.1,
+            "route_changes": 15
+        },
+        "A* Original": {
+            "searches": 210,
+            "found": 210,
+            "not_found": 0,
+            "mean_runtime_ms": 2.044509047950019,
+            "mean_expanded_nodes": 16.87142857142857,
+            "mean_examined_edges": 60.1,
+            "route_changes": 15
+        },
+        "Dijkstra": {
+            "searches": 210,
+            "found": 210,
+            "not_found": 0,
+            "mean_runtime_ms": 1.0036199989761891,
+            "mean_expanded_nodes": 54.72857142857143,
+            "mean_examined_edges": 197.24761904761905,
+            "route_changes": 15
+        }
+    },
+    "all_reference_checks_passed": true,
+    "baseline_preserved": true,
+    "simulation_only": true,
+    "vehicle_movement_simulated": false,
+    "benchmark_passed": true
+}

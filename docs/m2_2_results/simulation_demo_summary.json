@@ -1,0 +1,37 @@
+{
+    "network_type": "synthetic_grid",
+    "scenario_count": 3,
+    "total_snapshots": 21,
+    "network_nodes": 100,
+    "network_edges": 360,
+    "baseline_preserved": true,
+    "topology_preserved": true,
+    "simulation_only": true,
+    "scenarios": [
+        {
+            "scenario_id": "fire_increasing_v1",
+            "number_of_steps": 7,
+            "maximum_affected_edges": 104,
+            "maximum_infeasible_edges": 8,
+            "maximum_mean_risk": 0.08420847705258647,
+            "mean_snapshot_runtime_ms": 8.532542860068913
+        },
+        {
+            "scenario_id": "fire_recovery_v1",
+            "number_of_steps": 7,
+            "maximum_affected_edges": 104,
+            "maximum_infeasible_edges": 8,
+            "maximum_mean_risk": 0.08420847705258647,
+            "mean_snapshot_runtime_ms": 7.582314287511898
+        },
+        {
+            "scenario_id": "fire_fluctuating_v1",
+            "number_of_steps": 7,
+            "maximum_affected_edges": 104,
+            "maximum_infeasible_edges": 8,
+            "maximum_mean_risk": 0.08420847705258647,
+            "mean_snapshot_runtime_ms": 6.87115714286587
+        }
+    ],
+    "simulation_passed": true
+}

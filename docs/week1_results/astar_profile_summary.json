@@ -1,0 +1,11 @@
+{
+    "cases": 30,
+    "repetitions": 5,
+    "seed": 42,
+    "mean_astar_total_ms": 9.74305999892143,
+    "mean_heuristic_initialization_ms": 7.090666666529917,
+    "mean_astar_remaining_ms": 2.6103099997271784,
+    "mean_dijkstra_total_ms": 4.808523336153788,
+    "mean_initialization_share_percent": 73.27728538690556,
+    "all_objective_checks_passed": true
+}

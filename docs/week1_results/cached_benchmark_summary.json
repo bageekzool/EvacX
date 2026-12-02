@@ -1,0 +1,34 @@
+{
+    "cases": 100,
+    "repetitions": 5,
+    "measured_searches": 1500,
+    "preprocessing_ms": 5.443600006401539,
+    "all_routes_valid": true,
+    "all_objective_checks_passed": true,
+    "constraint_violations": 0,
+    "dijkstra": {
+        "mean_runtime_ms": 3.6796670003968757,
+        "median_runtime_ms": 3.741400003491435,
+        "mean_expanded_nodes": 371.42,
+        "mean_examined_edges": 1020.87
+    },
+    "astar_original": {
+        "mean_runtime_ms": 7.6777439983561635,
+        "median_runtime_ms": 7.461200002580881,
+        "mean_expanded_nodes": 95.06,
+        "mean_examined_edges": 258.86
+    },
+    "astar_cached": {
+        "mean_runtime_ms": 4.912832999834791,
+        "median_runtime_ms": 4.675249998399522,
+        "mean_expanded_nodes": 95.06,
+        "mean_examined_edges": 258.86
+    },
+    "original_to_cached_speedup": 1.5627936057696956,
+    "runtime_reduction_percent": 36.012023832956025,
+    "cached_faster_than_original_cases": 100,
+    "cached_faster_than_dijkstra_cases": 15,
+    "cached_mean_runtime_with_preprocessing": 4.967268999898806,
+    "maximum_objective_difference": 0.0,
+    "benchmark_passed": true
+}

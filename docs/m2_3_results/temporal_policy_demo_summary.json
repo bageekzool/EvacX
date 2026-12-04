@@ -1,0 +1,42 @@
+{
+    "experiment_type": "abstract_temporal_optimization",
+    "simulation_only": true,
+    "total_frames": 7,
+    "solutions_per_frame": 3,
+    "threshold": 0.05,
+    "total_policy_records": 14,
+    "policies": {
+        "always_best": {
+            "policy": "always_best",
+            "total_steps": 7,
+            "transitions": 6,
+            "solution_changes": 4,
+            "change_rate_percent": 66.66666666666667,
+            "total_selected_cost": 63.4,
+            "total_optimal_cost": 63.4,
+            "total_objective_gap": 0.0,
+            "mean_objective_gap": 0.0,
+            "maximum_objective_gap": 0.0,
+            "relative_total_gap_percent": 0.0
+        },
+        "threshold_based": {
+            "policy": "threshold_based",
+            "total_steps": 7,
+            "transitions": 6,
+            "solution_changes": 3,
+            "change_rate_percent": 50.0,
+            "total_selected_cost": 63.8,
+            "total_optimal_cost": 63.4,
+            "total_objective_gap": 0.40000000000000036,
+            "mean_objective_gap": 0.0571428571428572,
+            "maximum_objective_gap": 0.3000000000000007,
+            "relative_total_gap_percent": 0.6309148264984233
+        }
+    },
+    "comparison": {
+        "switch_reduction": 1,
+        "switch_reduction_percent": 25.0,
+        "additional_objective_cost": 0.3999999999999986,
+        "relative_total_gap_percent": 0.6309148264984233
+    }
+}

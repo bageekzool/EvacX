@@ -1,0 +1,15 @@
+step,policy,previous_solution,selected_solution,best_solution,selected_cost,optimal_cost,objective_gap,relative_gap,changed,reason
+0,always_best,,A,A,10.0,10.0,0.0,0.0,False,initial_selection
+1,always_best,A,B,B,9.7,9.7,0.0,0.0,True,better_candidate
+2,always_best,B,B,B,9.5,9.5,0.0,0.0,False,no_strict_improvement
+3,always_best,B,C,C,8.5,8.5,0.0,0.0,True,better_candidate
+4,always_best,C,C,C,8.9,8.9,0.0,0.0,False,no_strict_improvement
+5,always_best,C,B,B,8.8,8.8,0.0,0.0,True,better_candidate
+6,always_best,B,A,A,8.0,8.0,0.0,0.0,True,better_candidate
+0,threshold_based,,A,A,10.0,10.0,0.0,0.0,False,initial_selection
+1,threshold_based,A,A,B,10.0,9.7,0.3000000000000007,0.030927835051546466,False,below_threshold
+2,threshold_based,A,B,B,9.5,9.5,0.0,0.0,True,threshold_met
+3,threshold_based,B,C,C,8.5,8.5,0.0,0.0,True,threshold_met
+4,threshold_based,C,C,C,8.9,8.9,0.0,0.0,False,no_strict_improvement
+5,threshold_based,C,C,B,8.9,8.8,0.09999999999999964,0.011363636363636322,False,below_threshold
+6,threshold_based,C,A,A,8.0,8.0,0.0,0.0,True,threshold_met

@@ -1,0 +1,4 @@
+algorithm,searches,reachable,unreachable,mean_runtime_ms,median_runtime_ms,mean_expanded_nodes,mean_examined_edges,validation_failures
+Dijkstra,200,180,20,0.10098600119818002,0.09390000195708126,14.605,62.01,0
+A* Original,200,180,20,0.2925400006643031,0.2788499987218529,13.755,57.94,0
+A* Cached,200,180,20,0.21165050013223663,0.19789999350905418,13.755,57.94,0

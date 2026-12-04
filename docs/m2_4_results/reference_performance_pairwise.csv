@@ -1,0 +1,1801 @@
+case_id,graph_id,pattern,found,baseline,candidate,metric,baseline_value,candidate_value,reduction_percent,outcome
+1,1,connected,True,Dijkstra,A* Original,runtime_ms,0.11970000923611224,0.26440000510774553,-120.8855344248201,loss
+1,1,connected,True,Dijkstra,A* Original,expanded_nodes,15.0,13.0,13.333333333333334,win
+1,1,connected,True,Dijkstra,A* Original,examined_edges,55.0,48.0,12.727272727272727,win
+1,1,connected,True,Dijkstra,A* Cached,runtime_ms,0.11970000923611224,0.19150000298395753,-59.983281710711836,loss
+1,1,connected,True,Dijkstra,A* Cached,expanded_nodes,15.0,13.0,13.333333333333334,win
+1,1,connected,True,Dijkstra,A* Cached,examined_edges,55.0,48.0,12.727272727272727,win
+1,1,connected,True,A* Original,A* Cached,runtime_ms,0.26440000510774553,0.19150000298395753,27.571861087552005,win
+1,1,connected,True,A* Original,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+1,1,connected,True,A* Original,A* Cached,examined_edges,48.0,48.0,0.0,tie
+2,1,connected,True,Dijkstra,A* Original,runtime_ms,0.12700000661425292,0.32980000833049417,-159.68503240493646,loss
+2,1,connected,True,Dijkstra,A* Original,expanded_nodes,27.0,27.0,0.0,tie
+2,1,connected,True,Dijkstra,A* Original,examined_edges,103.0,103.0,0.0,tie
+2,1,connected,True,Dijkstra,A* Cached,runtime_ms,0.12700000661425292,0.22830002126283944,-79.76378690772276,loss
+2,1,connected,True,Dijkstra,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+2,1,connected,True,Dijkstra,A* Cached,examined_edges,103.0,103.0,0.0,tie
+2,1,connected,True,A* Original,A* Cached,runtime_ms,0.32980000833049417,0.22830002126283944,30.77622331832724,win
+2,1,connected,True,A* Original,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+2,1,connected,True,A* Original,A* Cached,examined_edges,103.0,103.0,0.0,tie
+3,1,connected,True,Dijkstra,A* Original,runtime_ms,0.04650000482797623,0.19230000907555223,-313.54836367642054,loss
+3,1,connected,True,Dijkstra,A* Original,expanded_nodes,4.0,3.0,25.0,win
+3,1,connected,True,Dijkstra,A* Original,examined_edges,10.0,7.0,30.0,win
+3,1,connected,True,Dijkstra,A* Cached,runtime_ms,0.04650000482797623,0.12670000432990491,-172.47309930100744,loss
+3,1,connected,True,Dijkstra,A* Cached,expanded_nodes,4.0,3.0,25.0,win
+3,1,connected,True,Dijkstra,A* Cached,examined_edges,10.0,7.0,30.0,win
+3,1,connected,True,A* Original,A* Cached,runtime_ms,0.19230000907555223,0.12670000432990491,34.11336539244463,win
+3,1,connected,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+3,1,connected,True,A* Original,A* Cached,examined_edges,7.0,7.0,0.0,tie
+4,1,connected,True,Dijkstra,A* Original,runtime_ms,0.07520001963712275,0.23159998818300664,-207.97862726710846,loss
+4,1,connected,True,Dijkstra,A* Original,expanded_nodes,12.0,10.0,16.666666666666668,win
+4,1,connected,True,Dijkstra,A* Original,examined_edges,44.0,34.0,22.727272727272727,win
+4,1,connected,True,Dijkstra,A* Cached,runtime_ms,0.07520001963712275,0.15730000450275838,-109.17548328020209,loss
+4,1,connected,True,Dijkstra,A* Cached,expanded_nodes,12.0,10.0,16.666666666666668,win
+4,1,connected,True,Dijkstra,A* Cached,examined_edges,44.0,34.0,22.727272727272727,win
+4,1,connected,True,A* Original,A* Cached,runtime_ms,0.23159998818300664,0.15730000450275838,32.08116902904917,win
+4,1,connected,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+4,1,connected,True,A* Original,A* Cached,examined_edges,34.0,34.0,0.0,tie
+5,1,connected,True,Dijkstra,A* Original,runtime_ms,0.04680000711232424,0.20020001102238894,-327.77773631933616,loss
+5,1,connected,True,Dijkstra,A* Original,expanded_nodes,4.0,4.0,0.0,tie
+5,1,connected,True,Dijkstra,A* Original,examined_edges,12.0,12.0,0.0,tie
+5,1,connected,True,Dijkstra,A* Cached,runtime_ms,0.04680000711232424,0.12969999806955457,-177.13670589464414,loss
+5,1,connected,True,Dijkstra,A* Cached,expanded_nodes,4.0,4.0,0.0,tie
+5,1,connected,True,Dijkstra,A* Cached,examined_edges,12.0,12.0,0.0,tie
+5,1,connected,True,A* Original,A* Cached,runtime_ms,0.20020001102238894,0.12969999806955457,35.21478974591572,win
+5,1,connected,True,A* Original,A* Cached,expanded_nodes,4.0,4.0,0.0,tie
+5,1,connected,True,A* Original,A* Cached,examined_edges,12.0,12.0,0.0,tie
+6,2,connected,True,Dijkstra,A* Original,runtime_ms,0.12019998393952847,0.5124000017531216,-326.28957588788484,loss
+6,2,connected,True,Dijkstra,A* Original,expanded_nodes,22.0,20.0,9.090909090909092,win
+6,2,connected,True,Dijkstra,A* Original,examined_edges,88.0,78.0,11.363636363636363,win
+6,2,connected,True,Dijkstra,A* Cached,runtime_ms,0.12019998393952847,0.3311999898869544,-175.54079379376472,loss
+6,2,connected,True,Dijkstra,A* Cached,expanded_nodes,22.0,20.0,9.090909090909092,win
+6,2,connected,True,Dijkstra,A* Cached,examined_edges,88.0,78.0,11.363636363636363,win
+6,2,connected,True,A* Original,A* Cached,runtime_ms,0.5124000017531216,0.3311999898869544,35.362999852890475,win
+6,2,connected,True,A* Original,A* Cached,expanded_nodes,20.0,20.0,0.0,tie
+6,2,connected,True,A* Original,A* Cached,examined_edges,78.0,78.0,0.0,tie
+7,2,connected,True,Dijkstra,A* Original,runtime_ms,0.1204000145662576,0.3428999916650355,-184.8006230732916,loss
+7,2,connected,True,Dijkstra,A* Original,expanded_nodes,25.0,23.0,8.0,win
+7,2,connected,True,Dijkstra,A* Original,examined_edges,93.0,88.0,5.376344086021505,win
+7,2,connected,True,Dijkstra,A* Cached,runtime_ms,0.1204000145662576,0.21669999114237726,-79.98335957270554,loss
+7,2,connected,True,Dijkstra,A* Cached,expanded_nodes,25.0,23.0,8.0,win
+7,2,connected,True,Dijkstra,A* Cached,examined_edges,93.0,88.0,5.376344086021505,win
+7,2,connected,True,A* Original,A* Cached,runtime_ms,0.3428999916650355,0.21669999114237726,36.8037339137464,win
+7,2,connected,True,A* Original,A* Cached,expanded_nodes,23.0,23.0,0.0,tie
+7,2,connected,True,A* Original,A* Cached,examined_edges,88.0,88.0,0.0,tie
+8,2,connected,True,Dijkstra,A* Original,runtime_ms,0.12519999290816486,0.31870001112110913,-154.55273895652533,loss
+8,2,connected,True,Dijkstra,A* Original,expanded_nodes,23.0,22.0,4.3478260869565215,win
+8,2,connected,True,Dijkstra,A* Original,examined_edges,95.0,92.0,3.1578947368421053,win
+8,2,connected,True,Dijkstra,A* Cached,runtime_ms,0.12519999290816486,0.32270001247525215,-157.74762839799445,loss
+8,2,connected,True,Dijkstra,A* Cached,expanded_nodes,23.0,22.0,4.3478260869565215,win
+8,2,connected,True,Dijkstra,A* Cached,examined_edges,95.0,92.0,3.1578947368421053,win
+8,2,connected,True,A* Original,A* Cached,runtime_ms,0.31870001112110913,0.32270001247525215,-1.2550992201324347,loss
+8,2,connected,True,A* Original,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+8,2,connected,True,A* Original,A* Cached,examined_edges,92.0,92.0,0.0,tie
+9,2,connected,True,Dijkstra,A* Original,runtime_ms,0.05600001895800233,0.20149999181739986,-259.8212921472695,loss
+9,2,connected,True,Dijkstra,A* Original,expanded_nodes,5.0,5.0,0.0,tie
+9,2,connected,True,Dijkstra,A* Original,examined_edges,20.0,20.0,0.0,tie
+9,2,connected,True,Dijkstra,A* Cached,runtime_ms,0.05600001895800233,0.14059999375604093,-151.07133242487836,loss
+9,2,connected,True,Dijkstra,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+9,2,connected,True,Dijkstra,A* Cached,examined_edges,20.0,20.0,0.0,tie
+9,2,connected,True,A* Original,A* Cached,runtime_ms,0.20149999181739986,0.14059999375604093,30.223325327252006,win
+9,2,connected,True,A* Original,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+9,2,connected,True,A* Original,A* Cached,examined_edges,20.0,20.0,0.0,tie
+10,2,connected,True,Dijkstra,A* Original,runtime_ms,0.11910000466741621,0.2793000021483749,-134.5088087345699,loss
+10,2,connected,True,Dijkstra,A* Original,expanded_nodes,26.0,22.0,15.384615384615385,win
+10,2,connected,True,Dijkstra,A* Original,examined_edges,103.0,92.0,10.679611650485437,win
+10,2,connected,True,Dijkstra,A* Cached,runtime_ms,0.11910000466741621,0.2077000099234283,-74.39126933993444,loss
+10,2,connected,True,Dijkstra,A* Cached,expanded_nodes,26.0,22.0,15.384615384615385,win
+10,2,connected,True,Dijkstra,A* Cached,examined_edges,103.0,92.0,10.679611650485437,win
+10,2,connected,True,A* Original,A* Cached,runtime_ms,0.2793000021483749,0.2077000099234283,25.635514383888168,win
+10,2,connected,True,A* Original,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+10,2,connected,True,A* Original,A* Cached,examined_edges,92.0,92.0,0.0,tie
+11,3,connected,True,Dijkstra,A* Original,runtime_ms,0.09119999594986439,0.26729999808594584,-193.09211618045396,loss
+11,3,connected,True,Dijkstra,A* Original,expanded_nodes,17.0,15.0,11.764705882352942,win
+11,3,connected,True,Dijkstra,A* Original,examined_edges,66.0,58.0,12.121212121212121,win
+11,3,connected,True,Dijkstra,A* Cached,runtime_ms,0.09119999594986439,0.31560001662001014,-246.0526651706276,loss
+11,3,connected,True,Dijkstra,A* Cached,expanded_nodes,17.0,15.0,11.764705882352942,win
+11,3,connected,True,Dijkstra,A* Cached,examined_edges,66.0,58.0,12.121212121212121,win
+11,3,connected,True,A* Original,A* Cached,runtime_ms,0.26729999808594584,0.31560001662001014,-18.069591799448585,loss
+11,3,connected,True,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+11,3,connected,True,A* Original,A* Cached,examined_edges,58.0,58.0,0.0,tie
+12,3,connected,True,Dijkstra,A* Original,runtime_ms,0.11889997404068708,0.28799998108297586,-142.22039021171145,loss
+12,3,connected,True,Dijkstra,A* Original,expanded_nodes,25.0,24.0,4.0,win
+12,3,connected,True,Dijkstra,A* Original,examined_edges,99.0,95.0,4.040404040404041,win
+12,3,connected,True,Dijkstra,A* Cached,runtime_ms,0.11889997404068708,0.21960001322440803,-84.69307079012633,loss
+12,3,connected,True,Dijkstra,A* Cached,expanded_nodes,25.0,24.0,4.0,win
+12,3,connected,True,Dijkstra,A* Cached,examined_edges,99.0,95.0,4.040404040404041,win
+12,3,connected,True,A* Original,A* Cached,runtime_ms,0.28799998108297586,0.21960001322440803,23.749990399777516,win
+12,3,connected,True,A* Original,A* Cached,expanded_nodes,24.0,24.0,0.0,tie
+12,3,connected,True,A* Original,A* Cached,examined_edges,95.0,95.0,0.0,tie
+13,3,connected,True,Dijkstra,A* Original,runtime_ms,0.10480001219548285,0.2597999991849065,-147.9007337330296,loss
+13,3,connected,True,Dijkstra,A* Original,expanded_nodes,21.0,18.0,14.285714285714286,win
+13,3,connected,True,Dijkstra,A* Original,examined_edges,81.0,70.0,13.580246913580247,win
+13,3,connected,True,Dijkstra,A* Cached,runtime_ms,0.10480001219548285,0.19449999672360718,-85.59157832997909,loss
+13,3,connected,True,Dijkstra,A* Cached,expanded_nodes,21.0,18.0,14.285714285714286,win
+13,3,connected,True,Dijkstra,A* Cached,examined_edges,81.0,70.0,13.580246913580247,win
+13,3,connected,True,A* Original,A* Cached,runtime_ms,0.2597999991849065,0.19449999672360718,25.13472004086635,win
+13,3,connected,True,A* Original,A* Cached,expanded_nodes,18.0,18.0,0.0,tie
+13,3,connected,True,A* Original,A* Cached,examined_edges,70.0,70.0,0.0,tie
+14,3,connected,True,Dijkstra,A* Original,runtime_ms,0.1252999936696142,0.2886999864131212,-130.40702394156006,loss
+14,3,connected,True,Dijkstra,A* Original,expanded_nodes,28.0,26.0,7.142857142857143,win
+14,3,connected,True,Dijkstra,A* Original,examined_edges,110.0,101.0,8.181818181818182,win
+14,3,connected,True,Dijkstra,A* Cached,runtime_ms,0.1252999936696142,0.22109999554231763,-76.45650974676414,loss
+14,3,connected,True,Dijkstra,A* Cached,expanded_nodes,28.0,26.0,7.142857142857143,win
+14,3,connected,True,Dijkstra,A* Cached,examined_edges,110.0,101.0,8.181818181818182,win
+14,3,connected,True,A* Original,A* Cached,runtime_ms,0.2886999864131212,0.22109999554231763,23.415307950195047,win
+14,3,connected,True,A* Original,A* Cached,expanded_nodes,26.0,26.0,0.0,tie
+14,3,connected,True,A* Original,A* Cached,examined_edges,101.0,101.0,0.0,tie
+15,3,connected,True,Dijkstra,A* Original,runtime_ms,0.0371999922208488,0.18050000653602183,-385.21517280011767,loss
+15,3,connected,True,Dijkstra,A* Original,expanded_nodes,2.0,2.0,0.0,tie
+15,3,connected,True,Dijkstra,A* Original,examined_edges,2.0,2.0,0.0,tie
+15,3,connected,True,Dijkstra,A* Cached,runtime_ms,0.0371999922208488,0.11230001109652221,-201.88181338807775,loss
+15,3,connected,True,Dijkstra,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+15,3,connected,True,Dijkstra,A* Cached,examined_edges,2.0,2.0,0.0,tie
+15,3,connected,True,A* Original,A* Cached,runtime_ms,0.18050000653602183,0.11230001109652221,37.783929623231984,win
+15,3,connected,True,A* Original,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+15,3,connected,True,A* Original,A* Cached,examined_edges,2.0,2.0,0.0,tie
+16,4,connected,True,Dijkstra,A* Original,runtime_ms,0.11260001338087022,0.28229999588802457,-150.7104461285836,loss
+16,4,connected,True,Dijkstra,A* Original,expanded_nodes,21.0,19.0,9.523809523809524,win
+16,4,connected,True,Dijkstra,A* Original,examined_edges,77.0,68.0,11.688311688311689,win
+16,4,connected,True,Dijkstra,A* Cached,runtime_ms,0.11260001338087022,0.2641000028233975,-134.54704390671577,loss
+16,4,connected,True,Dijkstra,A* Cached,expanded_nodes,21.0,19.0,9.523809523809524,win
+16,4,connected,True,Dijkstra,A* Cached,examined_edges,77.0,68.0,11.688311688311689,win
+16,4,connected,True,A* Original,A* Cached,runtime_ms,0.28229999588802457,0.2641000028233975,6.447039790906038,win
+16,4,connected,True,A* Original,A* Cached,expanded_nodes,19.0,19.0,0.0,tie
+16,4,connected,True,A* Original,A* Cached,examined_edges,68.0,68.0,0.0,tie
+17,4,connected,True,Dijkstra,A* Original,runtime_ms,0.38610000046901405,0.2859999949578196,25.925927321833264,win
+17,4,connected,True,Dijkstra,A* Original,expanded_nodes,17.0,16.0,5.882352941176471,win
+17,4,connected,True,Dijkstra,A* Original,examined_edges,58.0,55.0,5.172413793103448,win
+17,4,connected,True,Dijkstra,A* Cached,runtime_ms,0.38610000046901405,0.25140002253465354,34.887329129949244,win
+17,4,connected,True,Dijkstra,A* Cached,expanded_nodes,17.0,16.0,5.882352941176471,win
+17,4,connected,True,Dijkstra,A* Cached,examined_edges,58.0,55.0,5.172413793103448,win
+17,4,connected,True,A* Original,A* Cached,runtime_ms,0.2859999949578196,0.25140002253465354,12.097892668938325,win
+17,4,connected,True,A* Original,A* Cached,expanded_nodes,16.0,16.0,0.0,tie
+17,4,connected,True,A* Original,A* Cached,examined_edges,55.0,55.0,0.0,tie
+18,4,connected,True,Dijkstra,A* Original,runtime_ms,0.042400002712383866,0.3420000139158219,-706.6037548057353,loss
+18,4,connected,True,Dijkstra,A* Original,expanded_nodes,2.0,2.0,0.0,tie
+18,4,connected,True,Dijkstra,A* Original,examined_edges,3.0,3.0,0.0,tie
+18,4,connected,True,Dijkstra,A* Cached,runtime_ms,0.042400002712383866,0.15539999003522098,-266.5093870143384,loss
+18,4,connected,True,Dijkstra,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+18,4,connected,True,Dijkstra,A* Cached,examined_edges,3.0,3.0,0.0,tie
+18,4,connected,True,A* Original,A* Cached,runtime_ms,0.3420000139158219,0.15539999003522098,54.5614082713253,win
+18,4,connected,True,A* Original,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+18,4,connected,True,A* Original,A* Cached,examined_edges,3.0,3.0,0.0,tie
+19,4,connected,True,Dijkstra,A* Original,runtime_ms,0.375000003259629,0.30059998971410096,19.84000343968468,win
+19,4,connected,True,Dijkstra,A* Original,expanded_nodes,19.0,18.0,5.2631578947368425,win
+19,4,connected,True,Dijkstra,A* Original,examined_edges,69.0,66.0,4.3478260869565215,win
+19,4,connected,True,Dijkstra,A* Cached,runtime_ms,0.375000003259629,0.19359998987056315,48.373336483273214,win
+19,4,connected,True,Dijkstra,A* Cached,expanded_nodes,19.0,18.0,5.2631578947368425,win
+19,4,connected,True,Dijkstra,A* Cached,examined_edges,69.0,66.0,4.3478260869565215,win
+19,4,connected,True,A* Original,A* Cached,runtime_ms,0.30059998971410096,0.19359998987056315,35.595476881188496,win
+19,4,connected,True,A* Original,A* Cached,expanded_nodes,18.0,18.0,0.0,tie
+19,4,connected,True,A* Original,A* Cached,examined_edges,66.0,66.0,0.0,tie
+20,4,connected,True,Dijkstra,A* Original,runtime_ms,0.05959998816251755,0.21040000137872994,-253.02020665677006,loss
+20,4,connected,True,Dijkstra,A* Original,expanded_nodes,7.0,6.0,14.285714285714286,win
+20,4,connected,True,Dijkstra,A* Original,examined_edges,28.0,20.0,28.571428571428573,win
+20,4,connected,True,Dijkstra,A* Cached,runtime_ms,0.05959998816251755,0.1404999929945916,-135.73829010078913,loss
+20,4,connected,True,Dijkstra,A* Cached,expanded_nodes,7.0,6.0,14.285714285714286,win
+20,4,connected,True,Dijkstra,A* Cached,examined_edges,28.0,20.0,28.571428571428573,win
+20,4,connected,True,A* Original,A* Cached,runtime_ms,0.21040000137872994,0.1404999929945916,33.2224372272294,win
+20,4,connected,True,A* Original,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+20,4,connected,True,A* Original,A* Cached,examined_edges,20.0,20.0,0.0,tie
+21,5,connected,True,Dijkstra,A* Original,runtime_ms,0.11379999341443181,0.26980001712217927,-137.0826298202263,loss
+21,5,connected,True,Dijkstra,A* Original,expanded_nodes,24.0,20.0,16.666666666666668,win
+21,5,connected,True,Dijkstra,A* Original,examined_edges,92.0,78.0,15.217391304347826,win
+21,5,connected,True,Dijkstra,A* Cached,runtime_ms,0.11379999341443181,0.23330000112764537,-105.00880020091363,loss
+21,5,connected,True,Dijkstra,A* Cached,expanded_nodes,24.0,20.0,16.666666666666668,win
+21,5,connected,True,Dijkstra,A* Cached,examined_edges,92.0,78.0,15.217391304347826,win
+21,5,connected,True,A* Original,A* Cached,runtime_ms,0.26980001712217927,0.23330000112764537,13.528544728744334,win
+21,5,connected,True,A* Original,A* Cached,expanded_nodes,20.0,20.0,0.0,tie
+21,5,connected,True,A* Original,A* Cached,examined_edges,78.0,78.0,0.0,tie
+22,5,connected,True,Dijkstra,A* Original,runtime_ms,0.10550001752562821,0.26679999427869916,-152.89094782746147,loss
+22,5,connected,True,Dijkstra,A* Original,expanded_nodes,22.0,21.0,4.545454545454546,win
+22,5,connected,True,Dijkstra,A* Original,examined_edges,82.0,79.0,3.658536585365854,win
+22,5,connected,True,Dijkstra,A* Cached,runtime_ms,0.10550001752562821,0.20069998572580516,-90.23692169250194,loss
+22,5,connected,True,Dijkstra,A* Cached,expanded_nodes,22.0,21.0,4.545454545454546,win
+22,5,connected,True,Dijkstra,A* Cached,examined_edges,82.0,79.0,3.658536585365854,win
+22,5,connected,True,A* Original,A* Cached,runtime_ms,0.26679999427869916,0.20069998572580516,24.77511618079195,win
+22,5,connected,True,A* Original,A* Cached,expanded_nodes,21.0,21.0,0.0,tie
+22,5,connected,True,A* Original,A* Cached,examined_edges,79.0,79.0,0.0,tie
+23,5,connected,True,Dijkstra,A* Original,runtime_ms,0.11079999967478216,0.2691999834496528,-142.96027458465971,loss
+23,5,connected,True,Dijkstra,A* Original,expanded_nodes,23.0,19.0,17.391304347826086,win
+23,5,connected,True,Dijkstra,A* Original,examined_edges,89.0,68.0,23.59550561797753,win
+23,5,connected,True,Dijkstra,A* Cached,runtime_ms,0.11079999967478216,0.22489999537356198,-102.9783357704727,loss
+23,5,connected,True,Dijkstra,A* Cached,expanded_nodes,23.0,19.0,17.391304347826086,win
+23,5,connected,True,Dijkstra,A* Cached,examined_edges,89.0,68.0,23.59550561797753,win
+23,5,connected,True,A* Original,A* Cached,runtime_ms,0.2691999834496528,0.22489999537356198,16.456163001353243,win
+23,5,connected,True,A* Original,A* Cached,expanded_nodes,19.0,19.0,0.0,tie
+23,5,connected,True,A* Original,A* Cached,examined_edges,68.0,68.0,0.0,tie
+24,5,connected,True,Dijkstra,A* Original,runtime_ms,0.22620000527240336,0.31579998903907835,-39.61095564908295,loss
+24,5,connected,True,Dijkstra,A* Original,expanded_nodes,24.0,23.0,4.166666666666667,win
+24,5,connected,True,Dijkstra,A* Original,examined_edges,88.0,83.0,5.681818181818182,win
+24,5,connected,True,Dijkstra,A* Cached,runtime_ms,0.22620000527240336,0.2641999744810164,-16.799278657333026,loss
+24,5,connected,True,Dijkstra,A* Cached,expanded_nodes,24.0,23.0,4.166666666666667,win
+24,5,connected,True,Dijkstra,A* Cached,examined_edges,88.0,83.0,5.681818181818182,win
+24,5,connected,True,A* Original,A* Cached,runtime_ms,0.31579998903907835,0.2641999744810164,16.339460528504567,win
+24,5,connected,True,A* Original,A* Cached,expanded_nodes,23.0,23.0,0.0,tie
+24,5,connected,True,A* Original,A* Cached,examined_edges,83.0,83.0,0.0,tie
+25,5,connected,True,Dijkstra,A* Original,runtime_ms,0.10519998613744974,0.2874999772757292,-173.28898779520196,loss
+25,5,connected,True,Dijkstra,A* Original,expanded_nodes,17.0,15.0,11.764705882352942,win
+25,5,connected,True,Dijkstra,A* Original,examined_edges,69.0,61.0,11.594202898550725,win
+25,5,connected,True,Dijkstra,A* Cached,runtime_ms,0.10519998613744974,0.18569998792372644,-76.52092432892424,loss
+25,5,connected,True,Dijkstra,A* Cached,expanded_nodes,17.0,15.0,11.764705882352942,win
+25,5,connected,True,Dijkstra,A* Cached,examined_edges,69.0,61.0,11.594202898550725,win
+25,5,connected,True,A* Original,A* Cached,runtime_ms,0.2874999772757292,0.18569998792372644,35.40869474725928,win
+25,5,connected,True,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+25,5,connected,True,A* Original,A* Cached,examined_edges,61.0,61.0,0.0,tie
+26,6,connected,True,Dijkstra,A* Original,runtime_ms,0.11940000695176423,0.288200011709705,-141.3735300921158,loss
+26,6,connected,True,Dijkstra,A* Original,expanded_nodes,23.0,20.0,13.043478260869565,win
+26,6,connected,True,Dijkstra,A* Original,examined_edges,88.0,77.0,12.5,win
+26,6,connected,True,Dijkstra,A* Cached,runtime_ms,0.11940000695176423,0.21040000137872994,-76.21439625520986,loss
+26,6,connected,True,Dijkstra,A* Cached,expanded_nodes,23.0,20.0,13.043478260869565,win
+26,6,connected,True,Dijkstra,A* Cached,examined_edges,88.0,77.0,12.5,win
+26,6,connected,True,A* Original,A* Cached,runtime_ms,0.288200011709705,0.21040000137872994,26.995144750146856,win
+26,6,connected,True,A* Original,A* Cached,expanded_nodes,20.0,20.0,0.0,tie
+26,6,connected,True,A* Original,A* Cached,examined_edges,77.0,77.0,0.0,tie
+27,6,connected,True,Dijkstra,A* Original,runtime_ms,0.12589999823831022,0.2860999957192689,-127.24384410055639,loss
+27,6,connected,True,Dijkstra,A* Original,expanded_nodes,29.0,26.0,10.344827586206897,win
+27,6,connected,True,Dijkstra,A* Original,examined_edges,109.0,99.0,9.174311926605505,win
+27,6,connected,True,Dijkstra,A* Cached,runtime_ms,0.12589999823831022,0.2229000092484057,-77.0452838501941,loss
+27,6,connected,True,Dijkstra,A* Cached,expanded_nodes,29.0,26.0,10.344827586206897,win
+27,6,connected,True,Dijkstra,A* Cached,examined_edges,109.0,99.0,9.174311926605505,win
+27,6,connected,True,A* Original,A* Cached,runtime_ms,0.2860999957192689,0.2229000092484057,22.09017386105703,win
+27,6,connected,True,A* Original,A* Cached,expanded_nodes,26.0,26.0,0.0,tie
+27,6,connected,True,A* Original,A* Cached,examined_edges,99.0,99.0,0.0,tie
+28,6,connected,True,Dijkstra,A* Original,runtime_ms,0.07229999755509198,0.22209997405298054,-207.19222899522543,loss
+28,6,connected,True,Dijkstra,A* Original,expanded_nodes,12.0,9.0,25.0,win
+28,6,connected,True,Dijkstra,A* Original,examined_edges,37.0,27.0,27.027027027027028,win
+28,6,connected,True,Dijkstra,A* Cached,runtime_ms,0.07229999755509198,0.15020000864751637,-107.74552382669896,loss
+28,6,connected,True,Dijkstra,A* Cached,expanded_nodes,12.0,9.0,25.0,win
+28,6,connected,True,Dijkstra,A* Cached,examined_edges,37.0,27.0,27.027027027027028,win
+28,6,connected,True,A* Original,A* Cached,runtime_ms,0.22209997405298054,0.15020000864751637,32.37279324864436,win
+28,6,connected,True,A* Original,A* Cached,expanded_nodes,9.0,9.0,0.0,tie
+28,6,connected,True,A* Original,A* Cached,examined_edges,27.0,27.0,0.0,tie
+29,6,connected,True,Dijkstra,A* Original,runtime_ms,0.10489998385310173,0.21170001127757132,-101.81129062329371,loss
+29,6,connected,True,Dijkstra,A* Original,expanded_nodes,7.0,7.0,0.0,tie
+29,6,connected,True,Dijkstra,A* Original,examined_edges,20.0,20.0,0.0,tie
+29,6,connected,True,Dijkstra,A* Cached,runtime_ms,0.10489998385310173,0.21199998445808887,-102.0972517545534,loss
+29,6,connected,True,Dijkstra,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+29,6,connected,True,Dijkstra,A* Cached,examined_edges,20.0,20.0,0.0,tie
+29,6,connected,True,A* Original,A* Cached,runtime_ms,0.21170001127757132,0.21199998445808887,-0.14169729075934873,loss
+29,6,connected,True,A* Original,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+29,6,connected,True,A* Original,A* Cached,examined_edges,20.0,20.0,0.0,tie
+30,6,connected,True,Dijkstra,A* Original,runtime_ms,0.1598000235389918,0.4146999854128808,-159.51184250713982,loss
+30,6,connected,True,Dijkstra,A* Original,expanded_nodes,14.0,14.0,0.0,tie
+30,6,connected,True,Dijkstra,A* Original,examined_edges,56.0,56.0,0.0,tie
+30,6,connected,True,Dijkstra,A* Cached,runtime_ms,0.1598000235389918,0.3182999789714813,-99.18644060388071,loss
+30,6,connected,True,Dijkstra,A* Cached,expanded_nodes,14.0,14.0,0.0,tie
+30,6,connected,True,Dijkstra,A* Cached,examined_edges,56.0,56.0,0.0,tie
+30,6,connected,True,A* Original,A* Cached,runtime_ms,0.4146999854128808,0.3182999789714813,23.245722168382123,win
+30,6,connected,True,A* Original,A* Cached,expanded_nodes,14.0,14.0,0.0,tie
+30,6,connected,True,A* Original,A* Cached,examined_edges,56.0,56.0,0.0,tie
+31,7,connected,True,Dijkstra,A* Original,runtime_ms,0.06079999729990959,0.24560000747442245,-303.94739865356485,loss
+31,7,connected,True,Dijkstra,A* Original,expanded_nodes,5.0,5.0,0.0,tie
+31,7,connected,True,Dijkstra,A* Original,examined_edges,16.0,16.0,0.0,tie
+31,7,connected,True,Dijkstra,A* Cached,runtime_ms,0.06079999729990959,0.1364000199828297,-124.34214809255019,loss
+31,7,connected,True,Dijkstra,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+31,7,connected,True,Dijkstra,A* Cached,examined_edges,16.0,16.0,0.0,tie
+31,7,connected,True,A* Original,A* Cached,runtime_ms,0.24560000747442245,0.1364000199828297,44.46253427047033,win
+31,7,connected,True,A* Original,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+31,7,connected,True,A* Original,A* Cached,examined_edges,16.0,16.0,0.0,tie
+32,7,connected,True,Dijkstra,A* Original,runtime_ms,0.10149998706765473,0.27189997490495443,-167.88178280625763,loss
+32,7,connected,True,Dijkstra,A* Original,expanded_nodes,21.0,19.0,9.523809523809524,win
+32,7,connected,True,Dijkstra,A* Original,examined_edges,84.0,76.0,9.523809523809524,win
+32,7,connected,True,Dijkstra,A* Cached,runtime_ms,0.10149998706765473,0.19719998817890882,-94.28572739370433,loss
+32,7,connected,True,Dijkstra,A* Cached,expanded_nodes,21.0,19.0,9.523809523809524,win
+32,7,connected,True,Dijkstra,A* Cached,examined_edges,84.0,76.0,9.523809523809524,win
+32,7,connected,True,A* Original,A* Cached,runtime_ms,0.27189997490495443,0.19719998817890882,27.473333438944888,win
+32,7,connected,True,A* Original,A* Cached,expanded_nodes,19.0,19.0,0.0,tie
+32,7,connected,True,A* Original,A* Cached,examined_edges,76.0,76.0,0.0,tie
+33,7,connected,True,Dijkstra,A* Original,runtime_ms,0.047200010158121586,0.18929998623207211,-301.05920655082684,loss
+33,7,connected,True,Dijkstra,A* Original,expanded_nodes,4.0,3.0,25.0,win
+33,7,connected,True,Dijkstra,A* Original,examined_edges,10.0,8.0,20.0,win
+33,7,connected,True,Dijkstra,A* Cached,runtime_ms,0.047200010158121586,0.12599999899975955,-166.94909297191975,loss
+33,7,connected,True,Dijkstra,A* Cached,expanded_nodes,4.0,3.0,25.0,win
+33,7,connected,True,Dijkstra,A* Cached,examined_edges,10.0,8.0,20.0,win
+33,7,connected,True,A* Original,A* Cached,runtime_ms,0.18929998623207211,0.12599999899975955,33.43898142428284,win
+33,7,connected,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+33,7,connected,True,A* Original,A* Cached,examined_edges,8.0,8.0,0.0,tie
+34,7,connected,True,Dijkstra,A* Original,runtime_ms,0.09929999941959977,0.2491000050213188,-150.85599846655344,loss
+34,7,connected,True,Dijkstra,A* Original,expanded_nodes,19.0,16.0,15.789473684210526,win
+34,7,connected,True,Dijkstra,A* Original,examined_edges,74.0,63.0,14.864864864864865,win
+34,7,connected,True,Dijkstra,A* Cached,runtime_ms,0.09929999941959977,0.1832999987527728,-84.59214483801212,loss
+34,7,connected,True,Dijkstra,A* Cached,expanded_nodes,19.0,16.0,15.789473684210526,win
+34,7,connected,True,Dijkstra,A* Cached,examined_edges,74.0,63.0,14.864864864864865,win
+34,7,connected,True,A* Original,A* Cached,runtime_ms,0.2491000050213188,0.1832999987527728,26.41509632362898,win
+34,7,connected,True,A* Original,A* Cached,expanded_nodes,16.0,16.0,0.0,tie
+34,7,connected,True,A* Original,A* Cached,examined_edges,63.0,63.0,0.0,tie
+35,7,connected,True,Dijkstra,A* Original,runtime_ms,0.12280000373721123,0.28940002084709704,-135.66776224730862,loss
+35,7,connected,True,Dijkstra,A* Original,expanded_nodes,28.0,27.0,3.5714285714285716,win
+35,7,connected,True,Dijkstra,A* Original,examined_edges,109.0,105.0,3.669724770642202,win
+35,7,connected,True,Dijkstra,A* Cached,runtime_ms,0.12280000373721123,0.22689998149871826,-84.77196628127002,loss
+35,7,connected,True,Dijkstra,A* Cached,expanded_nodes,28.0,27.0,3.5714285714285716,win
+35,7,connected,True,Dijkstra,A* Cached,examined_edges,109.0,105.0,3.669724770642202,win
+35,7,connected,True,A* Original,A* Cached,runtime_ms,0.28940002084709704,0.22689998149871826,21.596418398808733,win
+35,7,connected,True,A* Original,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+35,7,connected,True,A* Original,A* Cached,examined_edges,105.0,105.0,0.0,tie
+36,8,connected,True,Dijkstra,A* Original,runtime_ms,0.11110000195913017,0.2549000200815499,-129.43295732372601,loss
+36,8,connected,True,Dijkstra,A* Original,expanded_nodes,14.0,13.0,7.142857142857143,win
+36,8,connected,True,Dijkstra,A* Original,examined_edges,52.0,48.0,7.6923076923076925,win
+36,8,connected,True,Dijkstra,A* Cached,runtime_ms,0.11110000195913017,0.32939997618086636,-196.4896222972536,loss
+36,8,connected,True,Dijkstra,A* Cached,expanded_nodes,14.0,13.0,7.142857142857143,win
+36,8,connected,True,Dijkstra,A* Cached,examined_edges,52.0,48.0,7.6923076923076925,win
+36,8,connected,True,A* Original,A* Cached,runtime_ms,0.2549000200815499,0.32939997618086636,-29.227128375855674,loss
+36,8,connected,True,A* Original,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+36,8,connected,True,A* Original,A* Cached,examined_edges,48.0,48.0,0.0,tie
+37,8,connected,True,Dijkstra,A* Original,runtime_ms,0.08600001456215978,0.4091000009793788,-375.6975950087616,loss
+37,8,connected,True,Dijkstra,A* Original,expanded_nodes,12.0,11.0,8.333333333333334,win
+37,8,connected,True,Dijkstra,A* Original,examined_edges,45.0,41.0,8.88888888888889,win
+37,8,connected,True,Dijkstra,A* Cached,runtime_ms,0.08600001456215978,0.1787999935913831,-107.90693408795717,loss
+37,8,connected,True,Dijkstra,A* Cached,expanded_nodes,12.0,11.0,8.333333333333334,win
+37,8,connected,True,Dijkstra,A* Cached,examined_edges,45.0,41.0,8.88888888888889,win
+37,8,connected,True,A* Original,A* Cached,runtime_ms,0.4091000009793788,0.1787999935913831,56.294306242156246,win
+37,8,connected,True,A* Original,A* Cached,expanded_nodes,11.0,11.0,0.0,tie
+37,8,connected,True,A* Original,A* Cached,examined_edges,41.0,41.0,0.0,tie
+38,8,connected,True,Dijkstra,A* Original,runtime_ms,0.3048000216949731,0.2568999771028757,15.715236608491157,win
+38,8,connected,True,Dijkstra,A* Original,expanded_nodes,9.0,9.0,0.0,tie
+38,8,connected,True,Dijkstra,A* Original,examined_edges,33.0,33.0,0.0,tie
+38,8,connected,True,Dijkstra,A* Cached,runtime_ms,0.3048000216949731,0.1747000205796212,42.68372436191909,win
+38,8,connected,True,Dijkstra,A* Cached,expanded_nodes,9.0,9.0,0.0,tie
+38,8,connected,True,Dijkstra,A* Cached,examined_edges,33.0,33.0,0.0,tie
+38,8,connected,True,A* Original,A* Cached,runtime_ms,0.2568999771028757,0.1747000205796212,31.996871876067743,win
+38,8,connected,True,A* Original,A* Cached,expanded_nodes,9.0,9.0,0.0,tie
+38,8,connected,True,A* Original,A* Cached,examined_edges,33.0,33.0,0.0,tie
+39,8,connected,True,Dijkstra,A* Original,runtime_ms,0.1238000113517046,0.3116000152658671,-151.6962735816233,loss
+39,8,connected,True,Dijkstra,A* Original,expanded_nodes,27.0,26.0,3.7037037037037037,win
+39,8,connected,True,Dijkstra,A* Original,examined_edges,104.0,98.0,5.769230769230769,win
+39,8,connected,True,Dijkstra,A* Cached,runtime_ms,0.1238000113517046,0.24759999359957874,-99.9999764912538,loss
+39,8,connected,True,Dijkstra,A* Cached,expanded_nodes,27.0,26.0,3.7037037037037037,win
+39,8,connected,True,Dijkstra,A* Cached,examined_edges,104.0,98.0,5.769230769230769,win
+39,8,connected,True,A* Original,A* Cached,runtime_ms,0.3116000152658671,0.24759999359957874,20.539158706934437,win
+39,8,connected,True,A* Original,A* Cached,expanded_nodes,26.0,26.0,0.0,tie
+39,8,connected,True,A* Original,A* Cached,examined_edges,98.0,98.0,0.0,tie
+40,8,connected,True,Dijkstra,A* Original,runtime_ms,0.16560000949539244,0.3397999971639365,-105.19322323673592,loss
+40,8,connected,True,Dijkstra,A* Original,expanded_nodes,21.0,20.0,4.761904761904762,win
+40,8,connected,True,Dijkstra,A* Original,examined_edges,80.0,75.0,6.25,win
+40,8,connected,True,Dijkstra,A* Cached,runtime_ms,0.16560000949539244,0.2862999972421676,-72.8864618514007,loss
+40,8,connected,True,Dijkstra,A* Cached,expanded_nodes,21.0,20.0,4.761904761904762,win
+40,8,connected,True,Dijkstra,A* Cached,examined_edges,80.0,75.0,6.25,win
+40,8,connected,True,A* Original,A* Cached,runtime_ms,0.3397999971639365,0.2862999972421676,15.74455572933917,win
+40,8,connected,True,A* Original,A* Cached,expanded_nodes,20.0,20.0,0.0,tie
+40,8,connected,True,A* Original,A* Cached,examined_edges,75.0,75.0,0.0,tie
+41,9,connected,True,Dijkstra,A* Original,runtime_ms,0.10980002116411924,0.2958999830298126,-169.48991438492325,loss
+41,9,connected,True,Dijkstra,A* Original,expanded_nodes,5.0,4.0,20.0,win
+41,9,connected,True,Dijkstra,A* Original,examined_edges,14.0,10.0,28.571428571428573,win
+41,9,connected,True,Dijkstra,A* Cached,runtime_ms,0.10980002116411924,0.2510999911464751,-128.68847244678878,loss
+41,9,connected,True,Dijkstra,A* Cached,expanded_nodes,5.0,4.0,20.0,win
+41,9,connected,True,Dijkstra,A* Cached,examined_edges,14.0,10.0,28.571428571428573,win
+41,9,connected,True,A* Original,A* Cached,runtime_ms,0.2958999830298126,0.2510999911464751,15.14024820975532,win
+41,9,connected,True,A* Original,A* Cached,expanded_nodes,4.0,4.0,0.0,tie
+41,9,connected,True,A* Original,A* Cached,examined_edges,10.0,10.0,0.0,tie
+42,9,connected,True,Dijkstra,A* Original,runtime_ms,0.07039998308755457,0.2592999953776598,-268.3239455543268,loss
+42,9,connected,True,Dijkstra,A* Original,expanded_nodes,9.0,8.0,11.11111111111111,win
+42,9,connected,True,Dijkstra,A* Original,examined_edges,34.0,28.0,17.647058823529413,win
+42,9,connected,True,Dijkstra,A* Cached,runtime_ms,0.07039998308755457,0.1981999957934022,-181.53415256777288,loss
+42,9,connected,True,Dijkstra,A* Cached,expanded_nodes,9.0,8.0,11.11111111111111,win
+42,9,connected,True,Dijkstra,A* Cached,examined_edges,34.0,28.0,17.647058823529413,win
+42,9,connected,True,A* Original,A* Cached,runtime_ms,0.2592999953776598,0.1981999957934022,23.563440290566902,win
+42,9,connected,True,A* Original,A* Cached,expanded_nodes,8.0,8.0,0.0,tie
+42,9,connected,True,A* Original,A* Cached,examined_edges,28.0,28.0,0.0,tie
+43,9,connected,True,Dijkstra,A* Original,runtime_ms,0.10060000931844115,0.26300002355128527,-161.4314107255995,loss
+43,9,connected,True,Dijkstra,A* Original,expanded_nodes,17.0,14.0,17.647058823529413,win
+43,9,connected,True,Dijkstra,A* Original,examined_edges,63.0,52.0,17.46031746031746,win
+43,9,connected,True,Dijkstra,A* Cached,runtime_ms,0.10060000931844115,0.18199998885393143,-80.91448508501153,loss
+43,9,connected,True,Dijkstra,A* Cached,expanded_nodes,17.0,14.0,17.647058823529413,win
+43,9,connected,True,Dijkstra,A* Cached,examined_edges,63.0,52.0,17.46031746031746,win
+43,9,connected,True,A* Original,A* Cached,runtime_ms,0.26300002355128527,0.18199998885393143,30.79848952240065,win
+43,9,connected,True,A* Original,A* Cached,expanded_nodes,14.0,14.0,0.0,tie
+43,9,connected,True,A* Original,A* Cached,examined_edges,52.0,52.0,0.0,tie
+44,9,connected,True,Dijkstra,A* Original,runtime_ms,0.042100000428035855,0.19419999443925917,-361.2826424342139,loss
+44,9,connected,True,Dijkstra,A* Original,expanded_nodes,3.0,3.0,0.0,tie
+44,9,connected,True,Dijkstra,A* Original,examined_edges,8.0,8.0,0.0,tie
+44,9,connected,True,Dijkstra,A* Cached,runtime_ms,0.042100000428035855,0.12360000982880592,-193.5867186986924,loss
+44,9,connected,True,Dijkstra,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+44,9,connected,True,Dijkstra,A* Cached,examined_edges,8.0,8.0,0.0,tie
+44,9,connected,True,A* Original,A* Cached,runtime_ms,0.19419999443925917,0.12360000982880592,36.35426706077231,win
+44,9,connected,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+44,9,connected,True,A* Original,A* Cached,examined_edges,8.0,8.0,0.0,tie
+45,9,connected,True,Dijkstra,A* Original,runtime_ms,0.07440001354552805,0.3617999900598079,-386.2902206844484,loss
+45,9,connected,True,Dijkstra,A* Original,expanded_nodes,10.0,8.0,20.0,win
+45,9,connected,True,Dijkstra,A* Original,examined_edges,34.0,26.0,23.529411764705884,win
+45,9,connected,True,Dijkstra,A* Cached,runtime_ms,0.07440001354552805,0.1537000061944127,-106.58599221942093,loss
+45,9,connected,True,Dijkstra,A* Cached,expanded_nodes,10.0,8.0,20.0,win
+45,9,connected,True,Dijkstra,A* Cached,examined_edges,34.0,26.0,23.529411764705884,win
+45,9,connected,True,A* Original,A* Cached,runtime_ms,0.3617999900598079,0.1537000061944127,57.5179628476482,win
+45,9,connected,True,A* Original,A* Cached,expanded_nodes,8.0,8.0,0.0,tie
+45,9,connected,True,A* Original,A* Cached,examined_edges,26.0,26.0,0.0,tie
+46,10,connected,True,Dijkstra,A* Original,runtime_ms,0.05590001819655299,0.20680000307038426,-269.94621780487427,loss
+46,10,connected,True,Dijkstra,A* Original,expanded_nodes,3.0,3.0,0.0,tie
+46,10,connected,True,Dijkstra,A* Original,examined_edges,7.0,7.0,0.0,tie
+46,10,connected,True,Dijkstra,A* Cached,runtime_ms,0.05590001819655299,0.1482000225223601,-165.11623305964983,loss
+46,10,connected,True,Dijkstra,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+46,10,connected,True,Dijkstra,A* Cached,examined_edges,7.0,7.0,0.0,tie
+46,10,connected,True,A* Original,A* Cached,runtime_ms,0.20680000307038426,0.1482000225223601,28.336547233067353,win
+46,10,connected,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+46,10,connected,True,A* Original,A* Cached,examined_edges,7.0,7.0,0.0,tie
+47,10,connected,True,Dijkstra,A* Original,runtime_ms,0.0678999931551516,0.2891999902203679,-325.92049981440414,loss
+47,10,connected,True,Dijkstra,A* Original,expanded_nodes,10.0,10.0,0.0,tie
+47,10,connected,True,Dijkstra,A* Original,examined_edges,33.0,33.0,0.0,tie
+47,10,connected,True,Dijkstra,A* Cached,runtime_ms,0.0678999931551516,0.1768999791238457,-160.530186976056,loss
+47,10,connected,True,Dijkstra,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+47,10,connected,True,Dijkstra,A* Cached,examined_edges,33.0,33.0,0.0,tie
+47,10,connected,True,A* Original,A* Cached,runtime_ms,0.2891999902203679,0.1768999791238457,38.83126379463241,win
+47,10,connected,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+47,10,connected,True,A* Original,A* Cached,examined_edges,33.0,33.0,0.0,tie
+48,10,connected,True,Dijkstra,A* Original,runtime_ms,0.07559999357908964,0.22909999825060368,-203.0423514665098,loss
+48,10,connected,True,Dijkstra,A* Original,expanded_nodes,11.0,7.0,36.36363636363637,win
+48,10,connected,True,Dijkstra,A* Original,examined_edges,47.0,25.0,46.808510638297875,win
+48,10,connected,True,Dijkstra,A* Cached,runtime_ms,0.07559999357908964,0.152900000102818,-102.2486945622029,loss
+48,10,connected,True,Dijkstra,A* Cached,expanded_nodes,11.0,7.0,36.36363636363637,win
+48,10,connected,True,Dijkstra,A* Cached,examined_edges,47.0,25.0,46.808510638297875,win
+48,10,connected,True,A* Original,A* Cached,runtime_ms,0.22909999825060368,0.152900000102818,33.26058434292671,win
+48,10,connected,True,A* Original,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+48,10,connected,True,A* Original,A* Cached,examined_edges,25.0,25.0,0.0,tie
+49,10,connected,True,Dijkstra,A* Original,runtime_ms,0.15410000924021006,0.41619999683462083,-170.08434255565234,loss
+49,10,connected,True,Dijkstra,A* Original,expanded_nodes,17.0,14.0,17.647058823529413,win
+49,10,connected,True,Dijkstra,A* Original,examined_edges,64.0,57.0,10.9375,win
+49,10,connected,True,Dijkstra,A* Cached,runtime_ms,0.15410000924021006,0.31109998235479,-101.88187131763854,loss
+49,10,connected,True,Dijkstra,A* Cached,expanded_nodes,17.0,14.0,17.647058823529413,win
+49,10,connected,True,Dijkstra,A* Cached,examined_edges,64.0,57.0,10.9375,win
+49,10,connected,True,A* Original,A* Cached,runtime_ms,0.41619999683462083,0.31109998235479,25.252286227573634,win
+49,10,connected,True,A* Original,A* Cached,expanded_nodes,14.0,14.0,0.0,tie
+49,10,connected,True,A* Original,A* Cached,examined_edges,57.0,57.0,0.0,tie
+50,10,connected,True,Dijkstra,A* Original,runtime_ms,0.15380000695586205,0.3654999891296029,-137.64627607233797,loss
+50,10,connected,True,Dijkstra,A* Original,expanded_nodes,25.0,22.0,12.0,win
+50,10,connected,True,Dijkstra,A* Original,examined_edges,97.0,86.0,11.34020618556701,win
+50,10,connected,True,Dijkstra,A* Cached,runtime_ms,0.15380000695586205,1.2936000130139291,-741.092298120097,loss
+50,10,connected,True,Dijkstra,A* Cached,expanded_nodes,25.0,22.0,12.0,win
+50,10,connected,True,Dijkstra,A* Cached,examined_edges,97.0,86.0,11.34020618556701,win
+50,10,connected,True,A* Original,A* Cached,runtime_ms,0.3654999891296029,1.2936000130139291,-253.92614267773084,loss
+50,10,connected,True,A* Original,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+50,10,connected,True,A* Original,A* Cached,examined_edges,86.0,86.0,0.0,tie
+51,11,disconnected,False,Dijkstra,A* Original,runtime_ms,0.0872999953571707,0.23639999562874436,-170.7903874010078,loss
+51,11,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+51,11,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+51,11,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.0872999953571707,0.2358000201638788,-170.10313024548233,loss
+51,11,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+51,11,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+51,11,disconnected,False,A* Original,A* Cached,runtime_ms,0.23639999562874436,0.2358000201638788,0.253796732639454,win
+51,11,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+51,11,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+52,11,disconnected,False,Dijkstra,A* Original,runtime_ms,0.0805000017862767,0.22839999292045832,-183.72669298424162,loss
+52,11,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+52,11,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+52,11,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.0805000017862767,0.16419999883510172,-103.97514930626231,loss
+52,11,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+52,11,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+52,11,disconnected,False,A* Original,A* Cached,runtime_ms,0.22839999292045832,0.16419999883510172,28.10857971773871,win
+52,11,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+52,11,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+53,11,disconnected,True,Dijkstra,A* Original,runtime_ms,0.07839998579584062,0.229199999012053,-192.34699048148659,loss
+53,11,disconnected,True,Dijkstra,A* Original,expanded_nodes,14.0,14.0,0.0,tie
+53,11,disconnected,True,Dijkstra,A* Original,examined_edges,53.0,53.0,0.0,tie
+53,11,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.07839998579584062,0.16590001177974045,-111.60719622036207,loss
+53,11,disconnected,True,Dijkstra,A* Cached,expanded_nodes,14.0,14.0,0.0,tie
+53,11,disconnected,True,Dijkstra,A* Cached,examined_edges,53.0,53.0,0.0,tie
+53,11,disconnected,True,A* Original,A* Cached,runtime_ms,0.229199999012053,0.16590001177974045,27.617795595620304,win
+53,11,disconnected,True,A* Original,A* Cached,expanded_nodes,14.0,14.0,0.0,tie
+53,11,disconnected,True,A* Original,A* Cached,examined_edges,53.0,53.0,0.0,tie
+54,11,disconnected,True,Dijkstra,A* Original,runtime_ms,0.05829997826367617,0.3316999936942011,-468.9538891318369,loss
+54,11,disconnected,True,Dijkstra,A* Original,expanded_nodes,2.0,2.0,0.0,tie
+54,11,disconnected,True,Dijkstra,A* Original,examined_edges,5.0,5.0,0.0,tie
+54,11,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.05829997826367617,0.12860001879744232,-120.58330487846276,loss
+54,11,disconnected,True,Dijkstra,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+54,11,disconnected,True,Dijkstra,A* Cached,examined_edges,5.0,5.0,0.0,tie
+54,11,disconnected,True,A* Original,A* Cached,runtime_ms,0.3316999936942011,0.12860001879744232,61.230020728911896,win
+54,11,disconnected,True,A* Original,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+54,11,disconnected,True,A* Original,A* Cached,examined_edges,5.0,5.0,0.0,tie
+55,11,disconnected,True,Dijkstra,A* Original,runtime_ms,0.09119999594986439,0.2544000162743032,-178.94739865356485,loss
+55,11,disconnected,True,Dijkstra,A* Original,expanded_nodes,15.0,14.0,6.666666666666667,win
+55,11,disconnected,True,Dijkstra,A* Original,examined_edges,57.0,52.0,8.771929824561404,win
+55,11,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.09119999594986439,0.2203000185545534,-141.55704861616385,loss
+55,11,disconnected,True,Dijkstra,A* Cached,expanded_nodes,15.0,14.0,6.666666666666667,win
+55,11,disconnected,True,Dijkstra,A* Cached,examined_edges,57.0,52.0,8.771929824561404,win
+55,11,disconnected,True,A* Original,A* Cached,runtime_ms,0.2544000162743032,0.2203000185545534,13.404086296512643,win
+55,11,disconnected,True,A* Original,A* Cached,expanded_nodes,14.0,14.0,0.0,tie
+55,11,disconnected,True,A* Original,A* Cached,examined_edges,52.0,52.0,0.0,tie
+56,12,disconnected,False,Dijkstra,A* Original,runtime_ms,0.1252999936696142,0.47649999032728374,-280.2873219480753,loss
+56,12,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+56,12,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+56,12,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.1252999936696142,0.18540001474320889,-47.96490351951966,loss
+56,12,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+56,12,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+56,12,disconnected,False,A* Original,A* Cached,runtime_ms,0.47649999032728374,0.18540001474320889,61.09128677717979,win
+56,12,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+56,12,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+57,12,disconnected,False,Dijkstra,A* Original,runtime_ms,0.13990001752972603,0.47270001959986985,-237.88417467455307,loss
+57,12,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+57,12,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+57,12,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.13990001752972603,0.3114999854005873,-122.65900383779412,loss
+57,12,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+57,12,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+57,12,disconnected,False,A* Original,A* Cached,runtime_ms,0.47270001959986985,0.3114999854005873,34.101973242085926,win
+57,12,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+57,12,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+58,12,disconnected,True,Dijkstra,A* Original,runtime_ms,0.15609999536536634,0.47190001350827515,-202.30623159453012,loss
+58,12,disconnected,True,Dijkstra,A* Original,expanded_nodes,13.0,12.0,7.6923076923076925,win
+58,12,disconnected,True,Dijkstra,A* Original,examined_edges,47.0,45.0,4.25531914893617,win
+58,12,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.15609999536536634,0.3428999916650355,-119.666881387438,loss
+58,12,disconnected,True,Dijkstra,A* Cached,expanded_nodes,13.0,12.0,7.6923076923076925,win
+58,12,disconnected,True,Dijkstra,A* Cached,examined_edges,47.0,45.0,4.25531914893617,win
+58,12,disconnected,True,A* Original,A* Cached,runtime_ms,0.47190001350827515,0.3428999916650355,27.336303909848805,win
+58,12,disconnected,True,A* Original,A* Cached,expanded_nodes,12.0,12.0,0.0,tie
+58,12,disconnected,True,A* Original,A* Cached,examined_edges,45.0,45.0,0.0,tie
+59,12,disconnected,True,Dijkstra,A* Original,runtime_ms,0.0845999747980386,0.42860000394284725,-406.61954092305956,loss
+59,12,disconnected,True,Dijkstra,A* Original,expanded_nodes,5.0,5.0,0.0,tie
+59,12,disconnected,True,Dijkstra,A* Original,examined_edges,15.0,15.0,0.0,tie
+59,12,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.0845999747980386,0.2739999908953905,-223.8771542775247,loss
+59,12,disconnected,True,Dijkstra,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+59,12,disconnected,True,Dijkstra,A* Cached,examined_edges,15.0,15.0,0.0,tie
+59,12,disconnected,True,A* Original,A* Cached,runtime_ms,0.42860000394284725,0.2739999908953905,36.07093131713369,win
+59,12,disconnected,True,A* Original,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+59,12,disconnected,True,A* Original,A* Cached,examined_edges,15.0,15.0,0.0,tie
+60,12,disconnected,True,Dijkstra,A* Original,runtime_ms,0.07750000804662704,0.22780001745559275,-193.93547587574355,loss
+60,12,disconnected,True,Dijkstra,A* Original,expanded_nodes,13.0,13.0,0.0,tie
+60,12,disconnected,True,Dijkstra,A* Original,examined_edges,49.0,49.0,0.0,tie
+60,12,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.07750000804662704,0.3284999984316528,-323.87092170882653,loss
+60,12,disconnected,True,Dijkstra,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+60,12,disconnected,True,Dijkstra,A* Cached,examined_edges,49.0,49.0,0.0,tie
+60,12,disconnected,True,A* Original,A* Cached,runtime_ms,0.22780001745559275,0.3284999984316528,-44.20543163289724,loss
+60,12,disconnected,True,A* Original,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+60,12,disconnected,True,A* Original,A* Cached,examined_edges,49.0,49.0,0.0,tie
+61,13,disconnected,False,Dijkstra,A* Original,runtime_ms,0.10430000838823617,0.2429000160191208,-132.88590266932053,loss
+61,13,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+61,13,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+61,13,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.10430000838823617,0.17389998538419604,-66.73055742899629,loss
+61,13,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+61,13,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+61,13,disconnected,False,A* Original,A* Cached,runtime_ms,0.2429000160191208,0.17389998538419604,28.40676248843605,win
+61,13,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+61,13,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+62,13,disconnected,False,Dijkstra,A* Original,runtime_ms,0.08030000026337802,0.23880001390352845,-197.38482331292923,loss
+62,13,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+62,13,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+62,13,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.08030000026337802,0.16579998191446066,-106.47569286506732,loss
+62,13,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+62,13,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+62,13,disconnected,False,A* Original,A* Cached,runtime_ms,0.23880001390352845,0.16579998191446066,30.569525853779343,win
+62,13,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+62,13,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+63,13,disconnected,True,Dijkstra,A* Original,runtime_ms,0.050099974032491446,0.1981999957934022,-295.6089790882189,loss
+63,13,disconnected,True,Dijkstra,A* Original,expanded_nodes,5.0,5.0,0.0,tie
+63,13,disconnected,True,Dijkstra,A* Original,examined_edges,14.0,14.0,0.0,tie
+63,13,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.050099974032491446,0.1283000165130943,-156.08799004543917,loss
+63,13,disconnected,True,Dijkstra,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+63,13,disconnected,True,Dijkstra,A* Cached,examined_edges,14.0,14.0,0.0,tie
+63,13,disconnected,True,A* Original,A* Cached,runtime_ms,0.1981999957934022,0.1283000165130943,35.26739695452343,win
+63,13,disconnected,True,A* Original,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+63,13,disconnected,True,A* Original,A* Cached,examined_edges,14.0,14.0,0.0,tie
+64,13,disconnected,True,Dijkstra,A* Original,runtime_ms,0.07690000347793102,0.23930001771077514,-211.1833639636312,loss
+64,13,disconnected,True,Dijkstra,A* Original,expanded_nodes,11.0,10.0,9.090909090909092,win
+64,13,disconnected,True,Dijkstra,A* Original,examined_edges,44.0,38.0,13.636363636363637,win
+64,13,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.07690000347793102,0.15269999857991934,-98.5695600439623,loss
+64,13,disconnected,True,Dijkstra,A* Cached,expanded_nodes,11.0,10.0,9.090909090909092,win
+64,13,disconnected,True,Dijkstra,A* Cached,examined_edges,44.0,38.0,13.636363636363637,win
+64,13,disconnected,True,A* Original,A* Cached,runtime_ms,0.23930001771077514,0.15269999857991934,36.18888956185664,win
+64,13,disconnected,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+64,13,disconnected,True,A* Original,A* Cached,examined_edges,38.0,38.0,0.0,tie
+65,13,disconnected,True,Dijkstra,A* Original,runtime_ms,0.08480000542476773,0.23929998860694468,-182.193364738927,loss
+65,13,disconnected,True,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+65,13,disconnected,True,Dijkstra,A* Original,examined_edges,57.0,57.0,0.0,tie
+65,13,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.08480000542476773,0.1697000116109848,-100.11792541869359,loss
+65,13,disconnected,True,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+65,13,disconnected,True,Dijkstra,A* Cached,examined_edges,57.0,57.0,0.0,tie
+65,13,disconnected,True,A* Original,A* Cached,runtime_ms,0.23929998860694468,0.1697000116109848,29.08482252804421,win
+65,13,disconnected,True,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+65,13,disconnected,True,A* Original,A* Cached,examined_edges,57.0,57.0,0.0,tie
+66,14,disconnected,False,Dijkstra,A* Original,runtime_ms,0.13460000627674162,0.2449000021442771,-81.94650128080633,loss
+66,14,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+66,14,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+66,14,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.13460000627674162,0.2198000147473067,-63.29866604566966,loss
+66,14,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+66,14,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+66,14,disconnected,False,A* Original,A* Cached,runtime_ms,0.2449000021442771,0.2198000147473067,10.249076021723887,win
+66,14,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+66,14,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+67,14,disconnected,False,Dijkstra,A* Original,runtime_ms,0.08150000940077007,0.23999999393709004,-194.4784862010364,loss
+67,14,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+67,14,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+67,14,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.08150000940077007,0.1894000160973519,-132.3926309823988,loss
+67,14,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+67,14,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+67,14,disconnected,False,A* Original,A* Cached,runtime_ms,0.23999999393709004,0.1894000160973519,21.083324632500467,win
+67,14,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+67,14,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+68,14,disconnected,True,Dijkstra,A* Original,runtime_ms,0.052000017603859305,0.19530000281520188,-275.5768013445965,loss
+68,14,disconnected,True,Dijkstra,A* Original,expanded_nodes,5.0,4.0,20.0,win
+68,14,disconnected,True,Dijkstra,A* Original,examined_edges,18.0,13.0,27.77777777777778,win
+68,14,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.052000017603859305,0.12589999823831022,-142.11529926283382,loss
+68,14,disconnected,True,Dijkstra,A* Cached,expanded_nodes,5.0,4.0,20.0,win
+68,14,disconnected,True,Dijkstra,A* Cached,examined_edges,18.0,13.0,27.77777777777778,win
+68,14,disconnected,True,A* Original,A* Cached,runtime_ms,0.19530000281520188,0.12589999823831022,35.535076076040724,win
+68,14,disconnected,True,A* Original,A* Cached,expanded_nodes,4.0,4.0,0.0,tie
+68,14,disconnected,True,A* Original,A* Cached,examined_edges,13.0,13.0,0.0,tie
+69,14,disconnected,True,Dijkstra,A* Original,runtime_ms,0.0782000133767724,0.2297000028192997,-193.73396870482767,loss
+69,14,disconnected,True,Dijkstra,A* Original,expanded_nodes,13.0,10.0,23.076923076923077,win
+69,14,disconnected,True,Dijkstra,A* Original,examined_edges,49.0,37.0,24.489795918367346,win
+69,14,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.0782000133767724,0.1619999820832163,-107.1610669715497,loss
+69,14,disconnected,True,Dijkstra,A* Cached,expanded_nodes,13.0,10.0,23.076923076923077,win
+69,14,disconnected,True,Dijkstra,A* Cached,examined_edges,49.0,37.0,24.489795918367346,win
+69,14,disconnected,True,A* Original,A* Cached,runtime_ms,0.2297000028192997,0.1619999820832163,29.473234612601033,win
+69,14,disconnected,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+69,14,disconnected,True,A* Original,A* Cached,examined_edges,37.0,37.0,0.0,tie
+70,14,disconnected,True,Dijkstra,A* Original,runtime_ms,0.043800013372674584,0.18909998470917344,-331.7349930928259,loss
+70,14,disconnected,True,Dijkstra,A* Original,expanded_nodes,3.0,2.0,33.333333333333336,win
+70,14,disconnected,True,Dijkstra,A* Original,examined_edges,9.0,5.0,44.44444444444444,win
+70,14,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.043800013372674584,0.11860000086016953,-170.77617500034884,loss
+70,14,disconnected,True,Dijkstra,A* Cached,expanded_nodes,3.0,2.0,33.333333333333336,win
+70,14,disconnected,True,Dijkstra,A* Cached,examined_edges,9.0,5.0,44.44444444444444,win
+70,14,disconnected,True,A* Original,A* Cached,runtime_ms,0.18909998470917344,0.11860000086016953,37.281855922637675,win
+70,14,disconnected,True,A* Original,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+70,14,disconnected,True,A* Original,A* Cached,examined_edges,5.0,5.0,0.0,tie
+71,15,disconnected,False,Dijkstra,A* Original,runtime_ms,0.12620000052265823,0.24819999816827476,-96.67194702088165,loss
+71,15,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+71,15,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+71,15,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.12620000052265823,0.17049998859874904,-35.10300149970055,loss
+71,15,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+71,15,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+71,15,disconnected,False,A* Original,A* Cached,runtime_ms,0.24819999816827476,0.17049998859874904,31.30540295848295,win
+71,15,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+71,15,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+72,15,disconnected,False,Dijkstra,A* Original,runtime_ms,0.09429999045096338,0.30789998709224164,-226.51115405186778,loss
+72,15,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+72,15,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+72,15,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.09429999045096338,0.19880000036209822,-110.81656467979765,loss
+72,15,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+72,15,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+72,15,disconnected,False,A* Original,A* Cached,runtime_ms,0.30789998709224164,0.19880000036209822,35.43357950757527,win
+72,15,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+72,15,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+73,15,disconnected,True,Dijkstra,A* Original,runtime_ms,0.10730000212788582,0.25069998810067773,-133.64397309319736,loss
+73,15,disconnected,True,Dijkstra,A* Original,expanded_nodes,11.0,9.0,18.181818181818183,win
+73,15,disconnected,True,Dijkstra,A* Original,examined_edges,40.0,33.0,17.5,win
+73,15,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.10730000212788582,0.21669999114237726,-101.9571172832809,loss
+73,15,disconnected,True,Dijkstra,A* Cached,expanded_nodes,11.0,9.0,18.181818181818183,win
+73,15,disconnected,True,Dijkstra,A* Cached,examined_edges,40.0,33.0,17.5,win
+73,15,disconnected,True,A* Original,A* Cached,runtime_ms,0.25069998810067773,0.21669999114237726,13.562025756717041,win
+73,15,disconnected,True,A* Original,A* Cached,expanded_nodes,9.0,9.0,0.0,tie
+73,15,disconnected,True,A* Original,A* Cached,examined_edges,33.0,33.0,0.0,tie
+74,15,disconnected,True,Dijkstra,A* Original,runtime_ms,0.0577000027988106,0.2770999853964895,-380.2425857112809,loss
+74,15,disconnected,True,Dijkstra,A* Original,expanded_nodes,7.0,5.0,28.571428571428573,win
+74,15,disconnected,True,Dijkstra,A* Original,examined_edges,21.0,13.0,38.095238095238095,win
+74,15,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.0577000027988106,0.1422999775968492,-146.620399817004,loss
+74,15,disconnected,True,Dijkstra,A* Cached,expanded_nodes,7.0,5.0,28.571428571428573,win
+74,15,disconnected,True,Dijkstra,A* Cached,examined_edges,21.0,13.0,38.095238095238095,win
+74,15,disconnected,True,A* Original,A* Cached,runtime_ms,0.2770999853964895,0.1422999775968492,48.646703321460386,win
+74,15,disconnected,True,A* Original,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+74,15,disconnected,True,A* Original,A* Cached,examined_edges,13.0,13.0,0.0,tie
+75,15,disconnected,True,Dijkstra,A* Original,runtime_ms,0.0577000027988106,0.2111000067088753,-265.85787949602457,loss
+75,15,disconnected,True,Dijkstra,A* Original,expanded_nodes,7.0,7.0,0.0,tie
+75,15,disconnected,True,Dijkstra,A* Original,examined_edges,24.0,24.0,0.0,tie
+75,15,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.0577000027988106,0.1480999926570803,-156.6724184979297,loss
+75,15,disconnected,True,Dijkstra,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+75,15,disconnected,True,Dijkstra,A* Cached,examined_edges,24.0,24.0,0.0,tie
+75,15,disconnected,True,A* Original,A* Cached,runtime_ms,0.2111000067088753,0.1480999926570803,29.843681690961446,win
+75,15,disconnected,True,A* Original,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+75,15,disconnected,True,A* Original,A* Cached,examined_edges,24.0,24.0,0.0,tie
+76,16,disconnected,False,Dijkstra,A* Original,runtime_ms,0.0906999921426177,0.2862999972421676,-215.65603312510348,loss
+76,16,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+76,16,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+76,16,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.0906999921426177,0.19890000112354755,-119.29439730357961,loss
+76,16,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+76,16,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+76,16,disconnected,False,A* Original,A* Cached,runtime_ms,0.2862999972421676,0.19890000112354755,30.52741772983411,win
+76,16,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+76,16,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+77,16,disconnected,False,Dijkstra,A* Original,runtime_ms,0.07929999264888465,0.2513999934308231,-217.0239807510991,loss
+77,16,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+77,16,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+77,16,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.07929999264888465,0.16450000111944973,-107.44012152410131,loss
+77,16,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+77,16,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+77,16,disconnected,False,A* Original,A* Cached,runtime_ms,0.2513999934308231,0.16450000111944973,34.566425848091896,win
+77,16,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+77,16,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+78,16,disconnected,True,Dijkstra,A* Original,runtime_ms,0.04269997589290142,0.1826000225264579,-327.6349546061779,loss
+78,16,disconnected,True,Dijkstra,A* Original,expanded_nodes,3.0,2.0,33.333333333333336,win
+78,16,disconnected,True,Dijkstra,A* Original,examined_edges,7.0,4.0,42.857142857142854,win
+78,16,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.04269997589290142,0.11529997573234141,-170.02351481774312,loss
+78,16,disconnected,True,Dijkstra,A* Cached,expanded_nodes,3.0,2.0,33.333333333333336,win
+78,16,disconnected,True,Dijkstra,A* Cached,examined_edges,7.0,4.0,42.857142857142854,win
+78,16,disconnected,True,A* Original,A* Cached,runtime_ms,0.1826000225264579,0.11529997573234141,36.856538056760115,win
+78,16,disconnected,True,A* Original,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+78,16,disconnected,True,A* Original,A* Cached,examined_edges,4.0,4.0,0.0,tie
+79,16,disconnected,True,Dijkstra,A* Original,runtime_ms,0.054500007536262274,0.2060999977402389,-278.16508117564507,loss
+79,16,disconnected,True,Dijkstra,A* Original,expanded_nodes,6.0,6.0,0.0,tie
+79,16,disconnected,True,Dijkstra,A* Original,examined_edges,21.0,21.0,0.0,tie
+79,16,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.054500007536262274,0.13390000094659626,-145.6880411576167,loss
+79,16,disconnected,True,Dijkstra,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+79,16,disconnected,True,Dijkstra,A* Cached,examined_edges,21.0,21.0,0.0,tie
+79,16,disconnected,True,A* Original,A* Cached,runtime_ms,0.2060999977402389,0.13390000094659626,35.03153691667719,win
+79,16,disconnected,True,A* Original,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+79,16,disconnected,True,A* Original,A* Cached,examined_edges,21.0,21.0,0.0,tie
+80,16,disconnected,True,Dijkstra,A* Original,runtime_ms,0.069500005338341,0.22529999841935933,-224.17263469628585,loss
+80,16,disconnected,True,Dijkstra,A* Original,expanded_nodes,11.0,9.0,18.181818181818183,win
+80,16,disconnected,True,Dijkstra,A* Original,examined_edges,41.0,33.0,19.51219512195122,win
+80,16,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.069500005338341,0.14869999722577631,-113.95681410652085,loss
+80,16,disconnected,True,Dijkstra,A* Cached,expanded_nodes,11.0,9.0,18.181818181818183,win
+80,16,disconnected,True,Dijkstra,A* Cached,examined_edges,41.0,33.0,19.51219512195122,win
+80,16,disconnected,True,A* Original,A* Cached,runtime_ms,0.22529999841935933,0.14869999722577631,33.99911306302123,win
+80,16,disconnected,True,A* Original,A* Cached,expanded_nodes,9.0,9.0,0.0,tie
+80,16,disconnected,True,A* Original,A* Cached,examined_edges,33.0,33.0,0.0,tie
+81,17,disconnected,False,Dijkstra,A* Original,runtime_ms,0.08319999324157834,0.2364999963901937,-184.25482644391042,loss
+81,17,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+81,17,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+81,17,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.08319999324157834,0.18730000010691583,-125.12021072294341,loss
+81,17,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+81,17,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+81,17,disconnected,False,A* Original,A* Cached,runtime_ms,0.2364999963901937,0.18730000010691583,20.803381409826486,win
+81,17,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+81,17,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+82,17,disconnected,False,Dijkstra,A* Original,runtime_ms,0.08189998334273696,0.23410000721924007,-185.8364527860438,loss
+82,17,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+82,17,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+82,17,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.08189998334273696,0.17040001694113016,-108.05867105984161,loss
+82,17,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+82,17,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+82,17,disconnected,False,A* Original,A* Cached,runtime_ms,0.23410000721924007,0.17040001694113016,27.210588771342238,win
+82,17,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+82,17,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+83,17,disconnected,True,Dijkstra,A* Original,runtime_ms,0.060699996538460255,0.20810001296922565,-242.83364882462712,loss
+83,17,disconnected,True,Dijkstra,A* Original,expanded_nodes,8.0,7.0,12.5,win
+83,17,disconnected,True,Dijkstra,A* Original,examined_edges,30.0,26.0,13.333333333333334,win
+83,17,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.060699996538460255,0.14910000027157366,-145.63428134151886,loss
+83,17,disconnected,True,Dijkstra,A* Cached,expanded_nodes,8.0,7.0,12.5,win
+83,17,disconnected,True,Dijkstra,A* Cached,examined_edges,30.0,26.0,13.333333333333334,win
+83,17,disconnected,True,A* Original,A* Cached,runtime_ms,0.20810001296922565,0.14910000027157366,28.351758299206377,win
+83,17,disconnected,True,A* Original,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+83,17,disconnected,True,A* Original,A* Cached,examined_edges,26.0,26.0,0.0,tie
+84,17,disconnected,True,Dijkstra,A* Original,runtime_ms,0.0805000017862767,0.23330000112764537,-189.81365956617577,loss
+84,17,disconnected,True,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+84,17,disconnected,True,Dijkstra,A* Original,examined_edges,55.0,55.0,0.0,tie
+84,17,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.0805000017862767,0.16930000856518745,-110.31056497945197,loss
+84,17,disconnected,True,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+84,17,disconnected,True,Dijkstra,A* Cached,examined_edges,55.0,55.0,0.0,tie
+84,17,disconnected,True,A* Original,A* Cached,runtime_ms,0.23330000112764537,0.16930000856518745,27.43248703519792,win
+84,17,disconnected,True,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+84,17,disconnected,True,A* Original,A* Cached,examined_edges,55.0,55.0,0.0,tie
+85,17,disconnected,True,Dijkstra,A* Original,runtime_ms,0.07839998579584062,0.22059999173507094,-181.3775914571333,loss
+85,17,disconnected,True,Dijkstra,A* Original,expanded_nodes,13.0,10.0,23.076923076923077,win
+85,17,disconnected,True,Dijkstra,A* Original,examined_edges,48.0,40.0,16.666666666666668,win
+85,17,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.07839998579584062,0.15169999096542597,-93.49492149203189,loss
+85,17,disconnected,True,Dijkstra,A* Cached,expanded_nodes,13.0,10.0,23.076923076923077,win
+85,17,disconnected,True,Dijkstra,A* Cached,examined_edges,48.0,40.0,16.666666666666668,win
+85,17,disconnected,True,A* Original,A* Cached,runtime_ms,0.22059999173507094,0.15169999096542597,31.23300242567111,win
+85,17,disconnected,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+85,17,disconnected,True,A* Original,A* Cached,examined_edges,40.0,40.0,0.0,tie
+86,18,disconnected,False,Dijkstra,A* Original,runtime_ms,0.08520000847056508,0.31740000122226775,-272.53517566482776,loss
+86,18,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+86,18,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+86,18,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.08520000847056508,0.19180000526830554,-125.11735469435857,loss
+86,18,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+86,18,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+86,18,disconnected,False,A* Original,A* Cached,runtime_ms,0.31740000122226775,0.19180000526830554,39.571517161402745,win
+86,18,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+86,18,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+87,18,disconnected,False,Dijkstra,A* Original,runtime_ms,0.11900000390596688,0.33480001729913056,-181.34454311756798,loss
+87,18,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+87,18,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+87,18,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.11900000390596688,0.2862999972421676,-140.5882250797237,loss
+87,18,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+87,18,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+87,18,disconnected,False,A* Original,A* Cached,runtime_ms,0.33480001729913056,0.2862999972421676,14.486265696226091,win
+87,18,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+87,18,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+88,18,disconnected,True,Dijkstra,A* Original,runtime_ms,0.10369997471570969,0.31889998354017735,-207.521756311351,loss
+88,18,disconnected,True,Dijkstra,A* Original,expanded_nodes,4.0,3.0,25.0,win
+88,18,disconnected,True,Dijkstra,A* Original,examined_edges,13.0,9.0,30.76923076923077,win
+88,18,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.10369997471570969,0.1365999924018979,-31.72615786684868,loss
+88,18,disconnected,True,Dijkstra,A* Cached,expanded_nodes,4.0,3.0,25.0,win
+88,18,disconnected,True,Dijkstra,A* Cached,examined_edges,13.0,9.0,30.76923076923077,win
+88,18,disconnected,True,A* Original,A* Cached,runtime_ms,0.31889998354017735,0.1365999924018979,57.16525573771689,win
+88,18,disconnected,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+88,18,disconnected,True,A* Original,A* Cached,examined_edges,9.0,9.0,0.0,tie
+89,18,disconnected,True,Dijkstra,A* Original,runtime_ms,0.051000009989365935,0.1922000083141029,-276.8626875841372,loss
+89,18,disconnected,True,Dijkstra,A* Original,expanded_nodes,5.0,3.0,40.0,win
+89,18,disconnected,True,Dijkstra,A* Original,examined_edges,19.0,8.0,57.89473684210526,win
+89,18,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.051000009989365935,0.12199999764561653,-139.2156348029243,loss
+89,18,disconnected,True,Dijkstra,A* Cached,expanded_nodes,5.0,3.0,40.0,win
+89,18,disconnected,True,Dijkstra,A* Cached,examined_edges,19.0,8.0,57.89473684210526,win
+89,18,disconnected,True,A* Original,A* Cached,runtime_ms,0.1922000083141029,0.12199999764561653,36.5244576648311,win
+89,18,disconnected,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+89,18,disconnected,True,A* Original,A* Cached,examined_edges,8.0,8.0,0.0,tie
+90,18,disconnected,True,Dijkstra,A* Original,runtime_ms,0.0703000114299357,0.2120999852195382,-201.70690004926536,loss
+90,18,disconnected,True,Dijkstra,A* Original,expanded_nodes,10.0,7.0,30.0,win
+90,18,disconnected,True,Dijkstra,A* Original,examined_edges,39.0,25.0,35.8974358974359,win
+90,18,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.0703000114299357,0.1446999958716333,-105.83210859908341,loss
+90,18,disconnected,True,Dijkstra,A* Cached,expanded_nodes,10.0,7.0,30.0,win
+90,18,disconnected,True,Dijkstra,A* Cached,examined_edges,39.0,25.0,35.8974358974359,win
+90,18,disconnected,True,A* Original,A* Cached,runtime_ms,0.2120999852195382,0.1446999958716333,31.777460652880883,win
+90,18,disconnected,True,A* Original,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+90,18,disconnected,True,A* Original,A* Cached,examined_edges,25.0,25.0,0.0,tie
+91,19,disconnected,False,Dijkstra,A* Original,runtime_ms,0.0900000159163028,0.27260000933893025,-202.88884570024936,loss
+91,19,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+91,19,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+91,19,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.0900000159163028,0.16549997963011265,-83.8888337353434,loss
+91,19,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+91,19,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+91,19,disconnected,False,A* Original,A* Cached,runtime_ms,0.27260000933893025,0.16549997963011265,39.28834410847636,win
+91,19,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+91,19,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+92,19,disconnected,False,Dijkstra,A* Original,runtime_ms,0.076299998909235,0.23970002075657248,-214.1546843817324,loss
+92,19,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+92,19,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+92,19,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.076299998909235,0.16220001270994544,-112.58193319621856,loss
+92,19,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+92,19,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+92,19,disconnected,False,A* Original,A* Cached,runtime_ms,0.23970002075657248,0.16220001270994544,32.33208232607215,win
+92,19,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+92,19,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+93,19,disconnected,True,Dijkstra,A* Original,runtime_ms,0.05699999746866524,0.20740000763908029,-263.85967868348564,loss
+93,19,disconnected,True,Dijkstra,A* Original,expanded_nodes,7.0,6.0,14.285714285714286,win
+93,19,disconnected,True,Dijkstra,A* Original,examined_edges,28.0,22.0,21.428571428571427,win
+93,19,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.05699999746866524,0.13669999316334724,-139.82456005984156,loss
+93,19,disconnected,True,Dijkstra,A* Cached,expanded_nodes,7.0,6.0,14.285714285714286,win
+93,19,disconnected,True,Dijkstra,A* Cached,examined_edges,28.0,22.0,21.428571428571427,win
+93,19,disconnected,True,A* Original,A* Cached,runtime_ms,0.20740000763908029,0.13669999316334724,34.088723178239206,win
+93,19,disconnected,True,A* Original,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+93,19,disconnected,True,A* Original,A* Cached,examined_edges,22.0,22.0,0.0,tie
+94,19,disconnected,True,Dijkstra,A* Original,runtime_ms,0.05400000372901559,0.20549999317154288,-280.5555166306821,loss
+94,19,disconnected,True,Dijkstra,A* Original,expanded_nodes,6.0,6.0,0.0,tie
+94,19,disconnected,True,Dijkstra,A* Original,examined_edges,19.0,19.0,0.0,tie
+94,19,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.05400000372901559,0.1346999779343605,-149.44438635655638,loss
+94,19,disconnected,True,Dijkstra,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+94,19,disconnected,True,Dijkstra,A* Cached,examined_edges,19.0,19.0,0.0,tie
+94,19,disconnected,True,A* Original,A* Cached,runtime_ms,0.20549999317154288,0.1346999779343605,34.4525633040199,win
+94,19,disconnected,True,A* Original,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+94,19,disconnected,True,A* Original,A* Cached,examined_edges,19.0,19.0,0.0,tie
+95,19,disconnected,True,Dijkstra,A* Original,runtime_ms,0.05740000051446259,0.21440000273287296,-273.51916517640524,loss
+95,19,disconnected,True,Dijkstra,A* Original,expanded_nodes,8.0,8.0,0.0,tie
+95,19,disconnected,True,Dijkstra,A* Original,examined_edges,26.0,26.0,0.0,tie
+95,19,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.05740000051446259,0.1416000013705343,-146.68989564705066,loss
+95,19,disconnected,True,Dijkstra,A* Cached,expanded_nodes,8.0,8.0,0.0,tie
+95,19,disconnected,True,Dijkstra,A* Cached,examined_edges,26.0,26.0,0.0,tie
+95,19,disconnected,True,A* Original,A* Cached,runtime_ms,0.21440000273287296,0.1416000013705343,33.955224083202204,win
+95,19,disconnected,True,A* Original,A* Cached,expanded_nodes,8.0,8.0,0.0,tie
+95,19,disconnected,True,A* Original,A* Cached,examined_edges,26.0,26.0,0.0,tie
+96,20,disconnected,False,Dijkstra,A* Original,runtime_ms,0.08289999095723033,0.23430000874213874,-182.62971568117365,loss
+96,20,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+96,20,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+96,20,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.08289999095723033,0.18330002785660326,-121.10982852962096,loss
+96,20,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+96,20,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+96,20,disconnected,False,A* Original,A* Cached,runtime_ms,0.23430000874213874,0.18330002785660326,21.76695645865896,win
+96,20,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+96,20,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+97,20,disconnected,False,Dijkstra,A* Original,runtime_ms,0.08239998714998364,0.24059999850578606,-191.990334983728,loss
+97,20,disconnected,False,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+97,20,disconnected,False,Dijkstra,A* Original,examined_edges,60.0,60.0,0.0,tie
+97,20,disconnected,False,Dijkstra,A* Cached,runtime_ms,0.08239998714998364,0.1795999996829778,-117.96119865415955,loss
+97,20,disconnected,False,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+97,20,disconnected,False,Dijkstra,A* Cached,examined_edges,60.0,60.0,0.0,tie
+97,20,disconnected,False,A* Original,A* Cached,runtime_ms,0.24059999850578606,0.1795999996829778,25.353283126201394,win
+97,20,disconnected,False,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+97,20,disconnected,False,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+98,20,disconnected,True,Dijkstra,A* Original,runtime_ms,0.04350001108832657,0.28619999648071826,-557.9308586832092,loss
+98,20,disconnected,True,Dijkstra,A* Original,expanded_nodes,3.0,3.0,0.0,tie
+98,20,disconnected,True,Dijkstra,A* Original,examined_edges,7.0,7.0,0.0,tie
+98,20,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.04350001108832657,0.1336999994236976,-207.3562421678936,loss
+98,20,disconnected,True,Dijkstra,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+98,20,disconnected,True,Dijkstra,A* Cached,examined_edges,7.0,7.0,0.0,tie
+98,20,disconnected,True,A* Original,A* Cached,runtime_ms,0.28619999648071826,0.1336999994236976,53.28441611888518,win
+98,20,disconnected,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+98,20,disconnected,True,A* Original,A* Cached,examined_edges,7.0,7.0,0.0,tie
+99,20,disconnected,True,Dijkstra,A* Original,runtime_ms,0.056100019719451666,0.20599999697878957,-267.20129156632504,loss
+99,20,disconnected,True,Dijkstra,A* Original,expanded_nodes,6.0,5.0,16.666666666666668,win
+99,20,disconnected,True,Dijkstra,A* Original,examined_edges,23.0,19.0,17.391304347826086,win
+99,20,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.056100019719451666,0.14050002209842205,-150.4455841567311,loss
+99,20,disconnected,True,Dijkstra,A* Cached,expanded_nodes,6.0,5.0,16.666666666666668,win
+99,20,disconnected,True,Dijkstra,A* Cached,examined_edges,23.0,19.0,17.391304347826086,win
+99,20,disconnected,True,A* Original,A* Cached,runtime_ms,0.20599999697878957,0.14050002209842205,31.796104777181917,win
+99,20,disconnected,True,A* Original,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+99,20,disconnected,True,A* Original,A* Cached,examined_edges,19.0,19.0,0.0,tie
+100,20,disconnected,True,Dijkstra,A* Original,runtime_ms,0.0850000069476664,0.23820000933483243,-180.23528219414104,loss
+100,20,disconnected,True,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+100,20,disconnected,True,Dijkstra,A* Original,examined_edges,56.0,56.0,0.0,tie
+100,20,disconnected,True,Dijkstra,A* Cached,runtime_ms,0.0850000069476664,0.17030001617968082,-100.35294383509017,loss
+100,20,disconnected,True,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+100,20,disconnected,True,Dijkstra,A* Cached,examined_edges,56.0,56.0,0.0,tie
+100,20,disconnected,True,A* Original,A* Cached,runtime_ms,0.23820000933483243,0.17030001617968082,28.505453607982904,win
+100,20,disconnected,True,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+100,20,disconnected,True,A* Original,A* Cached,examined_edges,56.0,56.0,0.0,tie
+101,21,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.16460000188089907,0.534099992364645,-224.48358825117631,loss
+101,21,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,27.0,23.0,14.814814814814815,win
+101,21,parallel_edges,True,Dijkstra,A* Original,examined_edges,162.0,136.0,16.049382716049383,win
+101,21,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.16460000188089907,0.31519998447038233,-91.49452057628413,loss
+101,21,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,27.0,23.0,14.814814814814815,win
+101,21,parallel_edges,True,Dijkstra,A* Cached,examined_edges,162.0,136.0,16.049382716049383,win
+101,21,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.534099992364645,0.31519998447038233,40.984836364650896,win
+101,21,parallel_edges,True,A* Original,A* Cached,expanded_nodes,23.0,23.0,0.0,tie
+101,21,parallel_edges,True,A* Original,A* Cached,examined_edges,136.0,136.0,0.0,tie
+102,21,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.06120000034570694,0.3699999942909926,-504.5751506551215,loss
+102,21,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,3.0,3.0,0.0,tie
+102,21,parallel_edges,True,Dijkstra,A* Original,examined_edges,14.0,14.0,0.0,tie
+102,21,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.06120000034570694,0.20979999681003392,-242.8104503675072,loss
+102,21,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+102,21,parallel_edges,True,Dijkstra,A* Cached,examined_edges,14.0,14.0,0.0,tie
+102,21,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3699999942909926,0.20979999681003392,43.297297284541784,win
+102,21,parallel_edges,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+102,21,parallel_edges,True,A* Original,A* Cached,examined_edges,14.0,14.0,0.0,tie
+103,21,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.09369998588226736,0.2997000119648874,-219.85064794081828,loss
+103,21,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,11.0,9.0,18.181818181818183,win
+103,21,parallel_edges,True,Dijkstra,A* Original,examined_edges,60.0,44.0,26.666666666666668,win
+103,21,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.09369998588226736,0.20619999850168824,-120.06406570943936,loss
+103,21,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,11.0,9.0,18.181818181818183,win
+103,21,parallel_edges,True,Dijkstra,A* Cached,examined_edges,60.0,44.0,26.666666666666668,win
+103,21,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.2997000119648874,0.20619999850168824,31.19786777791438,win
+103,21,parallel_edges,True,A* Original,A* Cached,expanded_nodes,9.0,9.0,0.0,tie
+103,21,parallel_edges,True,A* Original,A* Cached,examined_edges,44.0,44.0,0.0,tie
+104,21,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.08860000525601208,0.2986000035889447,-237.02030008478215,loss
+104,21,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,12.0,9.0,25.0,win
+104,21,parallel_edges,True,Dijkstra,A* Original,examined_edges,64.0,48.0,25.0,win
+104,21,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.08860000525601208,0.19619998056441545,-121.44466018652072,loss
+104,21,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,12.0,9.0,25.0,win
+104,21,parallel_edges,True,Dijkstra,A* Cached,examined_edges,64.0,48.0,25.0,win
+104,21,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.2986000035889447,0.19619998056441545,34.29337635423942,win
+104,21,parallel_edges,True,A* Original,A* Cached,expanded_nodes,9.0,9.0,0.0,tie
+104,21,parallel_edges,True,A* Original,A* Cached,examined_edges,48.0,48.0,0.0,tie
+105,21,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.08560001151636243,0.3501000173855573,-308.99529238805735,loss
+105,21,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,9.0,7.0,22.22222222222222,win
+105,21,parallel_edges,True,Dijkstra,A* Original,examined_edges,48.0,36.0,25.0,win
+105,21,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.08560001151636243,0.1838000025600195,-114.71960027118239,loss
+105,21,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,9.0,7.0,22.22222222222222,win
+105,21,parallel_edges,True,Dijkstra,A* Cached,examined_edges,48.0,36.0,25.0,win
+105,21,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3501000173855573,0.1838000025600195,47.500715957518885,win
+105,21,parallel_edges,True,A* Original,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+105,21,parallel_edges,True,A* Original,A* Cached,examined_edges,36.0,36.0,0.0,tie
+106,22,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.08620001608505845,0.29200001154094934,-238.74704994581018,loss
+106,22,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,7.0,5.0,28.571428571428573,win
+106,22,parallel_edges,True,Dijkstra,A* Original,examined_edges,48.0,38.0,20.833333333333332,win
+106,22,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.08620001608505845,0.1831000263337046,-112.41298395238047,loss
+106,22,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,7.0,5.0,28.571428571428573,win
+106,22,parallel_edges,True,Dijkstra,A* Cached,examined_edges,48.0,38.0,20.833333333333332,win
+106,22,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.29200001154094934,0.1831000263337046,37.294514007912255,win
+106,22,parallel_edges,True,A* Original,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+106,22,parallel_edges,True,A* Original,A* Cached,examined_edges,38.0,38.0,0.0,tie
+107,22,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.1399999891873449,0.3797000099439174,-171.21431376384692,loss
+107,22,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,23.0,21.0,8.695652173913043,win
+107,22,parallel_edges,True,Dijkstra,A* Original,examined_edges,126.0,114.0,9.523809523809524,win
+107,22,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.1399999891873449,0.2587999915704131,-84.85715111312805,loss
+107,22,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,23.0,21.0,8.695652173913043,win
+107,22,parallel_edges,True,Dijkstra,A* Cached,examined_edges,126.0,114.0,9.523809523809524,win
+107,22,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3797000099439174,0.2587999915704131,31.84093105274385,win
+107,22,parallel_edges,True,A* Original,A* Cached,expanded_nodes,21.0,21.0,0.0,tie
+107,22,parallel_edges,True,A* Original,A* Cached,examined_edges,114.0,114.0,0.0,tie
+108,22,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.145800004247576,0.5988999910186976,-310.7681574561097,loss
+108,22,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,21.0,18.0,14.285714285714286,win
+108,22,parallel_edges,True,Dijkstra,A* Original,examined_edges,116.0,92.0,20.689655172413794,win
+108,22,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.145800004247576,0.3510999958962202,-140.80931801622867,loss
+108,22,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,21.0,18.0,14.285714285714286,win
+108,22,parallel_edges,True,Dijkstra,A* Cached,examined_edges,116.0,92.0,20.689655172413794,win
+108,22,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.5988999910186976,0.3510999958962202,41.3758555415876,win
+108,22,parallel_edges,True,A* Original,A* Cached,expanded_nodes,18.0,18.0,0.0,tie
+108,22,parallel_edges,True,A* Original,A* Cached,examined_edges,92.0,92.0,0.0,tie
+109,22,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.09699998190626502,0.3100000030826777,-219.5876916577605,loss
+109,22,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,13.0,12.0,7.6923076923076925,win
+109,22,parallel_edges,True,Dijkstra,A* Original,examined_edges,68.0,60.0,11.764705882352942,win
+109,22,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.09699998190626502,0.2162999880965799,-122.98972004510195,loss
+109,22,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,13.0,12.0,7.6923076923076925,win
+109,22,parallel_edges,True,Dijkstra,A* Cached,examined_edges,68.0,60.0,11.764705882352942,win
+109,22,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3100000030826777,0.2162999880965799,30.22581098526886,win
+109,22,parallel_edges,True,A* Original,A* Cached,expanded_nodes,12.0,12.0,0.0,tie
+109,22,parallel_edges,True,A* Original,A* Cached,examined_edges,60.0,60.0,0.0,tie
+110,22,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.11399999493733048,0.3357999958097935,-194.5614129144424,loss
+110,22,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,19.0,18.0,5.2631578947368425,win
+110,22,parallel_edges,True,Dijkstra,A* Original,examined_edges,102.0,98.0,3.9215686274509802,win
+110,22,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.11399999493733048,0.23460001102648675,-105.78949249555146,loss
+110,22,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,19.0,18.0,5.2631578947368425,win
+110,22,parallel_edges,True,Dijkstra,A* Cached,examined_edges,102.0,98.0,3.9215686274509802,win
+110,22,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3357999958097935,0.23460001102648675,30.136982145952505,win
+110,22,parallel_edges,True,A* Original,A* Cached,expanded_nodes,18.0,18.0,0.0,tie
+110,22,parallel_edges,True,A* Original,A* Cached,examined_edges,98.0,98.0,0.0,tie
+111,23,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.0709999876562506,0.2776999899651855,-291.1268144294357,loss
+111,23,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,6.0,6.0,0.0,tie
+111,23,parallel_edges,True,Dijkstra,A* Original,examined_edges,36.0,36.0,0.0,tie
+111,23,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.0709999876562506,0.19300001440569758,-171.83105346456568,loss
+111,23,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+111,23,parallel_edges,True,Dijkstra,A* Cached,examined_edges,36.0,36.0,0.0,tie
+111,23,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.2776999899651855,0.19300001440569758,30.500532452344178,win
+111,23,parallel_edges,True,A* Original,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+111,23,parallel_edges,True,A* Original,A* Cached,examined_edges,36.0,36.0,0.0,tie
+112,23,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.11909997556358576,0.3364000003784895,-182.4517795126586,loss
+112,23,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,20.0,19.0,5.0,win
+112,23,parallel_edges,True,Dijkstra,A* Original,examined_edges,112.0,106.0,5.357142857142857,win
+112,23,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.11909997556358576,0.24309998843818903,-104.11422192811573,loss
+112,23,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,20.0,19.0,5.0,win
+112,23,parallel_edges,True,Dijkstra,A* Cached,examined_edges,112.0,106.0,5.357142857142857,win
+112,23,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3364000003784895,0.24309998843818903,27.734842995043696,win
+112,23,parallel_edges,True,A* Original,A* Cached,expanded_nodes,19.0,19.0,0.0,tie
+112,23,parallel_edges,True,A* Original,A* Cached,examined_edges,106.0,106.0,0.0,tie
+113,23,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.06250001024454832,0.28639999800361693,-358.2399216944108,loss
+113,23,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,4.0,4.0,0.0,tie
+113,23,parallel_edges,True,Dijkstra,A* Original,examined_edges,18.0,18.0,0.0,tie
+113,23,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.06250001024454832,0.19449999672360718,-211.19994374812572,loss
+113,23,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,4.0,4.0,0.0,tie
+113,23,parallel_edges,True,Dijkstra,A* Cached,examined_edges,18.0,18.0,0.0,tie
+113,23,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.28639999800361693,0.19449999672360718,32.08798949741932,win
+113,23,parallel_edges,True,A* Original,A* Cached,expanded_nodes,4.0,4.0,0.0,tie
+113,23,parallel_edges,True,A* Original,A* Cached,examined_edges,18.0,18.0,0.0,tie
+114,23,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.10470001143403351,0.3879000141751021,-270.48707909597454,loss
+114,23,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,13.0,11.0,15.384615384615385,win
+114,23,parallel_edges,True,Dijkstra,A* Original,examined_edges,62.0,58.0,6.451612903225806,win
+114,23,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.10470001143403351,0.29669998912140727,-183.38104748760585,loss
+114,23,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,13.0,11.0,15.384615384615385,win
+114,23,parallel_edges,True,Dijkstra,A* Cached,examined_edges,62.0,58.0,6.451612903225806,win
+114,23,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3879000141751021,0.29669998912140727,23.51121983009936,win
+114,23,parallel_edges,True,A* Original,A* Cached,expanded_nodes,11.0,11.0,0.0,tie
+114,23,parallel_edges,True,A* Original,A* Cached,examined_edges,58.0,58.0,0.0,tie
+115,23,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.10889998520724475,0.34849997609853745,-220.01838699547673,loss
+115,23,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,14.0,13.0,7.142857142857143,win
+115,23,parallel_edges,True,Dijkstra,A* Original,examined_edges,78.0,74.0,5.128205128205129,win
+115,23,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.10889998520724475,0.22189997253008187,-103.76492440085254,loss
+115,23,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,14.0,13.0,7.142857142857143,win
+115,23,parallel_edges,True,Dijkstra,A* Cached,examined_edges,78.0,74.0,5.128205128205129,win
+115,23,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.34849997609853745,0.22189997253008187,36.32711972773845,win
+115,23,parallel_edges,True,A* Original,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+115,23,parallel_edges,True,A* Original,A* Cached,examined_edges,74.0,74.0,0.0,tie
+116,24,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.05240002064965665,0.26729999808594584,-410.11429913949337,loss
+116,24,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,3.0,3.0,0.0,tie
+116,24,parallel_edges,True,Dijkstra,A* Original,examined_edges,8.0,8.0,0.0,tie
+116,24,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.05240002064965665,0.16009999671950936,-205.53422448042184,loss
+116,24,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+116,24,parallel_edges,True,Dijkstra,A* Cached,examined_edges,8.0,8.0,0.0,tie
+116,24,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.26729999808594584,0.16009999671950936,40.104752014239864,win
+116,24,parallel_edges,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+116,24,parallel_edges,True,A* Original,A* Cached,examined_edges,8.0,8.0,0.0,tie
+117,24,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.13959998614154756,0.3603000077418983,-158.09458704141397,loss
+117,24,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,25.0,21.0,16.0,win
+117,24,parallel_edges,True,Dijkstra,A* Original,examined_edges,144.0,116.0,19.444444444444443,win
+117,24,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.13959998614154756,0.2544999879319221,-82.30659971117156,loss
+117,24,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,25.0,21.0,16.0,win
+117,24,parallel_edges,True,Dijkstra,A* Cached,examined_edges,144.0,116.0,19.444444444444443,win
+117,24,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3603000077418983,0.2544999879319221,29.364423407330676,win
+117,24,parallel_edges,True,A* Original,A* Cached,expanded_nodes,21.0,21.0,0.0,tie
+117,24,parallel_edges,True,A* Original,A* Cached,examined_edges,116.0,116.0,0.0,tie
+118,24,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.14799999189563096,0.4231999919284135,-185.9459561503575,loss
+118,24,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,28.0,27.0,3.5714285714285716,win
+118,24,parallel_edges,True,Dijkstra,A* Original,examined_edges,164.0,160.0,2.4390243902439024,win
+118,24,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.14799999189563096,0.281700020423159,-90.33786206002823,loss
+118,24,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,28.0,27.0,3.5714285714285716,win
+118,24,parallel_edges,True,Dijkstra,A* Cached,examined_edges,164.0,160.0,2.4390243902439024,win
+118,24,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.4231999919284135,0.281700020423159,33.435721692827904,win
+118,24,parallel_edges,True,A* Original,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+118,24,parallel_edges,True,A* Original,A* Cached,examined_edges,160.0,160.0,0.0,tie
+119,24,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.139000010676682,0.3955000138375908,-184.53236220070167,loss
+119,24,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,23.0,21.0,8.695652173913043,win
+119,24,parallel_edges,True,Dijkstra,A* Original,examined_edges,116.0,100.0,13.793103448275861,win
+119,24,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.139000010676682,0.2784999960567802,-100.35969400360636,loss
+119,24,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,23.0,21.0,8.695652173913043,win
+119,24,parallel_edges,True,Dijkstra,A* Cached,examined_edges,116.0,100.0,13.793103448275861,win
+119,24,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3955000138375908,0.2784999960567802,29.58281003470604,win
+119,24,parallel_edges,True,A* Original,A* Cached,expanded_nodes,21.0,21.0,0.0,tie
+119,24,parallel_edges,True,A* Original,A* Cached,examined_edges,100.0,100.0,0.0,tie
+120,24,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.1084999821614474,0.599599996348843,-452.6268156031964,loss
+120,24,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,9.0,7.0,22.22222222222222,win
+120,24,parallel_edges,True,Dijkstra,A* Original,examined_edges,58.0,38.0,34.48275862068966,win
+120,24,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.1084999821614474,0.29930000891909003,-175.85258813566733,loss
+120,24,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,9.0,7.0,22.22222222222222,win
+120,24,parallel_edges,True,Dijkstra,A* Cached,examined_edges,58.0,38.0,34.48275862068966,win
+120,24,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.599599996348843,0.29930000891909003,50.08338713448567,win
+120,24,parallel_edges,True,A* Original,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+120,24,parallel_edges,True,A* Original,A* Cached,examined_edges,38.0,38.0,0.0,tie
+121,25,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.10000000474974513,0.3108000091742724,-210.79999441206482,loss
+121,25,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,12.0,11.0,8.333333333333334,win
+121,25,parallel_edges,True,Dijkstra,A* Original,examined_edges,60.0,56.0,6.666666666666667,win
+121,25,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.10000000474974513,0.2046999870799482,-104.69997735722097,loss
+121,25,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,12.0,11.0,8.333333333333334,win
+121,25,parallel_edges,True,Dijkstra,A* Cached,examined_edges,60.0,56.0,6.666666666666667,win
+121,25,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3108000091742724,0.2046999870799482,34.13771523887942,win
+121,25,parallel_edges,True,A* Original,A* Cached,expanded_nodes,11.0,11.0,0.0,tie
+121,25,parallel_edges,True,A* Original,A* Cached,examined_edges,56.0,56.0,0.0,tie
+122,25,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.10710000060498714,0.32660001306794584,-204.94865660415095,loss
+122,25,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,16.0,15.0,6.25,win
+122,25,parallel_edges,True,Dijkstra,A* Original,examined_edges,92.0,86.0,6.521739130434782,win
+122,25,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.10710000060498714,0.22459999308921397,-109.71054324975924,loss
+122,25,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,16.0,15.0,6.25,win
+122,25,parallel_edges,True,Dijkstra,A* Cached,examined_edges,92.0,86.0,6.521739130434782,win
+122,25,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.32660001306794584,0.22459999308921397,31.23086830909336,win
+122,25,parallel_edges,True,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+122,25,parallel_edges,True,A* Original,A* Cached,examined_edges,86.0,86.0,0.0,tie
+123,25,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.14170000213198364,0.3522000042721629,-148.5532808560675,loss
+123,25,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,24.0,23.0,4.166666666666667,win
+123,25,parallel_edges,True,Dijkstra,A* Original,examined_edges,146.0,136.0,6.8493150684931505,win
+123,25,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.14170000213198364,0.2573000092525035,-81.58080831420635,loss
+123,25,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,24.0,23.0,4.166666666666667,win
+123,25,parallel_edges,True,Dijkstra,A* Cached,examined_edges,146.0,136.0,6.8493150684931505,win
+123,25,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3522000042721629,0.2573000092525035,26.94491591951411,win
+123,25,parallel_edges,True,A* Original,A* Cached,expanded_nodes,23.0,23.0,0.0,tie
+123,25,parallel_edges,True,A* Original,A* Cached,examined_edges,136.0,136.0,0.0,tie
+124,25,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.07880001794546843,0.2693000133149326,-241.7512081041592,loss
+124,25,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,9.0,5.0,44.44444444444444,win
+124,25,parallel_edges,True,Dijkstra,A* Original,examined_edges,46.0,24.0,47.82608695652174,win
+124,25,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.07880001794546843,0.17139999545179307,-117.51263504839065,loss
+124,25,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,9.0,5.0,44.44444444444444,win
+124,25,parallel_edges,True,Dijkstra,A* Cached,examined_edges,46.0,24.0,47.82608695652174,win
+124,25,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.2693000133149326,0.17139999545179307,36.35351393341762,win
+124,25,parallel_edges,True,A* Original,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+124,25,parallel_edges,True,A* Original,A* Cached,examined_edges,24.0,24.0,0.0,tie
+125,25,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.04710000939667225,0.25599999935366213,-443.52430632795006,loss
+125,25,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,2.0,2.0,0.0,tie
+125,25,parallel_edges,True,Dijkstra,A* Original,examined_edges,6.0,6.0,0.0,tie
+125,25,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.04710000939667225,0.15890001668594778,-237.36727172961992,loss
+125,25,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+125,25,parallel_edges,True,Dijkstra,A* Cached,examined_edges,6.0,6.0,0.0,tie
+125,25,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.25599999935366213,0.15890001668594778,37.92968082533916,win
+125,25,parallel_edges,True,A* Original,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+125,25,parallel_edges,True,A* Original,A* Cached,examined_edges,6.0,6.0,0.0,tie
+126,26,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.09300000965595245,0.3274999908171594,-252.15049119750046,loss
+126,26,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,12.0,12.0,0.0,tie
+126,26,parallel_edges,True,Dijkstra,A* Original,examined_edges,68.0,68.0,0.0,tie
+126,26,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.09300000965595245,0.2306999813299626,-148.0644702978229,loss
+126,26,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,12.0,12.0,0.0,tie
+126,26,parallel_edges,True,Dijkstra,A* Cached,examined_edges,68.0,68.0,0.0,tie
+126,26,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3274999908171594,0.2306999813299626,29.557255634012968,win
+126,26,parallel_edges,True,A* Original,A* Cached,expanded_nodes,12.0,12.0,0.0,tie
+126,26,parallel_edges,True,A* Original,A* Cached,examined_edges,68.0,68.0,0.0,tie
+127,26,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.11059999815188348,0.32890000147745013,-197.37794482218902,loss
+127,26,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,17.0,16.0,5.882352941176471,win
+127,26,parallel_edges,True,Dijkstra,A* Original,examined_edges,92.0,84.0,8.695652173913043,win
+127,26,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.11059999815188348,0.2266000083182007,-104.8824702573847,loss
+127,26,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,17.0,16.0,5.882352941176471,win
+127,26,parallel_edges,True,Dijkstra,A* Cached,examined_edges,92.0,84.0,8.695652173913043,win
+127,26,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.32890000147745013,0.2266000083182007,31.10367671015753,win
+127,26,parallel_edges,True,A* Original,A* Cached,expanded_nodes,16.0,16.0,0.0,tie
+127,26,parallel_edges,True,A* Original,A* Cached,examined_edges,84.0,84.0,0.0,tie
+128,26,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.08149998029693961,0.3001999866683036,-268.34363097333943,loss
+128,26,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,11.0,10.0,9.090909090909092,win
+128,26,parallel_edges,True,Dijkstra,A* Original,examined_edges,58.0,56.0,3.4482758620689653,win
+128,26,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.08149998029693961,0.19559997599571943,-140.00002856818404,loss
+128,26,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,11.0,10.0,9.090909090909092,win
+128,26,parallel_edges,True,Dijkstra,A* Cached,examined_edges,58.0,56.0,3.4482758620689653,win
+128,26,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3001999866683036,0.19559997599571943,34.84344281072824,win
+128,26,parallel_edges,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+128,26,parallel_edges,True,A* Original,A* Cached,examined_edges,56.0,56.0,0.0,tie
+129,26,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.11059999815188348,0.3418999840505421,-209.13199797799425,loss
+129,26,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,16.0,16.0,0.0,tie
+129,26,parallel_edges,True,Dijkstra,A* Original,examined_edges,82.0,82.0,0.0,tie
+129,26,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.11059999815188348,0.2243999915663153,-102.89330498735983,loss
+129,26,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,16.0,16.0,0.0,tie
+129,26,parallel_edges,True,Dijkstra,A* Cached,examined_edges,82.0,82.0,0.0,tie
+129,26,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3418999840505421,0.2243999915663153,34.36677331545506,win
+129,26,parallel_edges,True,A* Original,A* Cached,expanded_nodes,16.0,16.0,0.0,tie
+129,26,parallel_edges,True,A* Original,A* Cached,examined_edges,82.0,82.0,0.0,tie
+130,26,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.1419000036548823,0.36490001366473734,-157.15292760119837,loss
+130,26,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,26.0,26.0,0.0,tie
+130,26,parallel_edges,True,Dijkstra,A* Original,examined_edges,144.0,144.0,0.0,tie
+130,26,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.1419000036548823,0.26190001517534256,-84.56660213506022,loss
+130,26,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,26.0,26.0,0.0,tie
+130,26,parallel_edges,True,Dijkstra,A* Cached,examined_edges,144.0,144.0,0.0,tie
+130,26,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.36490001366473734,0.26190001517534256,28.22691001158171,win
+130,26,parallel_edges,True,A* Original,A* Cached,expanded_nodes,26.0,26.0,0.0,tie
+130,26,parallel_edges,True,A* Original,A* Cached,examined_edges,144.0,144.0,0.0,tie
+131,27,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.13680002302862704,0.37739999243058264,-175.87714100867308,loss
+131,27,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,25.0,23.0,8.0,win
+131,27,parallel_edges,True,Dijkstra,A* Original,examined_edges,142.0,136.0,4.225352112676056,win
+131,27,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.13680002302862704,0.2662000188138336,-94.59062427067579,loss
+131,27,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,25.0,23.0,8.0,win
+131,27,parallel_edges,True,Dijkstra,A* Cached,examined_edges,142.0,136.0,4.225352112676056,win
+131,27,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.37739999243058264,0.2662000188138336,29.464752476698234,win
+131,27,parallel_edges,True,A* Original,A* Cached,expanded_nodes,23.0,23.0,0.0,tie
+131,27,parallel_edges,True,A* Original,A* Cached,examined_edges,136.0,136.0,0.0,tie
+132,27,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.1036000030580908,0.3166999958921224,-205.69496770626708,loss
+132,27,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,15.0,13.0,13.333333333333334,win
+132,27,parallel_edges,True,Dijkstra,A* Original,examined_edges,78.0,64.0,17.94871794871795,win
+132,27,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.1036000030580908,0.21379999816417694,-106.37064850692579,loss
+132,27,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,15.0,13.0,13.333333333333334,win
+132,27,parallel_edges,True,Dijkstra,A* Cached,examined_edges,78.0,64.0,17.94871794871795,win
+132,27,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3166999958921224,0.21379999816417694,32.491316407530455,win
+132,27,parallel_edges,True,A* Original,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+132,27,parallel_edges,True,A* Original,A* Cached,examined_edges,64.0,64.0,0.0,tie
+133,27,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.15029998030513525,0.3837000112980604,-155.28946212706234,loss
+133,27,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,27.0,27.0,0.0,tie
+133,27,parallel_edges,True,Dijkstra,A* Original,examined_edges,160.0,160.0,0.0,tie
+133,27,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.15029998030513525,0.2738000184763223,-82.16903150649811,loss
+133,27,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+133,27,parallel_edges,True,Dijkstra,A* Cached,examined_edges,160.0,160.0,0.0,tie
+133,27,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3837000112980604,0.2738000184763223,28.642165646528262,win
+133,27,parallel_edges,True,A* Original,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+133,27,parallel_edges,True,A* Original,A* Cached,examined_edges,160.0,160.0,0.0,tie
+134,27,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.09410001803189516,0.302400003420189,-221.36019710186525,loss
+134,27,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,14.0,10.0,28.571428571428573,win
+134,27,parallel_edges,True,Dijkstra,A* Original,examined_edges,70.0,48.0,31.428571428571427,win
+134,27,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.09410001803189516,0.19829999655485153,-110.73321844384539,loss
+134,27,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,14.0,10.0,28.571428571428573,win
+134,27,parallel_edges,True,Dijkstra,A* Cached,examined_edges,70.0,48.0,31.428571428571427,win
+134,27,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.302400003420189,0.19829999655485153,34.42460505553933,win
+134,27,parallel_edges,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+134,27,parallel_edges,True,A* Original,A* Cached,examined_edges,48.0,48.0,0.0,tie
+135,27,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.1294999965466559,0.3563000063877553,-175.13514740472485,loss
+135,27,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,22.0,22.0,0.0,tie
+135,27,parallel_edges,True,Dijkstra,A* Original,examined_edges,126.0,126.0,0.0,tie
+135,27,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.1294999965466559,0.25359998107887805,-95.83010644136331,loss
+135,27,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+135,27,parallel_edges,True,Dijkstra,A* Cached,examined_edges,126.0,126.0,0.0,tie
+135,27,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3563000063877553,0.25359998107887805,28.824031284779302,win
+135,27,parallel_edges,True,A* Original,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+135,27,parallel_edges,True,A* Original,A* Cached,examined_edges,126.0,126.0,0.0,tie
+136,28,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.1283999881707132,0.3449000068940222,-168.6137372812396,loss
+136,28,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,16.0,16.0,0.0,tie
+136,28,parallel_edges,True,Dijkstra,A* Original,examined_edges,88.0,88.0,0.0,tie
+136,28,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.1283999881707132,0.2373000024817884,-84.81310307154239,loss
+136,28,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,16.0,16.0,0.0,tie
+136,28,parallel_edges,True,Dijkstra,A* Cached,examined_edges,88.0,88.0,0.0,tie
+136,28,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3449000068940222,0.2373000024817884,31.197449191497462,win
+136,28,parallel_edges,True,A* Original,A* Cached,expanded_nodes,16.0,16.0,0.0,tie
+136,28,parallel_edges,True,A* Original,A* Cached,examined_edges,88.0,88.0,0.0,tie
+137,28,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.05269999383017421,0.2621999883558601,-397.5332429844297,loss
+137,28,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,3.0,3.0,0.0,tie
+137,28,parallel_edges,True,Dijkstra,A* Original,examined_edges,8.0,8.0,0.0,tie
+137,28,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.05269999383017421,0.1556000206619501,-195.25624075663342,loss
+137,28,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+137,28,parallel_edges,True,Dijkstra,A* Cached,examined_edges,8.0,8.0,0.0,tie
+137,28,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.2621999883558601,0.1556000206619501,40.655977279919476,win
+137,28,parallel_edges,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+137,28,parallel_edges,True,A* Original,A* Cached,examined_edges,8.0,8.0,0.0,tie
+138,28,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.13530001160688698,0.361700018402189,-167.33184580434872,loss
+138,28,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,22.0,21.0,4.545454545454546,win
+138,28,parallel_edges,True,Dijkstra,A* Original,examined_edges,134.0,128.0,4.477611940298507,win
+138,28,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.13530001160688698,0.2631999959703535,-94.53065291308238,loss
+138,28,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,22.0,21.0,4.545454545454546,win
+138,28,parallel_edges,True,Dijkstra,A* Cached,examined_edges,134.0,128.0,4.477611940298507,win
+138,28,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.361700018402189,0.2631999959703535,27.23251794870227,win
+138,28,parallel_edges,True,A* Original,A* Cached,expanded_nodes,21.0,21.0,0.0,tie
+138,28,parallel_edges,True,A* Original,A* Cached,examined_edges,128.0,128.0,0.0,tie
+139,28,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.13040000339969993,0.3533999843057245,-171.01225083751626,loss
+139,28,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,23.0,22.0,4.3478260869565215,win
+139,28,parallel_edges,True,Dijkstra,A* Original,examined_edges,124.0,116.0,6.451612903225806,win
+139,28,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.13040000339969993,0.24789999588392675,-90.10735385034293,loss
+139,28,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,23.0,22.0,4.3478260869565215,win
+139,28,parallel_edges,True,Dijkstra,A* Cached,examined_edges,124.0,116.0,6.451612903225806,win
+139,28,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3533999843057245,0.24789999588392675,29.85285600084528,win
+139,28,parallel_edges,True,A* Original,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+139,28,parallel_edges,True,A* Original,A* Cached,examined_edges,116.0,116.0,0.0,tie
+140,28,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.16319999122060835,0.3288000007160008,-101.47059951218982,loss
+140,28,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,17.0,15.0,11.764705882352942,win
+140,28,parallel_edges,True,Dijkstra,A* Original,examined_edges,102.0,90.0,11.764705882352942,win
+140,28,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.16319999122060835,0.23150001652538776,-41.85050795281827,loss
+140,28,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,17.0,15.0,11.764705882352942,win
+140,28,parallel_edges,True,Dijkstra,A* Cached,examined_edges,102.0,90.0,11.764705882352942,win
+140,28,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3288000007160008,0.23150001652538776,29.5924525482758,win
+140,28,parallel_edges,True,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+140,28,parallel_edges,True,A* Original,A* Cached,examined_edges,90.0,90.0,0.0,tie
+141,29,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.13269999180920422,0.3566000086721033,-168.7264737625772,loss
+141,29,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,23.0,22.0,4.3478260869565215,win
+141,29,parallel_edges,True,Dijkstra,A* Original,examined_edges,130.0,124.0,4.615384615384615,win
+141,29,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.13269999180920422,0.2708999963942915,-104.14469714797796,loss
+141,29,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,23.0,22.0,4.3478260869565215,win
+141,29,parallel_edges,True,Dijkstra,A* Cached,examined_edges,130.0,124.0,4.615384615384615,win
+141,29,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3566000086721033,0.2708999963942915,24.032532303333074,win
+141,29,parallel_edges,True,A* Original,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+141,29,parallel_edges,True,A* Original,A* Cached,examined_edges,124.0,124.0,0.0,tie
+142,29,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.0790000194683671,0.27940000290982425,-253.67080260239757,loss
+142,29,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,9.0,6.0,33.333333333333336,win
+142,29,parallel_edges,True,Dijkstra,A* Original,examined_edges,46.0,28.0,39.130434782608695,win
+142,29,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.0790000194683671,0.18350000027567148,-132.27842412006984,loss
+142,29,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,9.0,6.0,33.333333333333336,win
+142,29,parallel_edges,True,Dijkstra,A* Cached,examined_edges,46.0,28.0,39.130434782608695,win
+142,29,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.27940000290982425,0.18350000027567148,34.32355105060764,win
+142,29,parallel_edges,True,A* Original,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+142,29,parallel_edges,True,A* Original,A* Cached,examined_edges,28.0,28.0,0.0,tie
+143,29,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.13699999544769526,0.370699999621138,-170.58395032039707,loss
+143,29,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,26.0,24.0,7.6923076923076925,win
+143,29,parallel_edges,True,Dijkstra,A* Original,examined_edges,146.0,142.0,2.73972602739726,win
+143,29,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.13699999544769526,0.2598999999463558,-89.70803546163775,loss
+143,29,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,26.0,24.0,7.6923076923076925,win
+143,29,parallel_edges,True,Dijkstra,A* Cached,examined_edges,146.0,142.0,2.73972602739726,win
+143,29,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.370699999621138,0.2598999999463558,29.88939837820926,win
+143,29,parallel_edges,True,A* Original,A* Cached,expanded_nodes,24.0,24.0,0.0,tie
+143,29,parallel_edges,True,A* Original,A* Cached,examined_edges,142.0,142.0,0.0,tie
+144,29,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.11170000652782619,0.3370000049471855,-201.70097157803983,loss
+144,29,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,19.0,19.0,0.0,tie
+144,29,parallel_edges,True,Dijkstra,A* Original,examined_edges,100.0,100.0,0.0,tie
+144,29,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.11170000652782619,0.2355000178795308,-110.83259097291467,loss
+144,29,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,19.0,19.0,0.0,tie
+144,29,parallel_edges,True,Dijkstra,A* Cached,examined_edges,100.0,100.0,0.0,tie
+144,29,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3370000049471855,0.2355000178795308,30.118690082381974,win
+144,29,parallel_edges,True,A* Original,A* Cached,expanded_nodes,19.0,19.0,0.0,tie
+144,29,parallel_edges,True,A* Original,A* Cached,examined_edges,100.0,100.0,0.0,tie
+145,29,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.10880001354962587,0.3252000024076551,-198.8970238127083,loss
+145,29,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,18.0,15.0,16.666666666666668,win
+145,29,parallel_edges,True,Dijkstra,A* Original,examined_edges,90.0,72.0,20.0,win
+145,29,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.10880001354962587,0.21860000560991466,-100.9190977813682,loss
+145,29,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,18.0,15.0,16.666666666666668,win
+145,29,parallel_edges,True,Dijkstra,A* Cached,examined_edges,90.0,72.0,20.0,win
+145,29,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.3252000024076551,0.21860000560991466,32.77982657088416,win
+145,29,parallel_edges,True,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+145,29,parallel_edges,True,A* Original,A* Cached,examined_edges,72.0,72.0,0.0,tie
+146,30,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.06700001540593803,0.2969999914057553,-343.28346733399854,loss
+146,30,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,6.0,6.0,0.0,tie
+146,30,parallel_edges,True,Dijkstra,A* Original,examined_edges,24.0,24.0,0.0,tie
+146,30,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.06700001540593803,0.1787999935913831,-166.86560071378213,loss
+146,30,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+146,30,parallel_edges,True,Dijkstra,A* Cached,examined_edges,24.0,24.0,0.0,tie
+146,30,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.2969999914057553,0.1787999935913831,39.797980213706396,win
+146,30,parallel_edges,True,A* Original,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+146,30,parallel_edges,True,A* Original,A* Cached,examined_edges,24.0,24.0,0.0,tie
+147,30,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.135600013891235,0.35450002178549767,-161.43066775040506,loss
+147,30,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,26.0,24.0,7.6923076923076925,win
+147,30,parallel_edges,True,Dijkstra,A* Original,examined_edges,134.0,120.0,10.447761194029852,win
+147,30,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.135600013891235,0.25510002160444856,-88.12684031807306,loss
+147,30,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,26.0,24.0,7.6923076923076925,win
+147,30,parallel_edges,True,Dijkstra,A* Cached,examined_edges,134.0,120.0,10.447761194029852,win
+147,30,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.35450002178549767,0.25510002160444856,28.039490570523707,win
+147,30,parallel_edges,True,A* Original,A* Cached,expanded_nodes,24.0,24.0,0.0,tie
+147,30,parallel_edges,True,A* Original,A* Cached,examined_edges,120.0,120.0,0.0,tie
+148,30,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.16639998648315668,0.38559999666176736,-131.73078604835015,loss
+148,30,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,30.0,30.0,0.0,tie
+148,30,parallel_edges,True,Dijkstra,A* Original,examined_edges,172.0,172.0,0.0,tie
+148,30,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.16639998648315668,0.2843000111170113,-70.85338594410804,loss
+148,30,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,30.0,30.0,0.0,tie
+148,30,parallel_edges,True,Dijkstra,A* Cached,examined_edges,172.0,172.0,0.0,tie
+148,30,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.38559999666176736,0.2843000111170113,26.270743366632413,win
+148,30,parallel_edges,True,A* Original,A* Cached,expanded_nodes,30.0,30.0,0.0,tie
+148,30,parallel_edges,True,A* Original,A* Cached,examined_edges,172.0,172.0,0.0,tie
+149,30,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.05649999366141856,0.26420000358484685,-367.6106782738593,loss
+149,30,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,3.0,3.0,0.0,tie
+149,30,parallel_edges,True,Dijkstra,A* Original,examined_edges,16.0,16.0,0.0,tie
+149,30,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.05649999366141856,0.16270001651719213,-187.9646633098528,loss
+149,30,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+149,30,parallel_edges,True,Dijkstra,A* Cached,examined_edges,16.0,16.0,0.0,tie
+149,30,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.26420000358484685,0.16270001651719213,38.417859837408514,win
+149,30,parallel_edges,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+149,30,parallel_edges,True,A* Original,A* Cached,examined_edges,16.0,16.0,0.0,tie
+150,30,parallel_edges,True,Dijkstra,A* Original,runtime_ms,0.14059999375604093,0.36899998667649925,-162.4466593624191,loss
+150,30,parallel_edges,True,Dijkstra,A* Original,expanded_nodes,26.0,24.0,7.6923076923076925,win
+150,30,parallel_edges,True,Dijkstra,A* Original,examined_edges,142.0,128.0,9.859154929577464,win
+150,30,parallel_edges,True,Dijkstra,A* Cached,runtime_ms,0.14059999375604093,0.2607000060379505,-85.41964268526111,loss
+150,30,parallel_edges,True,Dijkstra,A* Cached,expanded_nodes,26.0,24.0,7.6923076923076925,win
+150,30,parallel_edges,True,Dijkstra,A* Cached,examined_edges,142.0,128.0,9.859154929577464,win
+150,30,parallel_edges,True,A* Original,A* Cached,runtime_ms,0.36899998667649925,0.2607000060379505,29.349589308656228,win
+150,30,parallel_edges,True,A* Original,A* Cached,expanded_nodes,24.0,24.0,0.0,tie
+150,30,parallel_edges,True,A* Original,A* Cached,examined_edges,128.0,128.0,0.0,tie
+151,31,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.19829999655485153,0.46290000318549573,-133.4341962822241,loss
+151,31,zero_cost,True,Dijkstra,A* Original,expanded_nodes,22.0,22.0,0.0,tie
+151,31,zero_cost,True,Dijkstra,A* Original,examined_edges,89.0,89.0,0.0,tie
+151,31,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.19829999655485153,0.22869999520480633,-15.330307200255492,loss
+151,31,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+151,31,zero_cost,True,Dijkstra,A* Cached,examined_edges,89.0,89.0,0.0,tie
+151,31,zero_cost,True,A* Original,A* Cached,runtime_ms,0.46290000318549573,0.22869999520480633,50.59408217088293,win
+151,31,zero_cost,True,A* Original,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+151,31,zero_cost,True,A* Original,A* Cached,examined_edges,89.0,89.0,0.0,tie
+152,31,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.06630001007579267,0.2305000089108944,-247.66210238488955,loss
+152,31,zero_cost,True,Dijkstra,A* Original,expanded_nodes,9.0,9.0,0.0,tie
+152,31,zero_cost,True,Dijkstra,A* Original,examined_edges,30.0,30.0,0.0,tie
+152,31,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.06630001007579267,0.21229998674243689,-220.21109272795033,loss
+152,31,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,9.0,9.0,0.0,tie
+152,31,zero_cost,True,Dijkstra,A* Cached,examined_edges,30.0,30.0,0.0,tie
+152,31,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2305000089108944,0.21229998674243689,7.895887837250881,win
+152,31,zero_cost,True,A* Original,A* Cached,expanded_nodes,9.0,9.0,0.0,tie
+152,31,zero_cost,True,A* Original,A* Cached,examined_edges,30.0,30.0,0.0,tie
+153,31,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.06079999729990959,0.2195000124629587,-261.0197733730575,loss
+153,31,zero_cost,True,Dijkstra,A* Original,expanded_nodes,8.0,8.0,0.0,tie
+153,31,zero_cost,True,Dijkstra,A* Original,examined_edges,27.0,27.0,0.0,tie
+153,31,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.06079999729990959,0.15440001152455807,-153.94739865356485,loss
+153,31,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,8.0,8.0,0.0,tie
+153,31,zero_cost,True,Dijkstra,A* Cached,examined_edges,27.0,27.0,0.0,tie
+153,31,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2195000124629587,0.15440001152455807,29.658313094349573,win
+153,31,zero_cost,True,A* Original,A* Cached,expanded_nodes,8.0,8.0,0.0,tie
+153,31,zero_cost,True,A* Original,A* Cached,examined_edges,27.0,27.0,0.0,tie
+154,31,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.11739999172277749,0.28619999648071826,-143.78195626839286,loss
+154,31,zero_cost,True,Dijkstra,A* Original,expanded_nodes,25.0,25.0,0.0,tie
+154,31,zero_cost,True,Dijkstra,A* Original,examined_edges,94.0,94.0,0.0,tie
+154,31,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.11739999172277749,0.2161000156775117,-84.07157658733021,loss
+154,31,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,25.0,25.0,0.0,tie
+154,31,zero_cost,True,Dijkstra,A* Cached,examined_edges,94.0,94.0,0.0,tie
+154,31,zero_cost,True,A* Original,A* Cached,runtime_ms,0.28619999648071826,0.2161000156775117,24.493354879523665,win
+154,31,zero_cost,True,A* Original,A* Cached,expanded_nodes,25.0,25.0,0.0,tie
+154,31,zero_cost,True,A* Original,A* Cached,examined_edges,94.0,94.0,0.0,tie
+155,31,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.08089997572824359,0.3113000129815191,-284.79617599296614,loss
+155,31,zero_cost,True,Dijkstra,A* Original,expanded_nodes,15.0,15.0,0.0,tie
+155,31,zero_cost,True,Dijkstra,A* Original,examined_edges,54.0,54.0,0.0,tie
+155,31,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.08089997572824359,0.1812000118661672,-123.98030436356127,loss
+155,31,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+155,31,zero_cost,True,Dijkstra,A* Cached,examined_edges,54.0,54.0,0.0,tie
+155,31,zero_cost,True,A* Original,A* Cached,runtime_ms,0.3113000129815191,0.1812000118661672,41.792481750739775,win
+155,31,zero_cost,True,A* Original,A* Cached,expanded_nodes,15.0,15.0,0.0,tie
+155,31,zero_cost,True,A* Original,A* Cached,examined_edges,54.0,54.0,0.0,tie
+156,32,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.07840001489967108,0.24009999469853938,-206.2499350361051,loss
+156,32,zero_cost,True,Dijkstra,A* Original,expanded_nodes,13.0,13.0,0.0,tie
+156,32,zero_cost,True,Dijkstra,A* Original,examined_edges,47.0,47.0,0.0,tie
+156,32,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.07840001489967108,0.19049999536946416,-142.98464179279563,loss
+156,32,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+156,32,zero_cost,True,Dijkstra,A* Cached,examined_edges,47.0,47.0,0.0,tie
+156,32,zero_cost,True,A* Original,A* Cached,runtime_ms,0.24009999469853938,0.19049999536946416,20.658059318723073,win
+156,32,zero_cost,True,A* Original,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+156,32,zero_cost,True,A* Original,A* Cached,examined_edges,47.0,47.0,0.0,tie
+157,32,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.10609999299049377,0.2597999991849065,-144.86335188371194,loss
+157,32,zero_cost,True,Dijkstra,A* Original,expanded_nodes,19.0,19.0,0.0,tie
+157,32,zero_cost,True,Dijkstra,A* Original,examined_edges,69.0,69.0,0.0,tie
+157,32,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.10609999299049377,0.19409999367780983,-82.94062818194585,loss
+157,32,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,19.0,19.0,0.0,tie
+157,32,zero_cost,True,Dijkstra,A* Cached,examined_edges,69.0,69.0,0.0,tie
+157,32,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2597999991849065,0.19409999367780983,25.288685801856463,win
+157,32,zero_cost,True,A* Original,A* Cached,expanded_nodes,19.0,19.0,0.0,tie
+157,32,zero_cost,True,A* Original,A* Cached,examined_edges,69.0,69.0,0.0,tie
+158,32,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.08269998943433166,0.2471000188961625,-198.7908711794619,loss
+158,32,zero_cost,True,Dijkstra,A* Original,expanded_nodes,13.0,13.0,0.0,tie
+158,32,zero_cost,True,Dijkstra,A* Original,examined_edges,44.0,44.0,0.0,tie
+158,32,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.08269998943433166,0.2038999809883535,-146.5538174587813,loss
+158,32,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+158,32,zero_cost,True,Dijkstra,A* Cached,examined_edges,44.0,44.0,0.0,tie
+158,32,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2471000188961625,0.2038999809883535,17.482814489772554,win
+158,32,zero_cost,True,A* Original,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+158,32,zero_cost,True,A* Original,A* Cached,examined_edges,44.0,44.0,0.0,tie
+159,32,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.0754999928176403,0.2731999848037958,-261.8543189317544,loss
+159,32,zero_cost,True,Dijkstra,A* Original,expanded_nodes,12.0,12.0,0.0,tie
+159,32,zero_cost,True,Dijkstra,A* Original,examined_edges,37.0,37.0,0.0,tie
+159,32,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.0754999928176403,0.18540001474320889,-145.5629567952632,loss
+159,32,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,12.0,12.0,0.0,tie
+159,32,zero_cost,True,Dijkstra,A* Cached,examined_edges,37.0,37.0,0.0,tie
+159,32,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2731999848037958,0.18540001474320889,32.13761894007508,win
+159,32,zero_cost,True,A* Original,A* Cached,expanded_nodes,12.0,12.0,0.0,tie
+159,32,zero_cost,True,A* Original,A* Cached,examined_edges,37.0,37.0,0.0,tie
+160,32,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.20489998860284686,0.5593999812845141,-173.01123103954228,loss
+160,32,zero_cost,True,Dijkstra,A* Original,expanded_nodes,23.0,23.0,0.0,tie
+160,32,zero_cost,True,Dijkstra,A* Original,examined_edges,88.0,88.0,0.0,tie
+160,32,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.20489998860284686,0.23370000417344272,-14.055645276983542,loss
+160,32,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,23.0,23.0,0.0,tie
+160,32,zero_cost,True,Dijkstra,A* Cached,examined_edges,88.0,88.0,0.0,tie
+160,32,zero_cost,True,A* Original,A* Cached,runtime_ms,0.5593999812845141,0.23370000417344272,58.22309403071261,win
+160,32,zero_cost,True,A* Original,A* Cached,expanded_nodes,23.0,23.0,0.0,tie
+160,32,zero_cost,True,A* Original,A* Cached,examined_edges,88.0,88.0,0.0,tie
+161,33,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.0672000169288367,0.26240001898258924,-290.4761203564352,loss
+161,33,zero_cost,True,Dijkstra,A* Original,expanded_nodes,10.0,10.0,0.0,tie
+161,33,zero_cost,True,Dijkstra,A* Original,examined_edges,36.0,36.0,0.0,tie
+161,33,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.0672000169288367,0.17419998766854405,-159.22610682229129,loss
+161,33,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+161,33,zero_cost,True,Dijkstra,A* Cached,examined_edges,36.0,36.0,0.0,tie
+161,33,zero_cost,True,A* Original,A* Cached,runtime_ms,0.26240001898258924,0.17419998766854405,33.6128143801306,win
+161,33,zero_cost,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+161,33,zero_cost,True,A* Original,A* Cached,examined_edges,36.0,36.0,0.0,tie
+162,33,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.05199998850002885,0.19160000374540687,-268.4616271507456,loss
+162,33,zero_cost,True,Dijkstra,A* Original,expanded_nodes,2.0,2.0,0.0,tie
+162,33,zero_cost,True,Dijkstra,A* Original,examined_edges,3.0,3.0,0.0,tie
+162,33,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.05199998850002885,0.15959999291226268,-206.9231311698735,loss
+162,33,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+162,33,zero_cost,True,Dijkstra,A* Cached,examined_edges,3.0,3.0,0.0,tie
+162,33,zero_cost,True,A* Original,A* Cached,runtime_ms,0.19160000374540687,0.15959999291226268,16.701466705431265,win
+162,33,zero_cost,True,A* Original,A* Cached,expanded_nodes,2.0,2.0,0.0,tie
+162,33,zero_cost,True,A* Original,A* Cached,examined_edges,3.0,3.0,0.0,tie
+163,33,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.05630002124235034,0.20929999300278723,-271.7582842497159,loss
+163,33,zero_cost,True,Dijkstra,A* Original,expanded_nodes,6.0,6.0,0.0,tie
+163,33,zero_cost,True,Dijkstra,A* Original,examined_edges,18.0,18.0,0.0,tie
+163,33,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.05630002124235034,0.14089999604038894,-150.26632837999767,loss
+163,33,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+163,33,zero_cost,True,Dijkstra,A* Cached,examined_edges,18.0,18.0,0.0,tie
+163,33,zero_cost,True,A* Original,A* Cached,runtime_ms,0.20929999300278723,0.14089999604038894,32.680362756384525,win
+163,33,zero_cost,True,A* Original,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+163,33,zero_cost,True,A* Original,A* Cached,examined_edges,18.0,18.0,0.0,tie
+164,33,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.04270000499673188,0.1928999845404178,-351.7563512116257,loss
+164,33,zero_cost,True,Dijkstra,A* Original,expanded_nodes,3.0,3.0,0.0,tie
+164,33,zero_cost,True,Dijkstra,A* Original,examined_edges,8.0,8.0,0.0,tie
+164,33,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.04270000499673188,0.12320000678300858,-188.52457228620443,loss
+164,33,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+164,33,zero_cost,True,Dijkstra,A* Cached,examined_edges,8.0,8.0,0.0,tie
+164,33,zero_cost,True,A* Original,A* Cached,runtime_ms,0.1928999845404178,0.12320000678300858,36.13270261450186,win
+164,33,zero_cost,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+164,33,zero_cost,True,A* Original,A* Cached,examined_edges,8.0,8.0,0.0,tie
+165,33,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.05160001455806196,0.21249998826533556,-311.82156649631156,loss
+165,33,zero_cost,True,Dijkstra,A* Original,expanded_nodes,5.0,5.0,0.0,tie
+165,33,zero_cost,True,Dijkstra,A* Original,examined_edges,16.0,16.0,0.0,tie
+165,33,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.05160001455806196,0.13719999697059393,-165.89139198054332,loss
+165,33,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+165,33,zero_cost,True,Dijkstra,A* Cached,examined_edges,16.0,16.0,0.0,tie
+165,33,zero_cost,True,A* Original,A* Cached,runtime_ms,0.21249998826533556,0.13719999697059393,35.43529197786082,win
+165,33,zero_cost,True,A* Original,A* Cached,expanded_nodes,5.0,5.0,0.0,tie
+165,33,zero_cost,True,A* Original,A* Cached,examined_edges,16.0,16.0,0.0,tie
+166,34,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.06550000398419797,0.35940000088885427,-448.7022580572061,loss
+166,34,zero_cost,True,Dijkstra,A* Original,expanded_nodes,3.0,3.0,0.0,tie
+166,34,zero_cost,True,Dijkstra,A* Original,examined_edges,7.0,7.0,0.0,tie
+166,34,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.06550000398419797,0.391999987186864,-498.4732264771082,loss
+166,34,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+166,34,zero_cost,True,Dijkstra,A* Cached,examined_edges,7.0,7.0,0.0,tie
+166,34,zero_cost,True,A* Original,A* Cached,runtime_ms,0.35940000088885427,0.391999987186864,-9.070669509567256,loss
+166,34,zero_cost,True,A* Original,A* Cached,expanded_nodes,3.0,3.0,0.0,tie
+166,34,zero_cost,True,A* Original,A* Cached,examined_edges,7.0,7.0,0.0,tie
+167,34,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.12180002522654831,0.4656999954022467,-282.34802869379024,loss
+167,34,zero_cost,True,Dijkstra,A* Original,expanded_nodes,28.0,28.0,0.0,tie
+167,34,zero_cost,True,Dijkstra,A* Original,examined_edges,106.0,106.0,0.0,tie
+167,34,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.12180002522654831,0.22840002202428877,-87.52050469567985,loss
+167,34,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,28.0,28.0,0.0,tie
+167,34,zero_cost,True,Dijkstra,A* Cached,examined_edges,106.0,106.0,0.0,tie
+167,34,zero_cost,True,A* Original,A* Cached,runtime_ms,0.4656999954022467,0.22840002202428877,50.955545570274474,win
+167,34,zero_cost,True,A* Original,A* Cached,expanded_nodes,28.0,28.0,0.0,tie
+167,34,zero_cost,True,A* Original,A* Cached,examined_edges,106.0,106.0,0.0,tie
+168,34,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.05549998604692519,0.21359999664127827,-284.86495557076296,loss
+168,34,zero_cost,True,Dijkstra,A* Original,expanded_nodes,6.0,6.0,0.0,tie
+168,34,zero_cost,True,Dijkstra,A* Original,examined_edges,26.0,26.0,0.0,tie
+168,34,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.05549998604692519,0.1472999865654856,-165.40544792379515,loss
+168,34,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+168,34,zero_cost,True,Dijkstra,A* Cached,examined_edges,26.0,26.0,0.0,tie
+168,34,zero_cost,True,A* Original,A* Cached,runtime_ms,0.21359999664127827,0.1472999865654856,31.039331047901417,win
+168,34,zero_cost,True,A* Original,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+168,34,zero_cost,True,A* Original,A* Cached,examined_edges,26.0,26.0,0.0,tie
+169,34,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.058200006606057286,0.22509999689646065,-286.76971021689354,loss
+169,34,zero_cost,True,Dijkstra,A* Original,expanded_nodes,7.0,7.0,0.0,tie
+169,34,zero_cost,True,Dijkstra,A* Original,examined_edges,23.0,23.0,0.0,tie
+169,34,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.058200006606057286,0.14429999282583594,-147.93810386065766,loss
+169,34,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+169,34,zero_cost,True,Dijkstra,A* Cached,examined_edges,23.0,23.0,0.0,tie
+169,34,zero_cost,True,A* Original,A* Cached,runtime_ms,0.22509999689646065,0.14429999282583594,35.89516001094852,win
+169,34,zero_cost,True,A* Original,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+169,34,zero_cost,True,A* Original,A* Cached,examined_edges,23.0,23.0,0.0,tie
+170,34,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.14519999967887998,0.27540000155568123,-89.66942297847639,loss
+170,34,zero_cost,True,Dijkstra,A* Original,expanded_nodes,24.0,24.0,0.0,tie
+170,34,zero_cost,True,Dijkstra,A* Original,examined_edges,90.0,90.0,0.0,tie
+170,34,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.14519999967887998,0.20810001296922565,-43.31956847758504,loss
+170,34,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,24.0,24.0,0.0,tie
+170,34,zero_cost,True,Dijkstra,A* Cached,examined_edges,90.0,90.0,0.0,tie
+170,34,zero_cost,True,A* Original,A* Cached,runtime_ms,0.27540000155568123,0.20810001296922565,24.437177997927012,win
+170,34,zero_cost,True,A* Original,A* Cached,expanded_nodes,24.0,24.0,0.0,tie
+170,34,zero_cost,True,A* Original,A* Cached,examined_edges,90.0,90.0,0.0,tie
+171,35,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.08070000330917537,0.2505000156816095,-210.40892863647298,loss
+171,35,zero_cost,True,Dijkstra,A* Original,expanded_nodes,14.0,14.0,0.0,tie
+171,35,zero_cost,True,Dijkstra,A* Original,examined_edges,51.0,51.0,0.0,tie
+171,35,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.08070000330917537,0.1863999932538718,-130.97891649364854,loss
+171,35,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,14.0,14.0,0.0,tie
+171,35,zero_cost,True,Dijkstra,A* Cached,examined_edges,51.0,51.0,0.0,tie
+171,35,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2505000156816095,0.1863999932538718,25.588829706585773,win
+171,35,zero_cost,True,A* Original,A* Cached,expanded_nodes,14.0,14.0,0.0,tie
+171,35,zero_cost,True,A* Original,A* Cached,examined_edges,51.0,51.0,0.0,tie
+172,35,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.07460001506842673,0.23150001652538776,-210.32167528792695,loss
+172,35,zero_cost,True,Dijkstra,A* Original,expanded_nodes,12.0,12.0,0.0,tie
+172,35,zero_cost,True,Dijkstra,A* Original,examined_edges,43.0,43.0,0.0,tie
+172,35,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.07460001506842673,0.16830000095069408,-125.60317286306338,loss
+172,35,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,12.0,12.0,0.0,tie
+172,35,zero_cost,True,Dijkstra,A* Cached,examined_edges,43.0,43.0,0.0,tie
+172,35,zero_cost,True,A* Original,A* Cached,runtime_ms,0.23150001652538776,0.16830000095069408,27.300220761652845,win
+172,35,zero_cost,True,A* Original,A* Cached,expanded_nodes,12.0,12.0,0.0,tie
+172,35,zero_cost,True,A* Original,A* Cached,examined_edges,43.0,43.0,0.0,tie
+173,35,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.14650000957772136,0.26790000265464187,-82.86688405471759,loss
+173,35,zero_cost,True,Dijkstra,A* Original,expanded_nodes,20.0,20.0,0.0,tie
+173,35,zero_cost,True,Dijkstra,A* Original,examined_edges,78.0,78.0,0.0,tie
+173,35,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.14650000957772136,0.31209998996928334,-113.0375218874697,loss
+173,35,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,20.0,20.0,0.0,tie
+173,35,zero_cost,True,Dijkstra,A* Cached,examined_edges,78.0,78.0,0.0,tie
+173,35,zero_cost,True,A* Original,A* Cached,runtime_ms,0.26790000265464187,0.31209998996928334,-16.498688643770205,loss
+173,35,zero_cost,True,A* Original,A* Cached,expanded_nodes,20.0,20.0,0.0,tie
+173,35,zero_cost,True,A* Original,A* Cached,examined_edges,78.0,78.0,0.0,tie
+174,35,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.17060001846402884,0.43650000588968396,-155.86164047322208,loss
+174,35,zero_cost,True,Dijkstra,A* Original,expanded_nodes,28.0,28.0,0.0,tie
+174,35,zero_cost,True,Dijkstra,A* Original,examined_edges,109.0,109.0,0.0,tie
+174,35,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.17060001846402884,0.23970002075657248,-40.50410012535458,loss
+174,35,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,28.0,28.0,0.0,tie
+174,35,zero_cost,True,Dijkstra,A* Cached,examined_edges,109.0,109.0,0.0,tie
+174,35,zero_cost,True,A* Original,A* Cached,runtime_ms,0.43650000588968396,0.23970002075657248,45.08590663864698,win
+174,35,zero_cost,True,A* Original,A* Cached,expanded_nodes,28.0,28.0,0.0,tie
+174,35,zero_cost,True,A* Original,A* Cached,examined_edges,109.0,109.0,0.0,tie
+175,35,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.16530000721104443,0.3009999927598983,-82.0931516207382,loss
+175,35,zero_cost,True,Dijkstra,A* Original,expanded_nodes,21.0,21.0,0.0,tie
+175,35,zero_cost,True,Dijkstra,A* Original,examined_edges,82.0,82.0,0.0,tie
+175,35,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.16530000721104443,0.2072000061161816,-25.347850621471512,loss
+175,35,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,21.0,21.0,0.0,tie
+175,35,zero_cost,True,Dijkstra,A* Cached,examined_edges,82.0,82.0,0.0,tie
+175,35,zero_cost,True,A* Original,A* Cached,runtime_ms,0.3009999927598983,0.2072000061161816,31.162787009944903,win
+175,35,zero_cost,True,A* Original,A* Cached,expanded_nodes,21.0,21.0,0.0,tie
+175,35,zero_cost,True,A* Original,A* Cached,examined_edges,82.0,82.0,0.0,tie
+176,36,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.1050999853760004,0.2832000027410686,-169.4576994734172,loss
+176,36,zero_cost,True,Dijkstra,A* Original,expanded_nodes,22.0,22.0,0.0,tie
+176,36,zero_cost,True,Dijkstra,A* Original,examined_edges,86.0,86.0,0.0,tie
+176,36,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.1050999853760004,0.20659997244365513,-96.57469190365107,loss
+176,36,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+176,36,zero_cost,True,Dijkstra,A* Cached,examined_edges,86.0,86.0,0.0,tie
+176,36,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2832000027410686,0.20659997244365513,27.048033035313676,win
+176,36,zero_cost,True,A* Original,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+176,36,zero_cost,True,A* Original,A* Cached,examined_edges,86.0,86.0,0.0,tie
+177,36,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.058399979025125504,0.21700002253055573,-271.5755145000917,loss
+177,36,zero_cost,True,Dijkstra,A* Original,expanded_nodes,8.0,8.0,0.0,tie
+177,36,zero_cost,True,Dijkstra,A* Original,examined_edges,25.0,25.0,0.0,tie
+177,36,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.058399979025125504,0.1472999865654856,-152.2260949821789,loss
+177,36,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,8.0,8.0,0.0,tie
+177,36,zero_cost,True,Dijkstra,A* Cached,examined_edges,25.0,25.0,0.0,tie
+177,36,zero_cost,True,A* Original,A* Cached,runtime_ms,0.21700002253055573,0.1472999865654856,32.11982890704801,win
+177,36,zero_cost,True,A* Original,A* Cached,expanded_nodes,8.0,8.0,0.0,tie
+177,36,zero_cost,True,A* Original,A* Cached,examined_edges,25.0,25.0,0.0,tie
+178,36,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.11900000390596688,0.28559999191202223,-139.99998532580025,loss
+178,36,zero_cost,True,Dijkstra,A* Original,expanded_nodes,27.0,27.0,0.0,tie
+178,36,zero_cost,True,Dijkstra,A* Original,examined_edges,105.0,105.0,0.0,tie
+178,36,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.11900000390596688,0.2170999941881746,-82.43696391785481,loss
+178,36,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+178,36,zero_cost,True,Dijkstra,A* Cached,examined_edges,105.0,105.0,0.0,tie
+178,36,zero_cost,True,A* Original,A* Cached,runtime_ms,0.28559999191202223,0.2170999941881746,23.9845937197886,win
+178,36,zero_cost,True,A* Original,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+178,36,zero_cost,True,A* Original,A* Cached,examined_edges,105.0,105.0,0.0,tie
+179,36,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.0982999918051064,0.26920001255348325,-173.85557985316035,loss
+179,36,zero_cost,True,Dijkstra,A* Original,expanded_nodes,20.0,20.0,0.0,tie
+179,36,zero_cost,True,Dijkstra,A* Original,examined_edges,77.0,77.0,0.0,tie
+179,36,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.0982999918051064,0.19759999122470617,-101.01730182895237,loss
+179,36,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,20.0,20.0,0.0,tie
+179,36,zero_cost,True,Dijkstra,A* Cached,examined_edges,77.0,77.0,0.0,tie
+179,36,zero_cost,True,A* Original,A* Cached,runtime_ms,0.26920001255348325,0.19759999122470617,26.597332091339318,win
+179,36,zero_cost,True,A* Original,A* Cached,expanded_nodes,20.0,20.0,0.0,tie
+179,36,zero_cost,True,A* Original,A* Cached,examined_edges,77.0,77.0,0.0,tie
+180,36,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.05840000812895596,0.2182000025641173,-273.6300893696779,loss
+180,36,zero_cost,True,Dijkstra,A* Original,expanded_nodes,7.0,7.0,0.0,tie
+180,36,zero_cost,True,Dijkstra,A* Original,examined_edges,25.0,25.0,0.0,tie
+180,36,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.05840000812895596,0.15089998487383127,-158.39034909142737,loss
+180,36,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+180,36,zero_cost,True,Dijkstra,A* Cached,examined_edges,25.0,25.0,0.0,tie
+180,36,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2182000025641173,0.15089998487383127,30.843270806337486,win
+180,36,zero_cost,True,A* Original,A* Cached,expanded_nodes,7.0,7.0,0.0,tie
+180,36,zero_cost,True,A* Original,A* Cached,examined_edges,25.0,25.0,0.0,tie
+181,37,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.11210000957362354,0.2680000034160912,-139.07223954345673,loss
+181,37,zero_cost,True,Dijkstra,A* Original,expanded_nodes,20.0,20.0,0.0,tie
+181,37,zero_cost,True,Dijkstra,A* Original,examined_edges,82.0,82.0,0.0,tie
+181,37,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.11210000957362354,0.20019998191855848,-78.59051277517851,loss
+181,37,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,20.0,20.0,0.0,tie
+181,37,zero_cost,True,Dijkstra,A* Cached,examined_edges,82.0,82.0,0.0,tie
+181,37,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2680000034160912,0.20019998191855848,25.29851516168372,win
+181,37,zero_cost,True,A* Original,A* Cached,expanded_nodes,20.0,20.0,0.0,tie
+181,37,zero_cost,True,A* Original,A* Cached,examined_edges,82.0,82.0,0.0,tie
+182,37,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.06819999543949962,0.23150001652538776,-239.44286217841758,loss
+182,37,zero_cost,True,Dijkstra,A* Original,expanded_nodes,10.0,10.0,0.0,tie
+182,37,zero_cost,True,Dijkstra,A* Original,examined_edges,41.0,41.0,0.0,tie
+182,37,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.06819999543949962,0.16360002337023616,-139.88274825526366,loss
+182,37,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+182,37,zero_cost,True,Dijkstra,A* Cached,examined_edges,41.0,41.0,0.0,tie
+182,37,zero_cost,True,A* Original,A* Cached,runtime_ms,0.23150001652538776,0.16360002337023616,29.33044851325324,win
+182,37,zero_cost,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+182,37,zero_cost,True,A* Original,A* Cached,examined_edges,41.0,41.0,0.0,tie
+183,37,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.10840001050382853,0.2783999952953309,-156.82653903940187,loss
+183,37,zero_cost,True,Dijkstra,A* Original,expanded_nodes,24.0,24.0,0.0,tie
+183,37,zero_cost,True,Dijkstra,A* Original,examined_edges,90.0,90.0,0.0,tie
+183,37,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.10840001050382853,0.21999998716637492,-102.95199801535522,loss
+183,37,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,24.0,24.0,0.0,tie
+183,37,zero_cost,True,Dijkstra,A* Cached,examined_edges,90.0,90.0,0.0,tie
+183,37,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2783999952953309,0.21999998716637492,20.977014768626113,win
+183,37,zero_cost,True,A* Original,A* Cached,expanded_nodes,24.0,24.0,0.0,tie
+183,37,zero_cost,True,A* Original,A* Cached,examined_edges,90.0,90.0,0.0,tie
+184,37,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.06799999391660094,0.2272999845445156,-234.2647130576059,loss
+184,37,zero_cost,True,Dijkstra,A* Original,expanded_nodes,10.0,10.0,0.0,tie
+184,37,zero_cost,True,Dijkstra,A* Original,examined_edges,40.0,40.0,0.0,tie
+184,37,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.06799999391660094,0.15839998377487063,-132.9411734494291,loss
+184,37,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+184,37,zero_cost,True,Dijkstra,A* Cached,examined_edges,40.0,40.0,0.0,tie
+184,37,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2272999845445156,0.15839998377487063,30.312364916219888,win
+184,37,zero_cost,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+184,37,zero_cost,True,A* Original,A* Cached,examined_edges,40.0,40.0,0.0,tie
+185,37,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.1215000229422003,0.28649999876506627,-135.80242359407566,loss
+185,37,zero_cost,True,Dijkstra,A* Original,expanded_nodes,27.0,27.0,0.0,tie
+185,37,zero_cost,True,Dijkstra,A* Original,examined_edges,104.0,104.0,0.0,tie
+185,37,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.1215000229422003,0.2195000124629587,-80.65841235880154,loss
+185,37,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+185,37,zero_cost,True,Dijkstra,A* Cached,examined_edges,104.0,104.0,0.0,tie
+185,37,zero_cost,True,A* Original,A* Cached,runtime_ms,0.28649999876506627,0.2195000124629587,23.38568467396345,win
+185,37,zero_cost,True,A* Original,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+185,37,zero_cost,True,A* Original,A* Cached,examined_edges,104.0,104.0,0.0,tie
+186,38,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.09240000508725643,0.2886999864131212,-212.4458555391768,loss
+186,38,zero_cost,True,Dijkstra,A* Original,expanded_nodes,14.0,14.0,0.0,tie
+186,38,zero_cost,True,Dijkstra,A* Original,examined_edges,53.0,53.0,0.0,tie
+186,38,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.09240000508725643,0.298400002066046,-222.943707399428,loss
+186,38,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,14.0,14.0,0.0,tie
+186,38,zero_cost,True,Dijkstra,A* Cached,examined_edges,53.0,53.0,0.0,tie
+186,38,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2886999864131212,0.298400002066046,-3.3598947382852793,loss
+186,38,zero_cost,True,A* Original,A* Cached,expanded_nodes,14.0,14.0,0.0,tie
+186,38,zero_cost,True,A* Original,A* Cached,examined_edges,53.0,53.0,0.0,tie
+187,38,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.15860001440159976,0.46949999523349106,-196.02771286302942,loss
+187,38,zero_cost,True,Dijkstra,A* Original,expanded_nodes,25.0,25.0,0.0,tie
+187,38,zero_cost,True,Dijkstra,A* Original,examined_edges,94.0,94.0,0.0,tie
+187,38,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.15860001440159976,0.27600000612437725,-74.02268667233696,loss
+187,38,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,25.0,25.0,0.0,tie
+187,38,zero_cost,True,Dijkstra,A* Cached,examined_edges,94.0,94.0,0.0,tie
+187,38,zero_cost,True,A* Original,A* Cached,runtime_ms,0.46949999523349106,0.27600000612437725,41.21405560672747,win
+187,38,zero_cost,True,A* Original,A* Cached,expanded_nodes,25.0,25.0,0.0,tie
+187,38,zero_cost,True,A* Original,A* Cached,examined_edges,94.0,94.0,0.0,tie
+188,38,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.05709999823011458,0.24120000307448208,-322.41683108717336,loss
+188,38,zero_cost,True,Dijkstra,A* Original,expanded_nodes,6.0,6.0,0.0,tie
+188,38,zero_cost,True,Dijkstra,A* Original,examined_edges,18.0,18.0,0.0,tie
+188,38,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.05709999823011458,0.14730001566931605,-157.9685117952069,loss
+188,38,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+188,38,zero_cost,True,Dijkstra,A* Cached,examined_edges,18.0,18.0,0.0,tie
+188,38,zero_cost,True,A* Original,A* Cached,runtime_ms,0.24120000307448208,0.14730001566931605,38.93034254073782,win
+188,38,zero_cost,True,A* Original,A* Cached,expanded_nodes,6.0,6.0,0.0,tie
+188,38,zero_cost,True,A* Original,A* Cached,examined_edges,18.0,18.0,0.0,tie
+189,38,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.08259998867288232,0.25209999876096845,-205.20585149151867,loss
+189,38,zero_cost,True,Dijkstra,A* Original,expanded_nodes,12.0,12.0,0.0,tie
+189,38,zero_cost,True,Dijkstra,A* Original,examined_edges,49.0,49.0,0.0,tie
+189,38,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.08259998867288232,0.1747000205796212,-111.50126457217716,loss
+189,38,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,12.0,12.0,0.0,tie
+189,38,zero_cost,True,Dijkstra,A* Cached,examined_edges,49.0,49.0,0.0,tie
+189,38,zero_cost,True,A* Original,A* Cached,runtime_ms,0.25209999876096845,0.1747000205796212,30.702093836475953,win
+189,38,zero_cost,True,A* Original,A* Cached,expanded_nodes,12.0,12.0,0.0,tie
+189,38,zero_cost,True,A* Original,A* Cached,examined_edges,49.0,49.0,0.0,tie
+190,38,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.10529998689889908,0.282000022707507,-167.80632269048778,loss
+190,38,zero_cost,True,Dijkstra,A* Original,expanded_nodes,21.0,21.0,0.0,tie
+190,38,zero_cost,True,Dijkstra,A* Original,examined_edges,81.0,81.0,0.0,tie
+190,38,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.10529998689889908,0.2004000125452876,-90.31342590545262,loss
+190,38,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,21.0,21.0,0.0,tie
+190,38,zero_cost,True,Dijkstra,A* Cached,examined_edges,81.0,81.0,0.0,tie
+190,38,zero_cost,True,A* Original,A* Cached,runtime_ms,0.282000022707507,0.2004000125452876,28.93617148636037,win
+190,38,zero_cost,True,A* Original,A* Cached,expanded_nodes,21.0,21.0,0.0,tie
+190,38,zero_cost,True,A* Original,A* Cached,examined_edges,81.0,81.0,0.0,tie
+191,39,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.09620000491850078,0.4185000143479556,-335.0311777036837,loss
+191,39,zero_cost,True,Dijkstra,A* Original,expanded_nodes,11.0,11.0,0.0,tie
+191,39,zero_cost,True,Dijkstra,A* Original,examined_edges,38.0,38.0,0.0,tie
+191,39,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.09620000491850078,0.32240001019090414,-235.1351285938464,loss
+191,39,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,11.0,11.0,0.0,tie
+191,39,zero_cost,True,Dijkstra,A* Cached,examined_edges,38.0,38.0,0.0,tie
+191,39,zero_cost,True,A* Original,A* Cached,runtime_ms,0.4185000143479556,0.32240001019090414,22.96296316901689,win
+191,39,zero_cost,True,A* Original,A* Cached,expanded_nodes,11.0,11.0,0.0,tie
+191,39,zero_cost,True,A* Original,A* Cached,examined_edges,38.0,38.0,0.0,tie
+192,39,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.13660002150572836,0.2749999985098839,-101.31768317353571,loss
+192,39,zero_cost,True,Dijkstra,A* Original,expanded_nodes,17.0,17.0,0.0,tie
+192,39,zero_cost,True,Dijkstra,A* Original,examined_edges,66.0,66.0,0.0,tie
+192,39,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.13660002150572836,0.274300022283569,-100.80525556291082,loss
+192,39,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,17.0,17.0,0.0,tie
+192,39,zero_cost,True,Dijkstra,A* Cached,examined_edges,66.0,66.0,0.0,tie
+192,39,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2749999985098839,0.274300022283569,0.25453681094828956,win
+192,39,zero_cost,True,A* Original,A* Cached,expanded_nodes,17.0,17.0,0.0,tie
+192,39,zero_cost,True,A* Original,A* Cached,examined_edges,66.0,66.0,0.0,tie
+193,39,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.07149999146349728,0.23330000112764537,-226.29374682758035,loss
+193,39,zero_cost,True,Dijkstra,A* Original,expanded_nodes,10.0,10.0,0.0,tie
+193,39,zero_cost,True,Dijkstra,A* Original,examined_edges,37.0,37.0,0.0,tie
+193,39,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.07149999146349728,0.1652000064495951,-131.0489876546828,loss
+193,39,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+193,39,zero_cost,True,Dijkstra,A* Cached,examined_edges,37.0,37.0,0.0,tie
+193,39,zero_cost,True,A* Original,A* Cached,runtime_ms,0.23330000112764537,0.1652000064495951,29.189881846931815,win
+193,39,zero_cost,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+193,39,zero_cost,True,A* Original,A* Cached,examined_edges,37.0,37.0,0.0,tie
+194,39,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.06389999180100858,0.22449999232776463,-251.33023651533736,loss
+194,39,zero_cost,True,Dijkstra,A* Original,expanded_nodes,10.0,10.0,0.0,tie
+194,39,zero_cost,True,Dijkstra,A* Original,examined_edges,31.0,31.0,0.0,tie
+194,39,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.06389999180100858,0.15490001533180475,-142.41007074645643,loss
+194,39,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+194,39,zero_cost,True,Dijkstra,A* Cached,examined_edges,31.0,31.0,0.0,tie
+194,39,zero_cost,True,A* Original,A* Cached,runtime_ms,0.22449999232776463,0.15490001533180475,31.002217984197333,win
+194,39,zero_cost,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+194,39,zero_cost,True,A* Original,A* Cached,examined_edges,31.0,31.0,0.0,tie
+195,39,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.11900000390596688,0.28229999588802457,-137.22687951430356,loss
+195,39,zero_cost,True,Dijkstra,A* Original,expanded_nodes,27.0,27.0,0.0,tie
+195,39,zero_cost,True,Dijkstra,A* Original,examined_edges,105.0,105.0,0.0,tie
+195,39,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.11900000390596688,0.22529999841935933,-89.3277235498161,loss
+195,39,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+195,39,zero_cost,True,Dijkstra,A* Cached,examined_edges,105.0,105.0,0.0,tie
+195,39,zero_cost,True,A* Original,A* Cached,runtime_ms,0.28229999588802457,0.22529999841935933,20.191285263523177,win
+195,39,zero_cost,True,A* Original,A* Cached,expanded_nodes,27.0,27.0,0.0,tie
+195,39,zero_cost,True,A* Original,A* Cached,examined_edges,105.0,105.0,0.0,tie
+196,40,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.11739999172277749,0.29590001213364303,-152.04432112087932,loss
+196,40,zero_cost,True,Dijkstra,A* Original,expanded_nodes,23.0,23.0,0.0,tie
+196,40,zero_cost,True,Dijkstra,A* Original,examined_edges,86.0,86.0,0.0,tie
+196,40,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.11739999172277749,0.21810000180266798,-85.77514240178014,loss
+196,40,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,23.0,23.0,0.0,tie
+196,40,zero_cost,True,Dijkstra,A* Cached,examined_edges,86.0,86.0,0.0,tie
+196,40,zero_cost,True,A* Original,A* Cached,runtime_ms,0.29590001213364303,0.21810000180266798,26.292668854584818,win
+196,40,zero_cost,True,A* Original,A* Cached,expanded_nodes,23.0,23.0,0.0,tie
+196,40,zero_cost,True,A* Original,A* Cached,examined_edges,86.0,86.0,0.0,tie
+197,40,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.11920000542886555,0.28559999191202223,-139.59729773876433,loss
+197,40,zero_cost,True,Dijkstra,A* Original,expanded_nodes,26.0,26.0,0.0,tie
+197,40,zero_cost,True,Dijkstra,A* Original,examined_edges,101.0,101.0,0.0,tie
+197,40,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.11920000542886555,0.21850000484846532,-83.3053648465298,loss
+197,40,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,26.0,26.0,0.0,tie
+197,40,zero_cost,True,Dijkstra,A* Cached,examined_edges,101.0,101.0,0.0,tie
+197,40,zero_cost,True,A* Original,A* Cached,runtime_ms,0.28559999191202223,0.21850000484846532,23.494393894880346,win
+197,40,zero_cost,True,A* Original,A* Cached,expanded_nodes,26.0,26.0,0.0,tie
+197,40,zero_cost,True,A* Original,A* Cached,examined_edges,101.0,101.0,0.0,tie
+198,40,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.11680001625791192,0.2901000261772424,-148.37327551107364,loss
+198,40,zero_cost,True,Dijkstra,A* Original,expanded_nodes,22.0,22.0,0.0,tie
+198,40,zero_cost,True,Dijkstra,A* Original,examined_edges,90.0,90.0,0.0,tie
+198,40,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.11680001625791192,0.2975999959744513,-154.79448163543572,loss
+198,40,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+198,40,zero_cost,True,Dijkstra,A* Cached,examined_edges,90.0,90.0,0.0,tie
+198,40,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2901000261772424,0.2975999959744513,-2.585304764028752,loss
+198,40,zero_cost,True,A* Original,A* Cached,expanded_nodes,22.0,22.0,0.0,tie
+198,40,zero_cost,True,A* Original,A* Cached,examined_edges,90.0,90.0,0.0,tie
+199,40,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.11470000026747584,0.2921000123023987,-154.66435189296692,loss
+199,40,zero_cost,True,Dijkstra,A* Original,expanded_nodes,10.0,10.0,0.0,tie
+199,40,zero_cost,True,Dijkstra,A* Original,examined_edges,39.0,39.0,0.0,tie
+199,40,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.11470000026747584,0.46549999387934804,-305.84131891353144,loss
+199,40,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+199,40,zero_cost,True,Dijkstra,A* Cached,examined_edges,39.0,39.0,0.0,tie
+199,40,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2921000123023987,0.46549999387934804,-59.363222962632314,loss
+199,40,zero_cost,True,A* Original,A* Cached,expanded_nodes,10.0,10.0,0.0,tie
+199,40,zero_cost,True,A* Original,A* Cached,examined_edges,39.0,39.0,0.0,tie
+200,40,zero_cost,True,Dijkstra,A* Original,runtime_ms,0.07670000195503235,0.2463999844621867,-221.25160127980962,loss
+200,40,zero_cost,True,Dijkstra,A* Original,expanded_nodes,13.0,13.0,0.0,tie
+200,40,zero_cost,True,Dijkstra,A* Original,examined_edges,46.0,46.0,0.0,tie
+200,40,zero_cost,True,Dijkstra,A* Cached,runtime_ms,0.07670000195503235,0.1762000028975308,-129.7262039195687,loss
+200,40,zero_cost,True,Dijkstra,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+200,40,zero_cost,True,Dijkstra,A* Cached,examined_edges,46.0,46.0,0.0,tie
+200,40,zero_cost,True,A* Original,A* Cached,runtime_ms,0.2463999844621867,0.1762000028975308,28.49025405495876,win
+200,40,zero_cost,True,A* Original,A* Cached,expanded_nodes,13.0,13.0,0.0,tie
+200,40,zero_cost,True,A* Original,A* Cached,examined_edges,46.0,46.0,0.0,tie

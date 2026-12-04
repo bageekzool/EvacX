@@ -1,0 +1,83 @@
+{
+    "stage": "M2.4.3",
+    "simulation_only": true,
+    "experiment_type": "abstract_graph_reference_validation",
+    "seed": 42,
+    "number_of_graphs": 40,
+    "number_of_cases": 200,
+    "number_of_searches": 600,
+    "reachable_cases": 180,
+    "unreachable_cases": 20,
+    "maximum_objective_error": 8.881784197001252e-16,
+    "constraint_violations": 0,
+    "validation_failures": 0,
+    "graph_attributes_preserved": true,
+    "mean_cache_preprocessing_ms": 0.15428749975399114,
+    "algorithm_summary": [
+        {
+            "algorithm": "Dijkstra",
+            "searches": 200,
+            "reachable": 180,
+            "unreachable": 20,
+            "mean_runtime_ms": 0.10098600119818002,
+            "median_runtime_ms": 0.09390000195708126,
+            "mean_expanded_nodes": 14.605,
+            "mean_examined_edges": 62.01,
+            "validation_failures": 0
+        },
+        {
+            "algorithm": "A* Original",
+            "searches": 200,
+            "reachable": 180,
+            "unreachable": 20,
+            "mean_runtime_ms": 0.2925400006643031,
+            "median_runtime_ms": 0.2788499987218529,
+            "mean_expanded_nodes": 13.755,
+            "mean_examined_edges": 57.94,
+            "validation_failures": 0
+        },
+        {
+            "algorithm": "A* Cached",
+            "searches": 200,
+            "reachable": 180,
+            "unreachable": 20,
+            "mean_runtime_ms": 0.21165050013223663,
+            "median_runtime_ms": 0.19789999350905418,
+            "mean_expanded_nodes": 13.755,
+            "mean_examined_edges": 57.94,
+            "validation_failures": 0
+        }
+    ],
+    "pattern_summary": [
+        {
+            "pattern": "connected",
+            "cases": 50,
+            "reachable": 50,
+            "unreachable": 0,
+            "validation_passed": true
+        },
+        {
+            "pattern": "disconnected",
+            "cases": 50,
+            "reachable": 30,
+            "unreachable": 20,
+            "validation_passed": true
+        },
+        {
+            "pattern": "parallel_edges",
+            "cases": 50,
+            "reachable": 50,
+            "unreachable": 0,
+            "validation_passed": true
+        },
+        {
+            "pattern": "zero_cost",
+            "cases": 50,
+            "reachable": 50,
+            "unreachable": 0,
+            "validation_passed": true
+        }
+    ],
+    "elapsed_seconds": 0.24164530000416562,
+    "benchmark_passed": true
+}

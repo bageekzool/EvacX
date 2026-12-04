@@ -1,0 +1,18 @@
+{
+    "stage": "M2.4.2.1",
+    "simulation_only": true,
+    "validation_type": "offline_component_result_validation",
+    "search_records": 630,
+    "snapshot_records": 21,
+    "optimization_cases": 210,
+    "reachable_cases": 210,
+    "unreachable_cases": 0,
+    "policy_interface_checks": 140,
+    "maximum_objective_error": 0.0,
+    "input_validation_passed": true,
+    "optimization_agreement_passed": true,
+    "policy_validation_passed": true,
+    "live_network_integration_tested": false,
+    "vehicle_movement_simulated": false,
+    "validation_passed": true
+}

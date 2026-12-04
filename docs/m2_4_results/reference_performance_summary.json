@@ -1,0 +1,28 @@
+{
+    "stage": "M2.4.4",
+    "simulation_only": true,
+    "analysis_type": "descriptive_paired_performance_analysis",
+    "number_of_graphs": 40,
+    "number_of_cases": 200,
+    "number_of_searches": 600,
+    "pairwise_records": 1800,
+    "pairwise_summary_rows": 9,
+    "validation_failures": 0,
+    "timing_repetitions_per_case": 1,
+    "cache_analysis": {
+        "queries_per_graph": 5,
+        "dijkstra_total_ms": 20.197200239636004,
+        "original_total_ms": 58.508000132860616,
+        "cached_search_total_ms": 42.330100026447326,
+        "cache_setup_total_ms": 6.171499990159646,
+        "cached_full_total_ms": 48.50160001660697,
+        "search_only_reduction_percent": 27.6507487346625,
+        "full_reduction_percent": 17.102618605201,
+        "graphs_faster_including_setup": 38,
+        "graphs_faster_than_dijkstra": 0,
+        "graphs_with_break_even_estimate": 39,
+        "median_estimated_break_even_queries": 2.0
+    },
+    "statistical_significance_tested": false,
+    "analysis_passed": true
+}

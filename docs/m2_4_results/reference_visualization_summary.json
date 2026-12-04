@@ -1,0 +1,59 @@
+{
+    "stage": "M2.4.5",
+    "simulation_only": true,
+    "number_of_figures": 8,
+    "figure_dpi": 300,
+    "source_validation_passed": true,
+    "image_readability_passed": true,
+    "figures": [
+        {
+            "filename": "01_reachability_validation.png",
+            "size_bytes": 93201,
+            "width_pixels": 2958,
+            "height_pixels": 1761
+        },
+        {
+            "filename": "02_algorithm_runtime.png",
+            "size_bytes": 112549,
+            "width_pixels": 2958,
+            "height_pixels": 1761
+        },
+        {
+            "filename": "03_runtime_by_pattern.png",
+            "size_bytes": 130037,
+            "width_pixels": 3557,
+            "height_pixels": 1761
+        },
+        {
+            "filename": "04_search_effort.png",
+            "size_bytes": 195494,
+            "width_pixels": 4458,
+            "height_pixels": 1763
+        },
+        {
+            "filename": "05_runtime_distribution.png",
+            "size_bytes": 92870,
+            "width_pixels": 2958,
+            "height_pixels": 1761
+        },
+        {
+            "filename": "06_pairwise_outcomes.png",
+            "size_bytes": 252613,
+            "width_pixels": 3565,
+            "height_pixels": 3243
+        },
+        {
+            "filename": "07_cache_overhead.png",
+            "size_bytes": 111766,
+            "width_pixels": 3258,
+            "height_pixels": 1761
+        },
+        {
+            "filename": "08_break_even_analysis.png",
+            "size_bytes": 108472,
+            "width_pixels": 3258,
+            "height_pixels": 1760
+        }
+    ],
+    "visualization_passed": true
+}

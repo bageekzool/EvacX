@@ -1,0 +1,5 @@
+pattern,cases,reachable,unreachable,validation_passed
+connected,50,50,0,True
+disconnected,50,30,20,True
+parallel_edges,50,50,0,True
+zero_cost,50,50,0,True

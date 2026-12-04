@@ -1,0 +1,391 @@
+{
+    "stage": "M2.4.1",
+    "simulation_only": true,
+    "required_files": 29,
+    "file_failures": 0,
+    "required_interfaces": 31,
+    "interface_failures": 0,
+    "previous_result_checks": 8,
+    "previous_result_failures": 0,
+    "files": [
+        {
+            "path": "configs/map_config.json",
+            "exists": true,
+            "size_bytes": 388,
+            "passed": true
+        },
+        {
+            "path": "configs/optimization_config.json",
+            "exists": true,
+            "size_bytes": 124,
+            "passed": true
+        },
+        {
+            "path": "configs/fire_scenarios.json",
+            "exists": true,
+            "size_bytes": 1282,
+            "passed": true
+        },
+        {
+            "path": "data/raw/kirsehir_merkez_v1.graphml",
+            "exists": true,
+            "size_bytes": 866087,
+            "passed": true
+        },
+        {
+            "path": "data/processed/kirsehir_merkez_v1_baseline.graphml",
+            "exists": true,
+            "size_bytes": 1358626,
+            "passed": true
+        },
+        {
+            "path": "src/optimization_model.py",
+            "exists": true,
+            "size_bytes": 4031,
+            "passed": true
+        },
+        {
+            "path": "src/graph_costs.py",
+            "exists": true,
+            "size_bytes": 7520,
+            "passed": true
+        },
+        {
+            "path": "src/graph_utils.py",
+            "exists": true,
+            "size_bytes": 5139,
+            "passed": true
+        },
+        {
+            "path": "src/dijkstra.py",
+            "exists": true,
+            "size_bytes": 5362,
+            "passed": true
+        },
+        {
+            "path": "src/astar.py",
+            "exists": true,
+            "size_bytes": 4924,
+            "passed": true
+        },
+        {
+            "path": "src/heuristics.py",
+            "exists": true,
+            "size_bytes": 2727,
+            "passed": true
+        },
+        {
+            "path": "src/heuristic_cache.py",
+            "exists": true,
+            "size_bytes": 4756,
+            "passed": true
+        },
+        {
+            "path": "src/risk_model.py",
+            "exists": true,
+            "size_bytes": 3033,
+            "passed": true
+        },
+        {
+            "path": "src/risk_assignment.py",
+            "exists": true,
+            "size_bytes": 3976,
+            "passed": true
+        },
+        {
+            "path": "src/spatial_risk.py",
+            "exists": true,
+            "size_bytes": 4584,
+            "passed": true
+        },
+        {
+            "path": "src/scenario_timeline.py",
+            "exists": true,
+            "size_bytes": 2956,
+            "passed": true
+        },
+        {
+            "path": "src/scenario_loader.py",
+            "exists": true,
+            "size_bytes": 6084,
+            "passed": true
+        },
+        {
+            "path": "src/simulation_engine.py",
+            "exists": true,
+            "size_bytes": 4005,
+            "passed": true
+        },
+        {
+            "path": "src/route_result.py",
+            "exists": true,
+            "size_bytes": 1711,
+            "passed": true
+        },
+        {
+            "path": "src/route_evaluator.py",
+            "exists": true,
+            "size_bytes": 3510,
+            "passed": true
+        },
+        {
+            "path": "src/decision_policy.py",
+            "exists": true,
+            "size_bytes": 3582,
+            "passed": true
+        },
+        {
+            "path": "src/solution_selection.py",
+            "exists": true,
+            "size_bytes": 3068,
+            "passed": true
+        },
+        {
+            "path": "src/temporal_policy.py",
+            "exists": true,
+            "size_bytes": 5872,
+            "passed": true
+        },
+        {
+            "path": "docs/m2_1_risk_model_summary.md",
+            "exists": true,
+            "size_bytes": 8977,
+            "passed": true
+        },
+        {
+            "path": "docs/m2_2_simulation_summary.md",
+            "exists": true,
+            "size_bytes": 11641,
+            "passed": true
+        },
+        {
+            "path": "docs/m2_3_policy_summary.md",
+            "exists": true,
+            "size_bytes": 16029,
+            "passed": true
+        },
+        {
+            "path": "docs/m2_3_results/policy_sensitivity_summary.json",
+            "exists": true,
+            "size_bytes": 9506,
+            "passed": true
+        },
+        {
+            "path": "docs/m2_3_results/policy_sensitivity_trials.csv",
+            "exists": true,
+            "size_bytes": 587824,
+            "passed": true
+        },
+        {
+            "path": "docs/m2_3_results/policy_sensitivity_overall.csv",
+            "exists": true,
+            "size_bytes": 2643,
+            "passed": true
+        }
+    ],
+    "interfaces": [
+        {
+            "module": "src.optimization_model",
+            "name": "OptimizationConfig",
+            "signature": "(distance_weight: float = 0.4, risk_weight: float = 0.6, distance_reference_m: float = 100.0, maximum_edge_risk: float = 0.8) -> None",
+            "passed": true
+        },
+        {
+            "module": "src.optimization_model",
+            "name": "load_optimization_config",
+            "signature": "()",
+            "passed": true
+        },
+        {
+            "module": "src.optimization_model",
+            "name": "calculate_edge_cost",
+            "signature": "(length_m, risk, config)",
+            "passed": true
+        },
+        {
+            "module": "src.optimization_model",
+            "name": "is_edge_feasible",
+            "signature": "(risk, is_open, config)",
+            "passed": true
+        },
+        {
+            "module": "src.graph_costs",
+            "name": "enrich_graph",
+            "signature": "(graph, config, default_risk=0.0, default_is_open=True)",
+            "passed": true
+        },
+        {
+            "module": "src.graph_costs",
+            "name": "create_feasible_graph",
+            "signature": "(graph)",
+            "passed": true
+        },
+        {
+            "module": "src.graph_costs",
+            "name": "load_enriched_graph",
+            "signature": "(graph_path)",
+            "passed": true
+        },
+        {
+            "module": "src.dijkstra",
+            "name": "dijkstra_search",
+            "signature": "(graph, source, target)",
+            "passed": true
+        },
+        {
+            "module": "src.astar",
+            "name": "astar_search",
+            "signature": "(graph, source, target, geographic_cache=None)",
+            "passed": true
+        },
+        {
+            "module": "src.heuristic_cache",
+            "name": "GeographicCache",
+            "signature": "(graph)",
+            "passed": true
+        },
+        {
+            "module": "src.risk_model",
+            "name": "RiskParameters",
+            "signature": "(radius_m: float, intensity: float = 1.0) -> None",
+            "passed": true
+        },
+        {
+            "module": "src.risk_model",
+            "name": "calculate_spatial_risk",
+            "signature": "(distance_m, parameters)",
+            "passed": true
+        },
+        {
+            "module": "src.risk_assignment",
+            "name": "apply_risk_snapshot",
+            "signature": "(graph, config, edge_risks=None, closed_edges=None)",
+            "passed": true
+        },
+        {
+            "module": "src.risk_assignment",
+            "name": "summarize_risk_snapshot",
+            "signature": "(graph)",
+            "passed": true
+        },
+        {
+            "module": "src.spatial_risk",
+            "name": "SyntheticRiskSource",
+            "signature": "(latitude: float, longitude: float, parameters: src.risk_model.RiskParameters) -> None",
+            "passed": true
+        },
+        {
+            "module": "src.spatial_risk",
+            "name": "SpatialRiskMapper",
+            "signature": "(graph)",
+            "passed": true
+        },
+        {
+            "module": "src.scenario_loader",
+            "name": "ScenarioDefinition",
+            "signature": "(scenario_id: str, name: str, description: str, hazard_type: str, intensities: tuple) -> None",
+            "passed": true
+        },
+        {
+            "module": "src.scenario_loader",
+            "name": "load_scenarios",
+            "signature": "(path=WindowsPath('E:/My Projects/AfetTahliyeOptimizasyonu/configs/fire_scenarios.json'))",
+            "passed": true
+        },
+        {
+            "module": "src.simulation_engine",
+            "name": "SimulationSnapshot",
+            "signature": "(scenario_id: str, step: int, intensity: float, graph: networkx.classes.multidigraph.MultiDiGraph, statistics: dict) -> None",
+            "passed": true
+        },
+        {
+            "module": "src.simulation_engine",
+            "name": "SimulationEngine",
+            "signature": "(baseline_graph, config, center_latitude, center_longitude, radius_m)",
+            "passed": true
+        },
+        {
+            "module": "src.route_result",
+            "name": "RouteResult",
+            "signature": "(algorithm: str, source: Hashable, target: Hashable, found: bool, node_path: list[typing.Hashable], edge_path: list[tuple[typing.Hashable, typing.Hashable, typing.Hashable]], total_distance_m: float | None, total_distance_cost: float | None, total_risk_cost: float | None, total_combined_cost: float | None, maximum_risk: float | None, expanded_nodes: int, relaxed_edges: int, runtime_ms: float, message: str = '') -> None",
+            "passed": true
+        },
+        {
+            "module": "src.route_evaluator",
+            "name": "RouteEvaluation",
+            "signature": "(valid: bool, feasible: bool, total_distance_m: float | None, total_combined_cost: float | None, number_of_edges: int, message: str) -> None",
+            "passed": true
+        },
+        {
+            "module": "src.route_evaluator",
+            "name": "evaluate_route",
+            "signature": "(graph, source, target, edge_path)",
+            "passed": true
+        },
+        {
+            "module": "src.decision_policy",
+            "name": "PolicyConfig",
+            "signature": "(improvement_threshold: float = 0.05) -> None",
+            "passed": true
+        },
+        {
+            "module": "src.decision_policy",
+            "name": "evaluate_improvement",
+            "signature": "(previous_cost, candidate_cost, config)",
+            "passed": true
+        },
+        {
+            "module": "src.solution_selection",
+            "name": "SelectionPolicy",
+            "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+            "passed": true
+        },
+        {
+            "module": "src.solution_selection",
+            "name": "SelectionResult",
+            "signature": "(policy: str, selected: str, previous_cost: float, candidate_cost: float, selected_cost: float, relative_improvement: float | None, changed: bool, reason: str) -> None",
+            "passed": true
+        },
+        {
+            "module": "src.solution_selection",
+            "name": "select_solution",
+            "signature": "(previous_cost, candidate_cost, policy=<SelectionPolicy.THRESHOLD_BASED: 'threshold_based'>, config=None)",
+            "passed": true
+        },
+        {
+            "module": "src.temporal_policy",
+            "name": "TemporalSelectionRecord",
+            "signature": "(step: int, policy: str, previous_solution: str | None, selected_solution: str, best_solution: str, selected_cost: float, optimal_cost: float, objective_gap: float, relative_gap: float | None, changed: bool, reason: str) -> None",
+            "passed": true
+        },
+        {
+            "module": "src.temporal_policy",
+            "name": "evaluate_temporal_policy",
+            "signature": "(frames, policy=<SelectionPolicy.THRESHOLD_BASED: 'threshold_based'>, config=None)",
+            "passed": true
+        },
+        {
+            "module": "src.temporal_policy",
+            "name": "summarize_temporal_records",
+            "signature": "(records)",
+            "passed": true
+        }
+    ],
+    "previous_checks": {
+        "simulation_only": true,
+        "benchmark_passed": true,
+        "previous_validation_passed": true,
+        "problem_count_correct": true,
+        "policy_evaluation_count_correct": true,
+        "decision_record_count_correct": true,
+        "zero_threshold_equivalence": true,
+        "no_failed_validations": true
+    },
+    "git": {
+        "branch": "main",
+        "head": "1c18ff0",
+        "working_tree_clean": false,
+        "status": "?? experiments/integration_readiness.py"
+    },
+    "readiness_passed": true
+}

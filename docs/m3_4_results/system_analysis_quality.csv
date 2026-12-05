@@ -1,0 +1,4 @@
+policy_id,problems,total_steps,available_steps,total_switches,switches_saved,switch_reduction_percent,total_selected_cost,total_optimal_cost,total_objective_gap,pooled_relative_gap_percent
+always_best,30,13000,13000,5548,0,0.0,32354.24300068991,32354.24300068991,0.0,0.0
+threshold_0pct,30,13000,13000,5548,0,0.0,32354.24300068991,32354.24300068991,0.0,0.0
+threshold_5pct,30,13000,13000,5186,362,6.524873828406633,32401.745526775776,32354.24300068991,47.50252608587201,0.14682008194368537

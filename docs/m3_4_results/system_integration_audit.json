@@ -1,0 +1,19 @@
+{
+    "stage": "M3.4.1",
+    "simulation_only": true,
+    "python_version": "3.11.9",
+    "git_commit": "59e3c09",
+    "modules_requested": 20,
+    "interfaces_requested": 36,
+    "modules_imported": 20,
+    "interfaces_verified": 36,
+    "experiment_summaries_checked": 8,
+    "archived_files_hashed": 46,
+    "total_checks": 116,
+    "passed_checks": 116,
+    "failed_checks": 0,
+    "functional_integration_tested": false,
+    "network_integration_tested": false,
+    "vehicle_movement_simulated": false,
+    "audit_passed": true
+}

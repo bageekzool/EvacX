@@ -1,0 +1,4 @@
+policy_id,evaluations,total_steps,available_steps,total_switches,voluntary_switches,forced_switches,solution_losses,solution_recoveries,total_selected_cost,total_optimal_cost,total_objective_gap,pooled_relative_gap_percent
+always_best,66,462,396,105,40,65,66,66,1359.1518055555555,1359.1518055555555,8.881784197001252e-16,6.534799248102244e-17
+threshold_0pct,66,462,396,105,40,65,66,66,1359.1518055555555,1359.1518055555555,8.881784197001252e-16,6.534799248102244e-17
+threshold_5pct,66,462,396,99,33,66,66,66,1359.6405555555555,1359.1518055555555,0.4887500000000009,0.035959927213592126

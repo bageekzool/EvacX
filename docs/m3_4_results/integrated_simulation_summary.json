@@ -1,0 +1,20 @@
+{
+    "stage": "M3.4.2",
+    "simulation_only": true,
+    "experiment_type": "abstract_integrated_simulation_validation",
+    "number_of_scenarios": 6,
+    "number_of_weight_combinations": 11,
+    "number_of_policies": 3,
+    "candidates_per_frame": 5,
+    "input_records": 2310,
+    "policy_evaluations": 198,
+    "decision_records": 1386,
+    "zero_threshold_equivalence_checks": 66,
+    "maximum_calculation_error": 1.7763568394002505e-15,
+    "validation_failures": 0,
+    "functional_integration_tested": true,
+    "network_integration_tested": false,
+    "vehicle_movement_simulated": false,
+    "physical_hazard_model": false,
+    "validation_passed": true
+}

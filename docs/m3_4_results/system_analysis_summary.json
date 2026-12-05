@@ -1,0 +1,24 @@
+{
+    "stage": "M3.4.4",
+    "simulation_only": true,
+    "analysis_type": "descriptive_paired_performance_analysis",
+    "source_policy_trials": 90,
+    "source_timing_records": 450,
+    "paired_comparisons": 60,
+    "comparison_summary_rows": 6,
+    "scalability_records": 9,
+    "quality_summary_rows": 3,
+    "threshold_5pct": {
+        "total_switches": 5186,
+        "switches_saved": 362,
+        "switch_reduction_percent": 6.524873828406633,
+        "total_objective_gap": 47.50252608587201,
+        "pooled_relative_gap_percent": 0.14682008194368537
+    },
+    "memory_method": "tracemalloc",
+    "statistical_significance_tested": false,
+    "network_integration_tested": false,
+    "vehicle_movement_simulated": false,
+    "validation_failures": 0,
+    "analysis_passed": true
+}

@@ -1,0 +1,66 @@
+{
+    "stage": "M3.4.5",
+    "simulation_only": true,
+    "number_of_figures": 8,
+    "figure_dpi": 300,
+    "source_policy_trials": 90,
+    "source_timing_records": 450,
+    "source_paired_comparisons": 60,
+    "source_validation_passed": true,
+    "image_readability_passed": true,
+    "memory_method": "tracemalloc",
+    "network_integration_tested": false,
+    "vehicle_movement_simulated": false,
+    "statistical_significance_tested": false,
+    "figures": [
+        {
+            "filename": "01_runtime_comparison.png",
+            "size_bytes": 113418,
+            "width_pixels": 3260,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "02_memory_comparison.png",
+            "size_bytes": 124161,
+            "width_pixels": 3260,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "03_throughput_comparison.png",
+            "size_bytes": 133722,
+            "width_pixels": 3255,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "04_scalability.png",
+            "size_bytes": 211480,
+            "width_pixels": 3260,
+            "height_pixels": 2058
+        },
+        {
+            "filename": "05_paired_runtime.png",
+            "size_bytes": 92771,
+            "width_pixels": 3258,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "06_switch_reduction.png",
+            "size_bytes": 90116,
+            "width_pixels": 2958,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "07_objective_gap.png",
+            "size_bytes": 128028,
+            "width_pixels": 3258,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "08_policy_outcomes.png",
+            "size_bytes": 99706,
+            "width_pixels": 3258,
+            "height_pixels": 1760
+        }
+    ],
+    "visualization_passed": true
+}

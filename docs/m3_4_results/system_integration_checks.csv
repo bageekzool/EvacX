@@ -1,0 +1,117 @@
+category,name,passed,details
+environment,Python 3.11,True,"3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]"
+environment,pip check,True,No broken requirements found.
+module_import,src.optimization_model,True,
+interface,src.optimization_model.OptimizationConfig,True,
+interface,src.optimization_model.calculate_edge_cost,True,
+interface,src.optimization_model.is_edge_feasible,True,
+module_import,src.graph_costs,True,
+interface,src.graph_costs.enrich_graph,True,
+interface,src.graph_costs.create_feasible_graph,True,
+interface,src.graph_costs.load_enriched_graph,True,
+module_import,src.dijkstra,True,
+interface,src.dijkstra.dijkstra_search,True,
+module_import,src.astar,True,
+interface,src.astar.astar_search,True,
+module_import,src.heuristic_cache,True,
+interface,src.heuristic_cache.GeographicCache,True,
+module_import,src.risk_model,True,
+interface,src.risk_model.RiskParameters,True,
+interface,src.risk_model.calculate_spatial_risk,True,
+module_import,src.alternative_risk_model,True,
+interface,src.alternative_risk_model.PowerRiskParameters,True,
+interface,src.alternative_risk_model.calculate_power_risk,True,
+module_import,src.risk_assignment,True,
+interface,src.risk_assignment.apply_risk_snapshot,True,
+interface,src.risk_assignment.summarize_risk_snapshot,True,
+module_import,src.spatial_risk,True,
+interface,src.spatial_risk.SyntheticRiskSource,True,
+interface,src.spatial_risk.SpatialRiskMapper,True,
+module_import,src.scenario_loader,True,
+interface,src.scenario_loader.ScenarioDefinition,True,
+interface,src.scenario_loader.load_scenarios,True,
+module_import,src.multi_scenario_loader,True,
+interface,src.multi_scenario_loader.load_all_scenarios,True,
+module_import,src.simulation_engine,True,
+interface,src.simulation_engine.SimulationEngine,True,
+module_import,src.multi_model_evaluation,True,
+interface,src.multi_model_evaluation.MultiModelEvaluationEngine,True,
+module_import,src.route_evaluator,True,
+interface,src.route_evaluator.evaluate_route,True,
+module_import,src.decision_policy,True,
+interface,src.decision_policy.PolicyConfig,True,
+interface,src.decision_policy.evaluate_improvement,True,
+module_import,src.solution_selection,True,
+interface,src.solution_selection.SelectionPolicy,True,
+interface,src.solution_selection.select_solution,True,
+module_import,src.feasibility_selection,True,
+interface,src.feasibility_selection.choose_feasible_solution,True,
+module_import,src.advanced_temporal_policy,True,
+interface,src.advanced_temporal_policy.evaluate_advanced_temporal_policy,True,
+interface,src.advanced_temporal_policy.summarize_advanced_records,True,
+module_import,src.weight_analysis,True,
+interface,src.weight_analysis.WeightCombination,True,
+interface,src.weight_analysis.generate_weight_combinations,True,
+interface,src.weight_analysis.calculate_weighted_objective,True,
+module_import,src.multi_objective_evaluation,True,
+interface,src.multi_objective_evaluation.ObjectiveCandidate,True,
+interface,src.multi_objective_evaluation.find_pareto_front,True,
+interface,src.multi_objective_evaluation.evaluate_weighted_candidates,True,
+experiment_summary,docs/m3_2_results/advanced_temporal_demo_summary.json,True,demo_passed
+experiment_summary,docs/m3_2_results/advanced_policy_benchmark_summary.json,True,benchmark_passed
+experiment_summary,docs/m3_2_results/advanced_policy_tradeoff_summary.json,True,analysis_passed
+experiment_summary,docs/m3_2_results/advanced_policy_visualization_summary.json,True,visualization_passed
+experiment_summary,docs/m3_3_results/controlled_weight_summary.json,True,experiment_passed
+experiment_summary,docs/m3_3_results/weight_benchmark_summary.json,True,benchmark_passed
+experiment_summary,docs/m3_3_results/weight_tradeoff_summary.json,True,analysis_passed
+experiment_summary,docs/m3_3_results/weight_visualization_summary.json,True,visualization_passed
+archive_count,m3_2_results,True,14
+archive_count,m3_2_figures,True,8
+archive_file,docs\m3_2_results\advanced_policy_benchmark_by_pattern.csv,True,8715 bytes
+archive_file,docs\m3_2_results\advanced_policy_benchmark_inputs.csv,True,2399205 bytes
+archive_file,docs\m3_2_results\advanced_policy_benchmark_overall.csv,True,2483 bytes
+archive_file,docs\m3_2_results\advanced_policy_benchmark_summary.json,True,775 bytes
+archive_file,docs\m3_2_results\advanced_policy_benchmark_trials.csv,True,776415 bytes
+archive_file,docs\m3_2_results\advanced_policy_tradeoff_bounds.csv,True,824 bytes
+archive_file,docs\m3_2_results\advanced_policy_tradeoff_budgets.csv,True,5538 bytes
+archive_file,docs\m3_2_results\advanced_policy_tradeoff_outcomes.csv,True,782 bytes
+archive_file,docs\m3_2_results\advanced_policy_tradeoff_pareto.csv,True,3075 bytes
+archive_file,docs\m3_2_results\advanced_policy_tradeoff_summary.json,True,1700 bytes
+archive_file,docs\m3_2_results\advanced_policy_tradeoff_switches.csv,True,635 bytes
+archive_file,docs\m3_2_results\advanced_policy_visualization_summary.json,True,1867 bytes
+archive_file,docs\m3_2_results\advanced_temporal_demo_results.csv,True,1474 bytes
+archive_file,docs\m3_2_results\advanced_temporal_demo_summary.json,True,2784 bytes
+archive_file,docs\m3_2_results\figures\01_switch_reduction.png,True,124187 bytes
+archive_file,docs\m3_2_results\figures\02_objective_gap.png,True,184258 bytes
+archive_file,docs\m3_2_results\figures\03_pareto_front.png,True,146155 bytes
+archive_file,docs\m3_2_results\figures\04_pattern_comparison.png,True,281630 bytes
+archive_file,docs\m3_2_results\figures\05_switch_accounting.png,True,141433 bytes
+archive_file,docs\m3_2_results\figures\06_win_tie_loss.png,True,116867 bytes
+archive_file,docs\m3_2_results\figures\07_theoretical_bounds.png,True,152930 bytes
+archive_file,docs\m3_2_results\figures\08_budget_selection.png,True,119196 bytes
+archive_count,m3_3_results,True,16
+archive_count,m3_3_figures,True,8
+archive_file,docs\m3_3_results\controlled_weight_candidates.csv,True,898 bytes
+archive_file,docs\m3_3_results\controlled_weight_evaluations.csv,True,4836 bytes
+archive_file,docs\m3_3_results\controlled_weight_problems.csv,True,497 bytes
+archive_file,docs\m3_3_results\controlled_weight_summary.json,True,509 bytes
+archive_file,docs\m3_3_results\weight_benchmark_by_pattern.csv,True,1473 bytes
+archive_file,docs\m3_3_results\weight_benchmark_candidates.csv,True,755133 bytes
+archive_file,docs\m3_3_results\weight_benchmark_evaluations.csv,True,8653259 bytes
+archive_file,docs\m3_3_results\weight_benchmark_overall.csv,True,606 bytes
+archive_file,docs\m3_3_results\weight_benchmark_summary.json,True,859 bytes
+archive_file,docs\m3_3_results\weight_benchmark_trials.csv,True,82671 bytes
+archive_file,docs\m3_3_results\weight_tradeoff_by_pattern.csv,True,472 bytes
+archive_file,docs\m3_3_results\weight_tradeoff_default_weights.csv,True,486 bytes
+archive_file,docs\m3_3_results\weight_tradeoff_intervals.csv,True,686395 bytes
+archive_file,docs\m3_3_results\weight_tradeoff_overall.csv,True,282 bytes
+archive_file,docs\m3_3_results\weight_tradeoff_summary.json,True,2727 bytes
+archive_file,docs\m3_3_results\weight_visualization_summary.json,True,1863 bytes
+archive_file,docs\m3_3_results\figures\01_grid_coverage.png,True,114162 bytes
+archive_file,docs\m3_3_results\figures\02_pattern_coverage.png,True,152191 bytes
+archive_file,docs\m3_3_results\figures\03_pareto_classification.png,True,109461 bytes
+archive_file,docs\m3_3_results\figures\04_coverage_limits.png,True,142921 bytes
+archive_file,docs\m3_3_results\figures\05_objective_sensitivity.png,True,198582 bytes
+archive_file,docs\m3_3_results\figures\06_weight_intervals.png,True,185304 bytes
+archive_file,docs\m3_3_results\figures\07_fully_covered_problems.png,True,99366 bytes
+archive_file,docs\m3_3_results\figures\08_default_weights.png,True,144302 bytes

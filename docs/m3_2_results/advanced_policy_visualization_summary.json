@@ -1,0 +1,64 @@
+{
+    "stage": "M3.2.5",
+    "simulation_only": true,
+    "number_of_figures": 8,
+    "figure_dpi": 300,
+    "source_trials": 3200,
+    "source_pareto_records": 35,
+    "source_budget_records": 60,
+    "source_validation_passed": true,
+    "image_readability_passed": true,
+    "network_integration_tested": false,
+    "statistical_significance_tested": false,
+    "figures": [
+        {
+            "filename": "01_switch_reduction.png",
+            "size_bytes": 124187,
+            "width_pixels": 3258,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "02_objective_gap.png",
+            "size_bytes": 184258,
+            "width_pixels": 2958,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "03_pareto_front.png",
+            "size_bytes": 146155,
+            "width_pixels": 2939,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "04_pattern_comparison.png",
+            "size_bytes": 281630,
+            "width_pixels": 3258,
+            "height_pixels": 2060
+        },
+        {
+            "filename": "05_switch_accounting.png",
+            "size_bytes": 141433,
+            "width_pixels": 3256,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "06_win_tie_loss.png",
+            "size_bytes": 116867,
+            "width_pixels": 3257,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "07_theoretical_bounds.png",
+            "size_bytes": 152930,
+            "width_pixels": 2958,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "08_budget_selection.png",
+            "size_bytes": 119196,
+            "width_pixels": 3257,
+            "height_pixels": 1760
+        }
+    ],
+    "visualization_passed": true
+}

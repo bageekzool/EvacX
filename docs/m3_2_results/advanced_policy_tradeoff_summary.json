@@ -1,0 +1,60 @@
+{
+    "stage": "M3.2.4",
+    "simulation_only": true,
+    "analysis_type": "descriptive_policy_tradeoff_analysis",
+    "source_trials": 3200,
+    "analysis_scopes": 5,
+    "pareto_records": 35,
+    "overall_pareto_efficient_policies": [
+        "always_best",
+        "threshold_1pct",
+        "threshold_2.5pct",
+        "threshold_5pct",
+        "threshold_10pct",
+        "threshold_15pct",
+        "threshold_20pct"
+    ],
+    "budget_evaluations": 60,
+    "budget_levels_percent": [
+        0.0,
+        0.01,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        1.5,
+        2.0
+    ],
+    "switch_accounting_records": 8,
+    "gap_bound_records": 8,
+    "trial_outcome_records": 8,
+    "illustrative_budget_selection": {
+        "scope": "overall",
+        "budget_percent": 0.2,
+        "selected_policy": "threshold_5pct",
+        "selected_threshold": 0.05,
+        "total_switches": 3138,
+        "switch_reduction_percent": 19.662058371735792,
+        "objective_gap_percent": 0.14755336511361028,
+        "budget_satisfied": true
+    },
+    "threshold_5pct": {
+        "total_switches": 3138,
+        "switch_reduction_percent": 19.662058371735792,
+        "pooled_relative_gap_percent": 0.14755336511361028,
+        "maximum_step_gap_percent": 5.251072613365127,
+        "wins": 243,
+        "ties": 157,
+        "losses": 0
+    },
+    "zero_threshold_duplicate_excluded": true,
+    "statistical_significance_tested": false,
+    "independent_test_set_used": false,
+    "network_integration_tested": false,
+    "validation_failures": 0,
+    "analysis_passed": true
+}

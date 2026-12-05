@@ -1,0 +1,17 @@
+step,policy,previous_solution,selected_solution,optimal_solution,selected_cost,optimal_cost,objective_gap,relative_gap,feasible_candidates,event,reason,changed
+0,always_best,,A,A,10.0,10.0,0.0,0.0,3,initial_selection,initial_selection,False
+1,always_best,A,B,B,9.7,9.7,0.0,0.0,3,voluntary_switch,better_candidate,True
+2,always_best,B,B,B,9.0,9.0,0.0,0.0,2,retained,no_strict_improvement,False
+3,always_best,B,,,,,,,0,solution_loss,no_feasible_solution,True
+4,always_best,,A,A,8.0,8.0,0.0,0.0,3,solution_recovery,initial_selection,True
+5,always_best,A,B,B,7.8,7.8,0.0,0.0,3,voluntary_switch,better_candidate,True
+6,always_best,B,B,B,7.0,7.0,0.0,0.0,3,retained,no_strict_improvement,False
+7,always_best,B,B,B,7.0,7.0,0.0,0.0,3,retained,no_strict_improvement,False
+0,threshold_based,,A,A,10.0,10.0,0.0,0.0,3,initial_selection,initial_selection,False
+1,threshold_based,A,A,B,10.0,9.7,0.3000000000000007,0.030927835051546466,3,retained,below_threshold,False
+2,threshold_based,A,B,B,9.0,9.0,0.0,0.0,2,forced_switch,previous_solution_unavailable,True
+3,threshold_based,B,,,,,,,0,solution_loss,no_feasible_solution,True
+4,threshold_based,,A,A,8.0,8.0,0.0,0.0,3,solution_recovery,initial_selection,True
+5,threshold_based,A,A,B,8.0,7.8,0.20000000000000018,0.025641025641025664,3,retained,below_threshold,False
+6,threshold_based,A,B,B,7.0,7.0,0.0,0.0,3,voluntary_switch,threshold_met,True
+7,threshold_based,B,B,B,7.0,7.0,0.0,0.0,3,retained,no_strict_improvement,False

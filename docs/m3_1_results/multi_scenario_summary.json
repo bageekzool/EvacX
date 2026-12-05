@@ -1,0 +1,14 @@
+{
+    "simulation_only": true,
+    "number_of_scenarios": 6,
+    "number_of_hazard_types": 2,
+    "total_time_steps": 42,
+    "scenarios_by_hazard": {
+        "synthetic_fire": 3,
+        "synthetic_flood": 3
+    },
+    "steps_by_hazard": {
+        "synthetic_fire": 21,
+        "synthetic_flood": 21
+    }
+}

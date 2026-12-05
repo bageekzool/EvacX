@@ -1,0 +1,18 @@
+{
+    "stage": "M3.1.3",
+    "simulation_only": true,
+    "evaluation_type": "abstract_model_integration",
+    "number_of_models": 2,
+    "number_of_scenarios": 6,
+    "number_of_frames": 42,
+    "samples_per_frame": 41,
+    "total_sample_evaluations": 1722,
+    "paired_frame_comparisons": 21,
+    "maximum_formula_error": 0.0,
+    "radius_m": 300.0,
+    "power_shape": 2.0,
+    "network_integration_tested": false,
+    "physical_hazard_model": false,
+    "validation_failures": 0,
+    "integration_passed": true
+}

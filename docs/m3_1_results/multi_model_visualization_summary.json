@@ -1,0 +1,63 @@
+{
+    "stage": "M3.1.5",
+    "simulation_only": true,
+    "number_of_figures": 8,
+    "figure_dpi": 300,
+    "source_frame_records": 630,
+    "source_sample_records": 38430,
+    "source_validation_passed": true,
+    "image_readability_passed": true,
+    "physical_hazard_model": false,
+    "network_integration_tested": false,
+    "figures": [
+        {
+            "filename": "01_model_profiles.png",
+            "size_bytes": 282525,
+            "width_pixels": 2958,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "02_shape_sensitivity.png",
+            "size_bytes": 168640,
+            "width_pixels": 2956,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "03_radius_sensitivity.png",
+            "size_bytes": 182620,
+            "width_pixels": 2956,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "04_parameter_heatmap.png",
+            "size_bytes": 195559,
+            "width_pixels": 2835,
+            "height_pixels": 2060
+        },
+        {
+            "filename": "05_relative_change.png",
+            "size_bytes": 106721,
+            "width_pixels": 2958,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "06_temporal_comparison.png",
+            "size_bytes": 465880,
+            "width_pixels": 3287,
+            "height_pixels": 3243
+        },
+        {
+            "filename": "07_absolute_difference.png",
+            "size_bytes": 117207,
+            "width_pixels": 3258,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "08_validation_summary.png",
+            "size_bytes": 96406,
+            "width_pixels": 2966,
+            "height_pixels": 1460
+        }
+    ],
+    "visualization_passed": true
+}

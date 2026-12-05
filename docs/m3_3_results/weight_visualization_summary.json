@@ -1,0 +1,63 @@
+{
+    "stage": "M3.3.5",
+    "simulation_only": true,
+    "number_of_figures": 8,
+    "figure_dpi": 300,
+    "source_weight_evaluations": 53200,
+    "source_pareto_points": 4576,
+    "source_validation_passed": true,
+    "image_readability_passed": true,
+    "network_integration_tested": false,
+    "statistical_significance_tested": false,
+    "figures": [
+        {
+            "filename": "01_grid_coverage.png",
+            "size_bytes": 114162,
+            "width_pixels": 2957,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "02_pattern_coverage.png",
+            "size_bytes": 152191,
+            "width_pixels": 3557,
+            "height_pixels": 2063
+        },
+        {
+            "filename": "03_pareto_classification.png",
+            "size_bytes": 109461,
+            "width_pixels": 3271,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "04_coverage_limits.png",
+            "size_bytes": 142921,
+            "width_pixels": 3257,
+            "height_pixels": 1763
+        },
+        {
+            "filename": "05_objective_sensitivity.png",
+            "size_bytes": 198582,
+            "width_pixels": 2958,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "06_weight_intervals.png",
+            "size_bytes": 185304,
+            "width_pixels": 3257,
+            "height_pixels": 2660
+        },
+        {
+            "filename": "07_fully_covered_problems.png",
+            "size_bytes": 99366,
+            "width_pixels": 2957,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "08_default_weights.png",
+            "size_bytes": 144302,
+            "width_pixels": 3558,
+            "height_pixels": 1763
+        }
+    ],
+    "visualization_passed": true
+}

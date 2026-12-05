@@ -1,0 +1,5 @@
+pattern,pareto_points,supported_points,unsupported_points,discovered_grid_101,resolution_limited_points,maximum_weighted_sum_coverage_percent,actual_grid_101_coverage_percent,supported_points_discovered_percent
+independent,401,307,94,307,0,76.55860349127182,76.55860349127182,100.0
+positive_correlation,175,170,5,170,0,97.14285714285714,97.14285714285714,100.0
+convex_tradeoff,2000,2000,0,1848,152,100.0,92.4,92.4
+concave_tradeoff,2000,200,1800,200,0,10.0,10.0,100.0

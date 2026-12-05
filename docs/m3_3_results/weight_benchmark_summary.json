@@ -1,0 +1,28 @@
+{
+    "stage": "M3.3.3",
+    "simulation_only": true,
+    "experiment_type": "abstract_weight_sensitivity_benchmark",
+    "master_seed": 42,
+    "number_of_patterns": 4,
+    "trials_per_pattern": 100,
+    "number_of_problems": 400,
+    "candidates_per_problem": 20,
+    "total_candidate_records": 8000,
+    "weight_grid_sizes": [
+        11,
+        21,
+        101
+    ],
+    "problem_grid_evaluations": 1200,
+    "total_weight_evaluations": 53200,
+    "overall_summary_rows": 3,
+    "pattern_summary_rows": 12,
+    "maximum_objective_error": 0.0,
+    "nested_grid_coverage_checks": 800,
+    "all_nested_grid_checks_passed": true,
+    "all_selected_solutions_pareto_efficient": true,
+    "validation_failures": 0,
+    "network_integration_tested": false,
+    "statistical_significance_tested": false,
+    "benchmark_passed": true
+}

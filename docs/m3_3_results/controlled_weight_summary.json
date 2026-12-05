@@ -1,0 +1,15 @@
+{
+    "stage": "M3.3.2",
+    "simulation_only": true,
+    "experiment_type": "controlled_abstract_weight_evaluation",
+    "number_of_problems": 5,
+    "number_of_weight_combinations": 11,
+    "number_of_candidates": 16,
+    "number_of_evaluations": 55,
+    "maximum_objective_error": 0.0,
+    "all_selected_solutions_pareto_efficient": true,
+    "unsupported_pareto_point_demonstrated": true,
+    "network_integration_tested": false,
+    "validation_failures": 0,
+    "experiment_passed": true
+}

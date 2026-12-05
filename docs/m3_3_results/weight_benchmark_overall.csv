@@ -1,0 +1,4 @@
+divisions,grid_size,problems,total_pareto_points,total_pareto_points_found,total_pareto_points_missed,pooled_coverage_percent,mean_coverage_percent,median_coverage_percent,minimum_coverage_percent,fully_covered_problems,mean_selection_changes,mean_distinct_selected_solutions,maximum_objective_error,validation_failures
+10,11,400,4576,1389,3187,30.35402097902098,56.14821428571428,40.0,10.0,138,2.4725,3.4725,0.0,0
+20,21,400,4576,1780,2796,38.8986013986014,61.25238095238095,60.0,10.0,141,3.45,4.45,0.0,0
+100,101,400,4576,2525,2051,55.17919580419581,70.67321428571428,95.0,10.0,160,5.3125,6.3125,0.0,0

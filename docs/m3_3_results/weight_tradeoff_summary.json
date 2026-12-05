@@ -1,0 +1,71 @@
+{
+    "stage": "M3.3.4",
+    "simulation_only": true,
+    "analysis_type": "continuous_weight_interval_analysis",
+    "source_problems": 400,
+    "source_candidates": 8000,
+    "pareto_points_analyzed": 4576,
+    "grid_coverage_checks": 13728,
+    "overall": {
+        "pareto_points": 4576,
+        "supported_points": 2677,
+        "unsupported_points": 1899,
+        "discovered_grid_101": 2525,
+        "resolution_limited_points": 152,
+        "maximum_weighted_sum_coverage_percent": 58.50087412587413,
+        "actual_grid_101_coverage_percent": 55.17919580419581,
+        "supported_points_discovered_percent": 94.3220022413149
+    },
+    "pattern_results": [
+        {
+            "pattern": "independent",
+            "pareto_points": 401,
+            "supported_points": 307,
+            "unsupported_points": 94,
+            "discovered_grid_101": 307,
+            "resolution_limited_points": 0,
+            "maximum_weighted_sum_coverage_percent": 76.55860349127182,
+            "actual_grid_101_coverage_percent": 76.55860349127182,
+            "supported_points_discovered_percent": 100.0
+        },
+        {
+            "pattern": "positive_correlation",
+            "pareto_points": 175,
+            "supported_points": 170,
+            "unsupported_points": 5,
+            "discovered_grid_101": 170,
+            "resolution_limited_points": 0,
+            "maximum_weighted_sum_coverage_percent": 97.14285714285714,
+            "actual_grid_101_coverage_percent": 97.14285714285714,
+            "supported_points_discovered_percent": 100.0
+        },
+        {
+            "pattern": "convex_tradeoff",
+            "pareto_points": 2000,
+            "supported_points": 2000,
+            "unsupported_points": 0,
+            "discovered_grid_101": 1848,
+            "resolution_limited_points": 152,
+            "maximum_weighted_sum_coverage_percent": 100.0,
+            "actual_grid_101_coverage_percent": 92.4,
+            "supported_points_discovered_percent": 92.4
+        },
+        {
+            "pattern": "concave_tradeoff",
+            "pareto_points": 2000,
+            "supported_points": 200,
+            "unsupported_points": 1800,
+            "discovered_grid_101": 200,
+            "resolution_limited_points": 0,
+            "maximum_weighted_sum_coverage_percent": 10.0,
+            "actual_grid_101_coverage_percent": 10.0,
+            "supported_points_discovered_percent": 100.0
+        }
+    ],
+    "default_weight_evaluations": 400,
+    "numerical_tolerance": 1e-10,
+    "validation_failures": 0,
+    "network_integration_tested": false,
+    "statistical_significance_tested": false,
+    "analysis_passed": true
+}

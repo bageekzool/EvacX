@@ -1,0 +1,17 @@
+problem_id,solution_id,distance_value,risk_value,pareto_efficient,selected_by_weight_grid,optimal_for_some_grid_weight
+balanced_tradeoff,A,10.0,8.0,True,True,True
+balanced_tradeoff,B,14.0,4.0,True,True,True
+balanced_tradeoff,C,20.0,1.0,True,True,True
+dominant_solution,A,5.0,2.0,True,True,True
+dominant_solution,B,8.0,4.0,False,False,False
+dominant_solution,C,12.0,6.0,False,False,False
+conflicting_objectives,A,2.0,15.0,True,True,True
+conflicting_objectives,B,5.0,9.0,True,True,True
+conflicting_objectives,C,9.0,5.0,True,True,True
+conflicting_objectives,D,15.0,2.0,True,True,True
+unsupported_pareto_point,A,1.0,9.0,True,True,True
+unsupported_pareto_point,B,6.0,6.0,True,False,False
+unsupported_pareto_point,C,9.0,1.0,True,True,True
+equal_objective_values,A,5.0,5.0,True,True,True
+equal_objective_values,B,5.0,5.0,True,False,True
+equal_objective_values,C,8.0,8.0,False,False,False

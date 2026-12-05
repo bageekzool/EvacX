@@ -1,0 +1,22 @@
+{
+    "stage": "M4.1.4",
+    "simulation_only": true,
+    "graph_type": "abstract_synthetic_graph",
+    "scenarios": 6,
+    "weight_configurations": 3,
+    "algorithms": 2,
+    "policies": 3,
+    "snapshots": 126,
+    "search_evaluations": 252,
+    "policy_decisions": 378,
+    "zero_threshold_equivalence_checks": 126,
+    "maximum_objective_error": 0.0,
+    "baseline_preserved": true,
+    "synthetic_end_to_end_tested": true,
+    "real_road_integration_tested": false,
+    "vehicle_movement_simulated": false,
+    "physical_hazard_model": false,
+    "real_world_safety_validated": false,
+    "validation_failures": 0,
+    "simulation_passed": true
+}

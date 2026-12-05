@@ -1,0 +1,54 @@
+{
+    "stage": "M4.1.5",
+    "simulation_only": true,
+    "number_of_figures": 6,
+    "figure_dpi": 300,
+    "source_search_evaluations": 252,
+    "source_policy_decisions": 378,
+    "source_validation_passed": true,
+    "image_readability_passed": true,
+    "synthetic_graph_visualized": true,
+    "real_road_integration_tested": false,
+    "vehicle_movement_simulated": false,
+    "physical_hazard_model": false,
+    "real_world_safety_validated": false,
+    "figures": [
+        {
+            "filename": "01_synthetic_network.png",
+            "size_bytes": 176446,
+            "width_pixels": 2961,
+            "height_pixels": 1769
+        },
+        {
+            "filename": "02_temporal_objective.png",
+            "size_bytes": 191151,
+            "width_pixels": 2959,
+            "height_pixels": 1761
+        },
+        {
+            "filename": "03_algorithm_comparison.png",
+            "size_bytes": 74338,
+            "width_pixels": 2658,
+            "height_pixels": 1761
+        },
+        {
+            "filename": "04_dynamic_policy_comparison.png",
+            "size_bytes": 82899,
+            "width_pixels": 2959,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "05_weight_comparison.png",
+            "size_bytes": 112663,
+            "width_pixels": 3259,
+            "height_pixels": 1760
+        },
+        {
+            "filename": "06_hazard_comparison.png",
+            "size_bytes": 102821,
+            "width_pixels": 2959,
+            "height_pixels": 1760
+        }
+    ],
+    "visualization_passed": true
+}

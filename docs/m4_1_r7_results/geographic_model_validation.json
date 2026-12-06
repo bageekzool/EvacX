@@ -1,0 +1,727 @@
+{
+  "nodes": 3960,
+  "edges": 11271,
+  "scenarios": 6,
+  "validated_frames": 42,
+  "edge_display_evaluations": 473382,
+  "failed_frames": 0,
+  "simulation_only": true,
+  "geographic_display_validated": true,
+  "geographic_routing_validated": false,
+  "records": [
+    {
+      "scenario_id": "fire_increasing_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 0,
+      "intensity": 0.0,
+      "total_edges": 11271,
+      "affected_edges": 0,
+      "affected_percent": 0.0,
+      "display_counts": {
+        "normal": 11271,
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_increasing_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 1,
+      "intensity": 0.2,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_increasing_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 2,
+      "intensity": 0.4,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 662,
+        "medium": 44,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_increasing_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 3,
+      "intensity": 0.6,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 520,
+        "medium": 186,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_increasing_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 4,
+      "intensity": 0.8,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 386,
+        "medium": 276,
+        "high": 44,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_increasing_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 5,
+      "intensity": 0.9,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 351,
+        "medium": 285,
+        "high": 64,
+        "critical": 6
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_increasing_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 6,
+      "intensity": 1.0,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 315,
+        "medium": 277,
+        "high": 88,
+        "critical": 26
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_recovery_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 0,
+      "intensity": 0.1,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_recovery_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 1,
+      "intensity": 0.4,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 662,
+        "medium": 44,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_recovery_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 2,
+      "intensity": 0.7,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 455,
+        "medium": 239,
+        "high": 12,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_recovery_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 3,
+      "intensity": 1.0,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 315,
+        "medium": 277,
+        "high": 88,
+        "critical": 26
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_recovery_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 4,
+      "intensity": 0.6,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 520,
+        "medium": 186,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_recovery_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 5,
+      "intensity": 0.3,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_recovery_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 6,
+      "intensity": 0.0,
+      "total_edges": 11271,
+      "affected_edges": 0,
+      "affected_percent": 0.0,
+      "display_counts": {
+        "normal": 11271,
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_fluctuating_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 0,
+      "intensity": 0.2,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_fluctuating_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 1,
+      "intensity": 0.8,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 386,
+        "medium": 276,
+        "high": 44,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_fluctuating_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 2,
+      "intensity": 0.3,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_fluctuating_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 3,
+      "intensity": 1.0,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 315,
+        "medium": 277,
+        "high": 88,
+        "critical": 26
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_fluctuating_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 4,
+      "intensity": 0.5,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 592,
+        "medium": 114,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_fluctuating_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 5,
+      "intensity": 0.9,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 351,
+        "medium": 285,
+        "high": 64,
+        "critical": 6
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "fire_fluctuating_v1",
+      "hazard_type": "synthetic_fire",
+      "step": 6,
+      "intensity": 0.1,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_increasing_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 0,
+      "intensity": 0.0,
+      "total_edges": 11271,
+      "affected_edges": 0,
+      "affected_percent": 0.0,
+      "display_counts": {
+        "normal": 11271,
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_increasing_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 1,
+      "intensity": 0.2,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_increasing_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 2,
+      "intensity": 0.4,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 694,
+        "medium": 12,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_increasing_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 3,
+      "intensity": 0.6,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 650,
+        "medium": 56,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_increasing_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 4,
+      "intensity": 0.8,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 596,
+        "medium": 98,
+        "high": 12,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_increasing_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 5,
+      "intensity": 0.9,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 579,
+        "medium": 104,
+        "high": 21,
+        "critical": 2
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_increasing_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 6,
+      "intensity": 1.0,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 555,
+        "medium": 119,
+        "high": 26,
+        "critical": 6
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_recovery_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 0,
+      "intensity": 0.1,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_recovery_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 1,
+      "intensity": 0.4,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 694,
+        "medium": 12,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_recovery_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 2,
+      "intensity": 0.7,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 627,
+        "medium": 75,
+        "high": 4,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_recovery_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 3,
+      "intensity": 1.0,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 555,
+        "medium": 119,
+        "high": 26,
+        "critical": 6
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_recovery_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 4,
+      "intensity": 0.6,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 650,
+        "medium": 56,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_recovery_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 5,
+      "intensity": 0.3,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_recovery_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 6,
+      "intensity": 0.0,
+      "total_edges": 11271,
+      "affected_edges": 0,
+      "affected_percent": 0.0,
+      "display_counts": {
+        "normal": 11271,
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_fluctuating_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 0,
+      "intensity": 0.2,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_fluctuating_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 1,
+      "intensity": 0.8,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 596,
+        "medium": 98,
+        "high": 12,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_fluctuating_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 2,
+      "intensity": 0.3,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_fluctuating_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 3,
+      "intensity": 1.0,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 555,
+        "medium": 119,
+        "high": 26,
+        "critical": 6
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_fluctuating_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 4,
+      "intensity": 0.5,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 674,
+        "medium": 32,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_fluctuating_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 5,
+      "intensity": 0.9,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 579,
+        "medium": 104,
+        "high": 21,
+        "critical": 2
+      },
+      "validation_passed": true
+    },
+    {
+      "scenario_id": "flood_fluctuating_v1",
+      "hazard_type": "synthetic_flood",
+      "step": 6,
+      "intensity": 0.1,
+      "total_edges": 11271,
+      "affected_edges": 706,
+      "affected_percent": 6.263863011267856,
+      "display_counts": {
+        "normal": 10565,
+        "low": 706,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "validation_passed": true
+    }
+  ]
+}

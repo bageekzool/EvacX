@@ -32,3 +32,9 @@ reports/tables/*
 
 # Keep directory structure
 !.gitkeep
+
+# Private API configuration
+.streamlit/secrets.toml
+.env
+*.bak
+*.nav_backup

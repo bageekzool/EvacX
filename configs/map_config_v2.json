@@ -1,0 +1,15 @@
+{
+    "map_id": "kirsehir_city_v2",
+    "city": "Kirsehir",
+    "country": "Turkey",
+    "center_latitude": 39.1458,
+    "center_longitude": 34.1619,
+    "distance_m": 5000,
+    "dist_type": "bbox",
+    "network_type": "drive",
+    "simplify": true,
+    "retain_all": true,
+    "graphml_path": "data/raw/kirsehir_city_v2.graphml",
+    "metadata_path": "data/raw/kirsehir_city_v2_metadata.json",
+    "processed_path": "data/processed/kirsehir_city_v2_baseline.graphml"
+}

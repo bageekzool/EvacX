@@ -1,0 +1,32 @@
+{
+  "experiment": "geographic_baseline_benchmark",
+  "seed": 42,
+  "nodes": 3960,
+  "edges": 11271,
+  "largest_strong_component": 3941,
+  "test_cases": 100,
+  "total_searches": 200,
+  "maximum_objective_error": 0.0,
+  "expanded_nodes_reduction_percent": 77.4308110538795,
+  "algorithms": {
+    "Dijkstra": {
+      "validated_cases": 100,
+      "mean_objective": 15.403763349777646,
+      "mean_runtime_ms": 32.86904799810145,
+      "median_runtime_ms": 30.488100019283593,
+      "mean_expanded_nodes": 1956.96
+    },
+    "A* Cached": {
+      "validated_cases": 100,
+      "mean_objective": 15.403763349777646,
+      "mean_runtime_ms": 39.58619800105225,
+      "median_runtime_ms": 37.51729999203235,
+      "mean_expanded_nodes": 441.67
+    }
+  },
+  "failed_cases": 0,
+  "disaster_conditions_tested": false,
+  "simulation_only": true,
+  "route_geometry_exported": false,
+  "validation_passed": true
+}

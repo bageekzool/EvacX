@@ -1,17 +1,9 @@
-# -*- coding: utf-8 -*-
-
 import math
 
 import folium
 
 from app.components.map_view import get_edge_coordinates
-
-from src.multi_hazard_engine import (
-    MultiHazardConfig,
-    MultiHazardEngine,
-)
-
-from src.heuristics import haversine_distance
+from src.spatial_risk_field import SpatialRiskField
 
 
 COLORS = {
@@ -51,11 +43,11 @@ def create_geographic_risk_layer(
     intensity,
 ):
 
-    engine = MultiHazardEngine(
-        MultiHazardConfig(
-            radius_m=radius_m,
-            flood_shape=2.0,
-        )
+    field = SpatialRiskField(
+        latitude=center[0],
+        longitude=center[1],
+        radius_m=radius_m,
+        flood_shape=2.0,
     )
 
     groups = {
@@ -67,9 +59,6 @@ def create_geographic_risk_layer(
         name: 0
         for name in COLORS
     }
-
-    # Illustrative geographic overlay only.
-    # This does not modify graph costs or road availability.
 
     for u, v, key, data in graph.edges(
         keys=True,
@@ -86,16 +75,10 @@ def create_geographic_risk_layer(
         latitude = (first[0] + last[0]) / 2
         longitude = (first[1] + last[1]) / 2
 
-        distance = haversine_distance(
-            center[0],
-            center[1],
-            latitude,
-            longitude,
-        )
-
-        value = engine.evaluate_risk(
+        value = field.evaluate(
+            latitude=latitude,
+            longitude=longitude,
             hazard_type=hazard_type,
-            distance_m=distance,
             intensity=intensity,
         )
 

@@ -89,7 +89,7 @@ def render_navigation():
 
     with brand_col:
         st.empty()
-        
+
     with nav_col:
 
         page = option_menu(

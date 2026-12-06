@@ -301,4 +301,3 @@ def render_spatial_dashboard():
             f"Toplam çözüm değişimi: {total_switches}"
             f" | Zaman adımı: T{step}"
         )
-

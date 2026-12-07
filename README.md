@@ -1,63 +1,156 @@
 ﻿# Afet Tahliye Optimizasyonu
 
-## Proje Basligi
+## Proje Başlığı
 
-Coklu Afet Senaryolarinda Dinamik ve Risk Duyarli Arac Tahliye Rotasi Optimizasyonu
+Çoklu Afet Senaryolarında Dinamik ve Risk Duyarlı Araç Tahliye Rotası Optimizasyonu
 
 ## Project Title
 
 Dynamic and Risk-Aware Vehicle Evacuation Route Optimization Under Multiple Disaster Scenarios
 
-## Projenin Amaci
+## Projenin Amacı
 
-Gercek sehir yol aglari uzerinde sentetik afet senaryolarinda
-mesafe, risk ve yol kapanmalarini dikkate alan bir arac
-tahliye rotasi optimizasyon sistemi gelistirmek.
+Bu proje, gerçek şehir yol ağları ve sentetik afet
+senaryoları kullanılarak mesafe ve risk faktörlerinin
+optimizasyon sonuçları üzerindeki etkisini incelemek
+amacıyla geliştirilmiştir.
 
-## Temel Bilesenler
+Çalışmada farklı optimizasyon yöntemleri karşılaştırılmış,
+değişen risk koşulları altında dinamik karar politikaları
+değerlendirilmiştir.
 
-- OpenStreetMap ve OSMnx ile gercek yol agi
-- Yonlu ve agirlikli graf modeli
-- Dijkstra algoritmasi
-- A* algoritmasi
-- Risk ve mesafe tabanli maliyet fonksiyonu
-- Sentetik yangin ve sel senaryolari
-- Dinamik yeniden rota planlama
-- Karsilastirmali performans deneyleri
-- Harita ve sonuc gorsellestirme
+## Matematiksel Model
 
-## Ozgun Katki Hedefi
+- 0-1 Tam Sayılı Doğrusal Programlama
+- Ağırlıklı amaç fonksiyonu
+- Mesafe ve risk tabanlı maliyet modeli
+- Akış dengesi kısıtları
+- Risk ve uygunluk kısıtları
+- İkili karar değişkenleri
 
-Risk duyarli dinamik yeniden planlama politikasi gelistirmek
-ve standart yeniden planlama yontemleriyle karsilastirmak.
+## Kullanılan Optimizasyon Yöntemleri
 
-## Gelistirme Ortami
+- Dijkstra
+- A*
+- Tam Sayılı Doğrusal Programlama (SciPy / HiGHS)
+
+## Dinamik Karar Politikaları
+
+- Always Best
+- Threshold Based
+
+## Sentetik Afet Senaryoları
+
+Yangın ve sel için üç farklı senaryo tanımlanmıştır:
+
+- Artan Risk
+- İyileşen Risk
+- Dalgalanan Risk
+
+Toplam altı senaryo bulunmaktadır.
+
+## Kullanılan Veri Setleri
+
+| Veri seti | Düğüm | Kenar |
+|---|---:|---:|
+| Sentetik ağ | 400 | 1520 |
+| Kırşehir V1 | 784 | 2134 |
+| Kırşehir V2 | 3960 | 11271 |
+
+Gerçek yol ağı verileri OpenStreetMap üzerinden
+OSMnx kullanılarak elde edilmiştir.
+
+Afet ve risk değerleri sentetik olarak üretilmiştir.
+
+## Kullanılan Teknolojiler
 
 - Python 3.11.9
-- Windows
-- PowerShell
-- Visual Studio Code
+- NetworkX
+- OSMnx
+- NumPy
+- SciPy
+- Pandas
+- GeoPandas
+- Matplotlib
+- Plotly
+- Folium
+- Streamlit
+- Pytest
+- Git
+
+## Proje Klasör Yapısı
+
+    AfetTahliyeOptimizasyonu/
+    ├── app/
+    ├── configs/
+    ├── data/
+    │   ├── raw/
+    │   ├── processed/
+    │   └── scenarios/
+    ├── docs/
+    ├── experiments/
+    ├── reports/
+    ├── src/
+    ├── tests/
+    ├── requirements.txt
+    └── README.md
 
 ## Kurulum
+
+Windows PowerShell üzerinden:
 
     py -3.11 -m venv .venv
     .\.venv\Scripts\Activate.ps1
     python -m pip install -r requirements.txt
+    python -m pip check
 
-## Testler
+## Uygulamanın Çalıştırılması
 
-    python -m pytest tests/ -v
+    python -m streamlit run app/main.py --server.address localhost
 
-## Proje Durumu
+Uygulama yerel tarayıcı üzerinden görüntülenebilir.
 
-Gelistirme asamasinda.
+Harita altlıklarının görüntülenmesi internet bağlantısı
+gerektirebilir. CARTO API anahtarı zorunlu değildir;
+OpenStreetMap harita seçeneği kullanılabilir.
 
-## Sinirlamalar
+## Testlerin Çalıştırılması
 
-Bu proje egitim ve akademik arastirma amacli bir simulasyondur.
-Gercek afetlerde tahliye veya navigasyon sistemi olarak kullanilamaz.
+    python -m pytest tests/ -q
 
-## Veri Kaynagi
+Son doğrulamada 1280 otomatik test başarıyla tamamlanmıştır.
 
-OpenStreetMap contributors
+## Deneysel Çalışmalar
+
+- Referans algoritma karşılaştırmaları
+- Üç farklı problem ölçeğinde performans analizi
+- Dinamik risk senaryoları
+- Amaç fonksiyonu ağırlıklarının duyarlılık analizi
+- Karar politikalarının karşılaştırılması
+- Tam sayılı programlama modelinin doğrulanması
+- Çözüm süresi ve genişletilen düğüm sayısı analizi
+
+## Özgün Katkı
+
+Risk değerlerinin zamana bağlı olarak değiştiği koşullarda,
+eşik tabanlı karar politikasının çözüm değişimleri ve amaç
+fonksiyonu üzerindeki etkisinin incelenmesi amaçlanmıştır.
+
+## Modelin Sınırlılıkları
+
+- Afet senaryoları gerçek afet verilerine dayanmamaktadır.
+- Risk modelleri basitleştirilmiş matematiksel modellerdir.
+- Gerçek zamanlı trafik verileri kullanılmamaktadır.
+- Araçların fiziksel hareketi modellenmemektedir.
+- Çok araçlı trafik ve yol kapasitesi modellenmemektedir.
+- Zaman adımları fiziksel zaman birimine karşılık gelmemektedir.
+
+Bu uygulama yalnızca eğitim ve akademik araştırma amaçlıdır.
+Gerçek afetlerde tahliye veya navigasyon amacıyla
+kullanılmamalıdır.
+
+## Veri Kaynağı
+
+© OpenStreetMap contributors
+
 https://www.openstreetmap.org/copyright

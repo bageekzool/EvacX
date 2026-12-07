@@ -7,6 +7,11 @@ import streamlit as st
 
 from streamlit_folium import st_folium
 
+from app.components.geographic_solution import (
+    add_geographic_solution,
+    render_geographic_controls,
+)
+
 from app.components.geographic_risk_layer import create_geographic_risk_layer
 
 from app.components.geographic_hazard import create_hazard_layer
@@ -46,6 +51,7 @@ def create_geographic_figure(
     hazard_type="synthetic_fire",
     radius_m=600.0,
     intensity=0.0,
+    settings=None,
 ):
 
     road_map, edge_count = create_reference_map(
@@ -76,6 +82,18 @@ def create_geographic_figure(
         )
 
         display_layer.add_to(road_map)
+
+    add_geographic_solution(
+        road_map=road_map,
+        graph=graph,
+        first_point=first_point,
+        second_point=second_point,
+        hazard_center=hazard_center,
+        hazard_type=hazard_type,
+        radius_m=radius_m,
+        intensity=intensity,
+        settings=settings,
+    )
 
     if first_point is not None:
 
@@ -232,6 +250,8 @@ def render_geographic_view():
 
         st.success("İki referans noktası seçildi.")
 
+    settings = render_geographic_controls(scenario_id, step)
+
     road_map, edge_count = create_geographic_figure(
         graph=graph,
         mode=mode,
@@ -242,6 +262,7 @@ def render_geographic_view():
         hazard_type=scenario.hazard_type,
         radius_m=radius_m,
         intensity=intensity,
+        settings=settings,
     )
 
     event = st_folium(

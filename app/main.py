@@ -16,18 +16,11 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 
-from app.services.simulation_service import run_simulation
 from app.components.geographic_view import render_geographic_view
 from app.components.spatial_dashboard import render_spatial_dashboard
 
 from app.components.network_analysis import render_network_analysis
-from app.components.policy_comparison import (
-    compare_policies,
-    render_policy_comparison,
-)
 
-from app.components.metrics import render_snapshot_metrics
-from app.components.map_view import render_reference_map
 
 
 # =====================================================
@@ -143,12 +136,6 @@ def render_navigation():
 # HELPER FUNCTIONS
 # =====================================================
 
-def metric_value(value, unit="", digits=2):
-
-    if value is None or pd.isna(value):
-        return "—"
-
-    return f"{value:.{digits}f}{unit}"
 
 
 def apply_chart_style(fig, height=350):
@@ -189,148 +176,6 @@ def apply_chart_style(fig, height=350):
 # 2D SYNTHETIC NETWORK
 # =====================================================
 
-def create_network_figure(snapshot):
-
-    graph = snapshot["graph"]
-
-    selected = {
-        tuple(edge)
-        for edge in (
-            snapshot["selected_path"] or []
-        )
-    }
-
-    fig = go.Figure()
-
-    for u, v, key, data in graph.edges(
-        keys=True,
-        data=True,
-    ):
-
-        x1, y1 = POSITIONS[u]
-        x2, y2 = POSITIONS[v]
-
-        risk = float(data["risk"])
-
-        is_selected = (
-            u, v, key
-        ) in selected
-
-        if not data["feasible"]:
-            color = COLORS["danger"]
-
-        elif is_selected:
-            color = COLORS["primary"]
-
-        else:
-            color = "#64748b"
-
-        width = 5 if is_selected else 2
-
-        middle_x = (x1 + x2) / 2
-        middle_y = (y1 + y2) / 2
-
-        if graph.number_of_edges(u, v) > 1:
-
-            middle_y += (
-                0.14 if key == 0
-                else -0.14
-            )
-
-        fig.add_trace(
-            go.Scatter(
-                x=[x1, middle_x, x2],
-                y=[y1, middle_y, y2],
-                mode="lines",
-
-                line=dict(
-                    color=color,
-                    width=width,
-                ),
-
-                text=[
-                    (
-                        f"Kenar: {u} → {v} ({key})"
-                        f"<br>Sentetik risk: {risk:.3f}"
-                        f"<br>Uzunluk: "
-                        f"{data['length']:.0f} m"
-                        f"<br>Maliyet: "
-                        f"{data['combined_cost']:.4f}"
-                    )
-                ] * 3,
-
-                hoverinfo="text",
-                showlegend=False,
-            )
-        )
-
-    fig.add_trace(
-        go.Scatter(
-            x=[
-                POSITIONS[node][0]
-                for node in graph.nodes
-            ],
-
-            y=[
-                POSITIONS[node][1]
-                for node in graph.nodes
-            ],
-
-            mode="markers+text",
-
-            text=list(graph.nodes),
-
-            textposition="middle center",
-
-            textfont=dict(
-                size=14,
-                color="#f8fafc",
-            ),
-
-            marker=dict(
-                size=35,
-                color="#162133",
-                line=dict(
-                    color="#2dd4bf",
-                    width=2,
-                ),
-            ),
-
-            hoverinfo="text",
-            showlegend=False,
-        )
-    )
-
-    apply_chart_style(fig, height=470)
-
-    fig.update_layout(
-        dragmode="pan",
-
-        xaxis=dict(
-            showgrid=True,
-            gridcolor="#1e293b",
-            showticklabels=False,
-            zeroline=False,
-        ),
-
-        yaxis=dict(
-            showgrid=True,
-            gridcolor="#1e293b",
-            showticklabels=False,
-            zeroline=False,
-            scaleanchor="x",
-            scaleratio=1,
-        ),
-
-        margin=dict(
-            l=20,
-            r=20,
-            t=20,
-            b=20,
-        ),
-    )
-
-    return fig
 
 
 # =====================================================

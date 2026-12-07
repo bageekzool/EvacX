@@ -1,0 +1,166 @@
+{
+  "model": "binary_integer_linear_programming",
+  "solver": "SciPy milp / HiGHS",
+  "simulation_only": true,
+  "synthetic_graph": true,
+  "test_cases": 6,
+  "optimization_methods": 3,
+  "total_solves": 18,
+  "validation_passed": true,
+  "records": [
+    {
+      "hazard": "synthetic_fire",
+      "intensity": 0.0,
+      "integer_programming": {
+        "objective": 1.2000000000000002,
+        "selected_edges": [
+          [
+            "A",
+            "B",
+            0
+          ],
+          [
+            "B",
+            "C",
+            0
+          ],
+          [
+            "C",
+            "E",
+            0
+          ]
+        ],
+        "solver_status": 0,
+        "mip_gap": 0.0
+      },
+      "dijkstra_objective": 1.2000000000000002,
+      "astar_objective": 1.2000000000000002,
+      "validation_passed": true
+    },
+    {
+      "hazard": "synthetic_fire",
+      "intensity": 0.5,
+      "integer_programming": {
+        "objective": 1.5450000000000002,
+        "selected_edges": [
+          [
+            "A",
+            "D",
+            0
+          ],
+          [
+            "D",
+            "E",
+            0
+          ]
+        ],
+        "solver_status": 0,
+        "mip_gap": 0.0
+      },
+      "dijkstra_objective": 1.5450000000000002,
+      "astar_objective": 1.5450000000000002,
+      "validation_passed": true
+    },
+    {
+      "hazard": "synthetic_fire",
+      "intensity": 1.0,
+      "integer_programming": {
+        "objective": 1.77,
+        "selected_edges": [
+          [
+            "A",
+            "D",
+            0
+          ],
+          [
+            "D",
+            "E",
+            0
+          ]
+        ],
+        "solver_status": 0,
+        "mip_gap": 0.0
+      },
+      "dijkstra_objective": 1.77,
+      "astar_objective": 1.77,
+      "validation_passed": true
+    },
+    {
+      "hazard": "synthetic_flood",
+      "intensity": 0.0,
+      "integer_programming": {
+        "objective": 1.2000000000000002,
+        "selected_edges": [
+          [
+            "A",
+            "B",
+            0
+          ],
+          [
+            "B",
+            "C",
+            0
+          ],
+          [
+            "C",
+            "E",
+            0
+          ]
+        ],
+        "solver_status": 0,
+        "mip_gap": 0.0
+      },
+      "dijkstra_objective": 1.2000000000000002,
+      "astar_objective": 1.2000000000000002,
+      "validation_passed": true
+    },
+    {
+      "hazard": "synthetic_flood",
+      "intensity": 0.5,
+      "integer_programming": {
+        "objective": 1.4325,
+        "selected_edges": [
+          [
+            "A",
+            "D",
+            0
+          ],
+          [
+            "D",
+            "E",
+            0
+          ]
+        ],
+        "solver_status": 0,
+        "mip_gap": 0.0
+      },
+      "dijkstra_objective": 1.4325,
+      "astar_objective": 1.4325,
+      "validation_passed": true
+    },
+    {
+      "hazard": "synthetic_flood",
+      "intensity": 1.0,
+      "integer_programming": {
+        "objective": 1.5450000000000002,
+        "selected_edges": [
+          [
+            "A",
+            "D",
+            0
+          ],
+          [
+            "D",
+            "E",
+            0
+          ]
+        ],
+        "solver_status": 0,
+        "mip_gap": 0.0
+      },
+      "dijkstra_objective": 1.5450000000000002,
+      "astar_objective": 1.5450000000000002,
+      "validation_passed": true
+    }
+  ]
+}

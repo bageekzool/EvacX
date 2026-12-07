@@ -1,0 +1,94 @@
+{
+  "experiment": "unified_scale_benchmark",
+  "seed": 42,
+  "problem_scales": 3,
+  "cases_per_scale": 20,
+  "repetitions": 3,
+  "total_cases": 60,
+  "total_searches": 360,
+  "reference_method": "NetworkX",
+  "risk_conditions": "baseline_zero_risk",
+  "simulation_only": true,
+  "route_geometry_exported": false,
+  "validation_passed": true,
+  "records": [
+    {
+      "scale": "small",
+      "nodes": 400,
+      "edges": 1520,
+      "geographic_network": false,
+      "astar_heuristic": "zero",
+      "cache_setup_ms": 0.0,
+      "maximum_objective_error": 0.0,
+      "algorithms": {
+        "Dijkstra": {
+          "validated_cases": 20,
+          "total_searches": 60,
+          "mean_runtime_ms": 4.183740008738823,
+          "runtime_std_ms": 2.2937150932449697,
+          "mean_expanded_nodes": 192.5
+        },
+        "A*": {
+          "validated_cases": 20,
+          "total_searches": 60,
+          "mean_runtime_ms": 4.188989999238402,
+          "runtime_std_ms": 2.228167017984489,
+          "mean_expanded_nodes": 192.5
+        }
+      },
+      "validation_passed": true
+    },
+    {
+      "scale": "medium",
+      "nodes": 784,
+      "edges": 2134,
+      "geographic_network": true,
+      "astar_heuristic": "cached_geographic",
+      "cache_setup_ms": 8.302200003527105,
+      "maximum_objective_error": 0.0,
+      "algorithms": {
+        "Dijkstra": {
+          "validated_cases": 20,
+          "total_searches": 60,
+          "mean_runtime_ms": 7.057600005646236,
+          "runtime_std_ms": 2.584131335053772,
+          "mean_expanded_nodes": 390.9
+        },
+        "A*": {
+          "validated_cases": 20,
+          "total_searches": 60,
+          "mean_runtime_ms": 9.626430008211173,
+          "runtime_std_ms": 3.528379221253268,
+          "mean_expanded_nodes": 81.35
+        }
+      },
+      "validation_passed": true
+    },
+    {
+      "scale": "large",
+      "nodes": 3960,
+      "edges": 11271,
+      "geographic_network": true,
+      "astar_heuristic": "cached_geographic",
+      "cache_setup_ms": 49.78800000390038,
+      "maximum_objective_error": 0.0,
+      "algorithms": {
+        "Dijkstra": {
+          "validated_cases": 20,
+          "total_searches": 60,
+          "mean_runtime_ms": 32.00196000689175,
+          "runtime_std_ms": 11.708835734892714,
+          "mean_expanded_nodes": 1965.1
+        },
+        "A*": {
+          "validated_cases": 20,
+          "total_searches": 60,
+          "mean_runtime_ms": 38.08179000625387,
+          "runtime_std_ms": 4.209423058982031,
+          "mean_expanded_nodes": 380.9
+        }
+      },
+      "validation_passed": true
+    }
+  ]
+}

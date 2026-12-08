@@ -1,3 +1,4 @@
+import time
 # -*- coding: utf-8 -*-
 
 import math
@@ -5,7 +6,7 @@ import math
 import folium
 import streamlit as st
 
-from streamlit_folium import st_folium
+from app.components.stable_map import render_stable_map
 
 from app.components.geographic_solution import (
     add_geographic_solution,
@@ -240,18 +241,22 @@ def render_geographic_view():
 
     if first_point is None:
 
-        st.info("Haritada A referans noktasını seçiniz.")
+        st.info("Haritada ba\u015flang\u0131\u00e7 noktasını seçiniz.")
 
     elif second_point is None:
 
-        st.info("Haritada B referans noktasını seçiniz.")
+        st.info("Haritada hedef noktasını seçiniz.")
 
     else:
 
         st.success("İki referans noktası seçildi.")
 
-    settings = render_geographic_controls(scenario_id, step)
+    with st.expander("Model Ayarlar\u0131", expanded=False):
+        with st.form("evacx_model_settings"):
+            settings = render_geographic_controls(scenario_id, step)
+            st.form_submit_button("Ayarlar\u0131 Uygula")
 
+    render_started = time.perf_counter()
     road_map, edge_count = create_geographic_figure(
         graph=graph,
         mode=mode,
@@ -265,7 +270,9 @@ def render_geographic_view():
         settings=settings,
     )
 
-    event = st_folium(
+    print(f"EVACX_RENDER_TIMING: {(time.perf_counter() - render_started) * 1000:.2f} ms", flush=True)
+
+    event = render_stable_map(
         road_map,
         height=650,
         use_container_width=True,

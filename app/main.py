@@ -75,22 +75,38 @@ COLORS = {
 
 def render_navigation():
 
-    brand_col, nav_col = st.columns(
-        [1, 2.6],
+    brand, navigation = st.columns(
+        [1, 3],
         vertical_alignment="center",
+        gap="medium",
     )
 
-    with brand_col:
-        st.empty()
+    with brand:
 
-    with nav_col:
+        st.markdown(
+            """
+            <div style="
+                font-size: 32px;
+                font-weight: 800;
+                letter-spacing: -1.5px;
+                line-height: 1.2;
+                padding: 4px 0;
+                font-family: Inter, sans-serif;
+            ">
+                <span style="color:#f1f5f9;">Evac</span><span style="color:#2dd4bf;">X</span>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+
+    with navigation:
 
         page = option_menu(
             menu_title=None,
             options=[
-                PAGE_SIMULATION,
-                PAGE_ANALYSIS,
-                PAGE_SCENARIOS,
+                "Sim\u00fclasyon",
+                "Analizler",
+                "Senaryolar",
             ],
             icons=[
                 "diagram-3",
@@ -99,31 +115,29 @@ def render_navigation():
             ],
             orientation="horizontal",
             default_index=0,
-            key="main_navigation",
+            key="evacx_navigation",
             styles={
                 "container": {
-                    "padding": "5px!important",
-                    "background-color": "#0b1220",
-                    "border-radius": "12px",
+                    "padding": "0!important",
+                    "background-color": "transparent",
                 },
                 "icon": {
-                    "color": "#94a3b8",
                     "font-size": "16px",
                 },
                 "nav-link": {
-                    "color": "#94a3b8",
                     "font-size": "15px",
                     "font-weight": "600",
-                    "font-family": "Segoe UI, Arial, sans-serif",
                     "text-align": "center",
-                    "margin": "2px",
-                    "padding": "12px 15px",
-                    "--hover-color": "#162133",
+                    "color": "#94a3b8",
+                    "margin": "0px",
+                    "padding": "12px 16px",
+                    "border-radius": "8px",
+                    "--hover-color": "#172334",
                 },
                 "nav-link-selected": {
-                    "background-color": "#132d33",
+                    "background-color": "#133136",
                     "color": "#2dd4bf",
-                    "border-radius": "8px",
+                    "font-weight": "600",
                 },
             },
         )
@@ -131,6 +145,7 @@ def render_navigation():
     st.divider()
 
     return page
+
 
 # =====================================================
 # HELPER FUNCTIONS
@@ -205,168 +220,8 @@ def render_simulation():
 # =====================================================
 
 def render_analysis():
-    render_network_analysis()
-    st.divider()
-
-
-    st.subheader(
-        "Deneysel Performans Sonuçları"
-    )
-
-    archive = (
-        ROOT
-        / "docs"
-        / "m4_1_results"
-    )
-
-    report_path = (
-        archive
-        / "final_simulation_overall.csv"
-    )
-
-    summary_path = (
-        archive
-        / "final_simulation_summary.json"
-    )
-
-    if not report_path.is_file():
-
-        st.warning(
-            "Arşivlenmiş sonuç dosyası bulunamadı."
-        )
-
-        return
-
-    performance = pd.read_csv(report_path)
-
-    if summary_path.is_file():
-
-        import json
-
-        summary = json.loads(
-            summary_path.read_text(
-                encoding="utf-8-sig"
-            )
-        )
-
-        a, b, c = st.columns(3)
-
-        a.metric(
-            "Arama Değerlendirmesi",
-            summary["search_evaluations"],
-        )
-
-        b.metric(
-            "Politika Kararı",
-            summary["policy_decisions"],
-        )
-
-        c.metric(
-            "Doğrulama Hatası",
-            summary["validation_failures"],
-        )
-
-    labels = {
-        "always_best": "Always Best",
-        "threshold_0pct": "Threshold %0",
-        "threshold_5pct": "Threshold %5",
-    }
-
-    left, right = st.columns(2)
-
-    with left:
-
-        with st.container(border=True):
-
-            st.subheader(
-                "Çözüm Değişimleri"
-            )
-
-            chart = go.Figure(
-                go.Bar(
-                    x=performance["policy_id"].map(
-                        labels
-                    ),
-                    y=performance["switches"],
-                    marker_color=[
-                        "#64748b",
-                        "#94a3b8",
-                        "#14b8a6",
-                    ],
-                    text=performance["switches"],
-                    textposition="outside",
-                )
-            )
-
-            apply_chart_style(
-                chart,
-                height=340,
-            )
-
-            chart.update_layout(
-                yaxis_title="Değişim Sayısı"
-            )
-
-            st.plotly_chart(
-                chart,
-                use_container_width=True,
-            )
-
-    with right:
-
-        with st.container(border=True):
-
-            st.subheader(
-                "Amaç Fonksiyonu Farkı"
-            )
-
-            chart = go.Figure(
-                go.Bar(
-                    x=performance["policy_id"].map(
-                        labels
-                    ),
-
-                    y=performance[
-                        "pooled_relative_gap_percent"
-                    ],
-
-                    marker_color=[
-                        "#64748b",
-                        "#94a3b8",
-                        "#14b8a6",
-                    ],
-
-                    text=performance[
-                        "pooled_relative_gap_percent"
-                    ].round(4),
-
-                    textposition="outside",
-                )
-            )
-
-            apply_chart_style(
-                chart,
-                height=340,
-            )
-
-            chart.update_layout(
-                yaxis_title="Göreli Amaç Farkı (%)"
-            )
-
-            st.plotly_chart(
-                chart,
-                use_container_width=True,
-            )
-
-    st.dataframe(
-        performance,
-        hide_index=True,
-        use_container_width=True,
-    )
-
-    st.caption(
-        "M4.1.4 kontrollü sentetik ağ deneyleri."
-    )
+    from app.components.final_analysis import render_final_analysis
+    render_final_analysis()
 
 
 # =====================================================
@@ -374,122 +229,8 @@ def render_analysis():
 # =====================================================
 
 def render_scenarios():
-
-    from src.multi_scenario_loader import (
-        load_all_scenarios,
-    )
-
-    st.subheader(
-        "Senaryo Kütüphanesi"
-    )
-
-    scenarios = load_all_scenarios()
-
-    hazard_labels = {
-        "synthetic_fire": "Yangın",
-        "synthetic_flood": "Sel",
-    }
-
-    hazard_colors = {
-        "synthetic_fire": "#f97316",
-        "synthetic_flood": "#38bdf8",
-    }
-
-    scenario_labels = {
-        "increasing": "Artan Risk",
-        "recovery": "İyileşen Risk",
-        "fluctuating": "Dalgalanan Risk",
-    }
-
-    for hazard_type in (
-        "synthetic_fire",
-        "synthetic_flood",
-    ):
-
-        st.markdown(
-            f"### {hazard_labels[hazard_type]}"
-        )
-
-        columns = st.columns(3)
-
-        matching = [
-            scenario
-            for scenario in scenarios.values()
-            if scenario.hazard_type == hazard_type
-        ]
-
-        for column, scenario in zip(
-            columns,
-            matching,
-        ):
-
-            with column:
-
-                with st.container(border=True):
-
-                    profile = (
-                        scenario.scenario_id
-                        .split("_")[1]
-                    )
-
-                    title = scenario_labels.get(
-                        profile,
-                        scenario.scenario_id,
-                    )
-
-                    st.markdown(
-                        f"#### {title}"
-                    )
-
-                    timeline = (
-                        scenario.create_timeline()
-                    )
-
-                    frames = timeline.frames()
-
-                    chart = go.Figure(
-                        go.Scatter(
-                            x=[
-                                frame.step
-                                for frame in frames
-                            ],
-
-                            y=[
-                                frame.intensity
-                                for frame in frames
-                            ],
-
-                            mode="lines+markers",
-                            fill="tozeroy",
-
-                            line=dict(
-                                color=hazard_colors[
-                                    hazard_type
-                                ],
-                                width=3,
-                            ),
-                        )
-                    )
-
-                    apply_chart_style(
-                        chart,
-                        height=220,
-                    )
-
-                    chart.update_layout(
-                        yaxis_range=[0, 1.05],
-                        xaxis_title="Zaman Adımı",
-                        yaxis_title="Risk",
-                    )
-
-                    st.plotly_chart(
-                        chart,
-                        use_container_width=True,
-                    )
-
-                    st.caption(
-                        scenario.scenario_id
-                    )
+    from app.components.final_scenarios import render_final_scenarios
+    render_final_scenarios()
 
 
 # =====================================================

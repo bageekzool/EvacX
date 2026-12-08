@@ -198,3 +198,38 @@ hr {
         font-size: 22px;
     }
 }
+
+/* EvacX - Compact interface */
+
+.block-container {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+}
+
+[data-testid="stVerticalBlock"] {
+    gap: 0.8rem;
+}
+
+[data-testid="stHorizontalBlock"] {
+    gap: 1rem;
+}
+
+[data-testid="stExpander"] {
+    border-radius: 10px;
+    background-color: #131e30;
+}
+
+[data-testid="stAlert"] {
+    padding: 0.65rem 0.9rem;
+    border-radius: 8px;
+}
+
+[data-testid="stMarkdownContainer"] hr {
+    margin-top: 0.6rem;
+    margin-bottom: 0.6rem;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 1.65rem;
+    font-weight: 650;
+}

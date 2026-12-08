@@ -1,0 +1,103 @@
+{
+  "experiment": "one_factor_at_a_time",
+  "simulation_only": true,
+  "abstract_network": true,
+  "baseline": {
+    "scenario_id": "fire_increasing_v1",
+    "source_index": 0,
+    "target_index": 399,
+    "radius": 600,
+    "risk_weight": 0.6,
+    "algorithm": "Dijkstra",
+    "policy": "Threshold Based",
+    "threshold": 0.05
+  },
+  "total_experiments": 7,
+  "total_steps": 49,
+  "records": [
+    {
+      "experiment": "baseline",
+      "risk_weight": 0.6,
+      "radius_m": 600,
+      "threshold": 0.05,
+      "available_steps": 7,
+      "total_steps": 7,
+      "switches": 1,
+      "mean_distance_m": 3572.0391777165637,
+      "pooled_relative_gap_percent": 0.514023835557686,
+      "mean_runtime_ms": 8.010471422624375
+    },
+    {
+      "experiment": "risk_weight_40",
+      "risk_weight": 0.4,
+      "radius_m": 600,
+      "threshold": 0.05,
+      "available_steps": 7,
+      "total_steps": 7,
+      "switches": 1,
+      "mean_distance_m": 3558.378369506392,
+      "pooled_relative_gap_percent": 0.4314553601426953,
+      "mean_runtime_ms": 7.143228547647595
+    },
+    {
+      "experiment": "risk_weight_80",
+      "risk_weight": 0.8,
+      "radius_m": 600,
+      "threshold": 0.05,
+      "available_steps": 7,
+      "total_steps": 7,
+      "switches": 1,
+      "mean_distance_m": 3585.6999859267353,
+      "pooled_relative_gap_percent": 0.0,
+      "mean_runtime_ms": 24.2522285719003
+    },
+    {
+      "experiment": "radius_300",
+      "risk_weight": 0.6,
+      "radius_m": 300,
+      "threshold": 0.05,
+      "available_steps": 7,
+      "total_steps": 7,
+      "switches": 1,
+      "mean_distance_m": 3550.030532595992,
+      "pooled_relative_gap_percent": 0.6525072087171784,
+      "mean_runtime_ms": 8.893328585794993
+    },
+    {
+      "experiment": "radius_900",
+      "risk_weight": 0.6,
+      "radius_m": 900,
+      "threshold": 0.05,
+      "available_steps": 7,
+      "total_steps": 7,
+      "switches": 1,
+      "mean_distance_m": 3655.928711611993,
+      "pooled_relative_gap_percent": 0.649795678995906,
+      "mean_runtime_ms": 8.075814278397177
+    },
+    {
+      "experiment": "threshold_0",
+      "risk_weight": 0.6,
+      "radius_m": 600,
+      "threshold": 0.0,
+      "available_steps": 7,
+      "total_steps": 7,
+      "switches": 1,
+      "mean_distance_m": 3585.6999859267353,
+      "pooled_relative_gap_percent": 0.0,
+      "mean_runtime_ms": 11.924699979967304
+    },
+    {
+      "experiment": "threshold_10",
+      "risk_weight": 0.6,
+      "radius_m": 600,
+      "threshold": 0.1,
+      "available_steps": 7,
+      "total_steps": 7,
+      "switches": 1,
+      "mean_distance_m": 3558.378369506392,
+      "pooled_relative_gap_percent": 1.9229922662713181,
+      "mean_runtime_ms": 8.460285724140704
+    }
+  ]
+}

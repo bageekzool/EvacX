@@ -1,0 +1,38 @@
+:root {
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: #e2e8f0;
+  background: #0b1220;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button,
+select {
+  transition: background-color 0.15s;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

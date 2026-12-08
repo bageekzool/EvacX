@@ -1,0 +1,502 @@
+.app {
+  max-width: 1920px;
+  padding: 20px 28px;
+  margin: auto;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  padding: 15px 0 24px;
+  border-bottom: 1px solid #243247;
+  margin-bottom: 24px;
+}
+
+.brand {
+  font-size: 36px;
+  font-weight: 850;
+  letter-spacing: -2px;
+  color: #f8fafc;
+}
+
+.brand span {
+  color: #2dd4bf;
+}
+
+nav {
+  display: flex;
+  flex: 1;
+  gap: 10px;
+  justify-content: center;
+}
+
+nav button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  padding: 14px 28px;
+  border-radius: 9px;
+  font-weight: 600;
+}
+
+nav button:hover {
+  background: #172334;
+}
+
+nav button.active {
+  background: #133136;
+  color: #2dd4bf;
+}
+
+.connection {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #94a3b8;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #94a3b8;
+}
+
+.connected .status-dot {
+  background: #2dd4bf;
+}
+
+.connection.error .status-dot {
+  background: #ef4444;
+}
+
+.simulation {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.panel {
+  background: #131e30;
+  border: 1px solid #26364b;
+  border-radius: 12px;
+}
+
+.settings {
+  padding: 20px;
+}
+
+h2 {
+  margin: 0 0 22px;
+  font-size: 19px;
+}
+
+label {
+  display: block;
+  margin: 20px 0 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #334155;
+  border-radius: 7px;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #2dd4bf;
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #29374a;
+  margin: 24px 0;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+small,
+.muted {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.reset {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #2d4750;
+  background: #133136;
+  color: #2dd4bf;
+}
+
+.reset:hover {
+  background: #19444a;
+}
+
+.workspace {
+  min-width: 0;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.metric {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.metric span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.metric strong {
+  font-size: 25px;
+  color: #e2e8f0;
+}
+
+.map-panel {
+  overflow: hidden;
+}
+
+.map-header {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.map-header svg {
+  color: #2dd4bf;
+}
+
+.map-header .muted {
+  margin-left: auto;
+}
+
+.map-container {
+  width: 100%;
+  height: max(460px, 65vh);
+  background: #172334;
+  isolation: isolate;
+}
+
+.content-page {
+  padding: 24px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 15px;
+  border-bottom: 1px solid #29374a;
+  text-align: left;
+}
+
+th {
+  color: #2dd4bf;
+  background: #0f172a;
+}
+
+footer {
+  padding: 22px 0;
+  text-align: center;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.error:not(.connection) {
+  padding: 12px;
+  color: #fca5a5;
+}
+
+@media (max-width: 1000px) {
+  .simulation {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  nav button {
+    padding: 12px;
+  }
+
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 12px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+  }
+
+  .map-header {
+    flex-wrap: wrap;
+  }
+}
+.engine-results {
+  padding: 22px;
+  margin-top: 20px;
+}
+
+.node-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: end;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.node-controls input {
+  width: 100%;
+  padding: 12px;
+  background: #0f172a;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+.selected-row {
+  background: #133136;
+  color: #2dd4bf;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .node-controls {
+    grid-template-columns: 1fr;
+  }
+}
+.view-switch {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.view-switch button {
+  flex: 1;
+  border: 1px solid #26364b;
+  border-radius: 8px;
+  padding: 13px;
+  background: #131e30;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.view-switch button.active {
+  color: #2dd4bf;
+  background: #133136;
+  border-color: #24545a;
+}
+
+.view-hidden {
+  display: none !important;
+}
+
+.synthetic-network {
+  overflow: hidden;
+  background: #0b1220;
+  border: 1px solid #26364b;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.network-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 680px;
+}
+
+.network-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px;
+  border-top: 1px solid #26364b;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.network-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.network-legend i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.engine-results {
+  margin-top: 0;
+}
+
+/* EvacX interactive network */
+
+.network-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 60vh;
+}
+
+.interactive-node {
+  cursor: pointer;
+  outline: none;
+}
+
+.interactive-node:hover circle:last-of-type,
+.interactive-node:focus circle:last-of-type {
+  fill: #ffffff;
+  stroke: #2dd4bf;
+  stroke-width: 3;
+}
+
+.simulation-actions {
+  display: flex;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.simulation-actions button {
+  flex: 1;
+}
+
+.network-legend {
+  padding: 12px;
+}
+
+.engine-results details {
+  margin: 20px 0;
+}
+
+
+/* EvacX scientific analysis */
+
+.analysis-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.analysis-heading h2 {
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.analysis-section {
+  padding: 24px;
+}
+
+.analysis-section h3 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.analysis-section th {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.analysis-section td {
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.analysis-bar-row {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) 85px;
+  gap: 16px;
+  align-items: center;
+  margin: 18px 0;
+  font-size: 14px;
+}
+
+.analysis-bar-track {
+  height: 26px;
+  border-radius: 5px;
+  background: #0b1220;
+  overflow: hidden;
+}
+
+.analysis-bar-fill {
+  height: 100%;
+  border-radius: 5px;
+}
+
+.analysis-note {
+  border-left: 3px solid #2dd4bf;
+  padding: 10px 16px;
+  margin: 20px 0 0;
+  color: #94a3b8;
+  line-height: 1.7;
+  font-size: 13px;
+  background: #0f172a;
+}
+
+.validation-pass {
+  color: #2dd4bf;
+  font-weight: 600;
+}
+

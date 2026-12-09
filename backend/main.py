@@ -61,3 +61,11 @@ app.include_router(simulation_router)
 
 from backend.analysis import router as analysis_router
 app.include_router(analysis_router)
+
+
+from backend.geographic import router as geographic_router
+app.include_router(geographic_router)
+
+
+from backend.geographic_solution import router as geographic_solution_router
+app.include_router(geographic_solution_router)

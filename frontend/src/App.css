@@ -500,3 +500,37 @@ button:disabled {
   font-weight: 600;
 }
 
+.geographic-description {
+  padding: 12px 16px;
+  border-top: 1px solid #26364b;
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.geographic-description p {
+  margin: 4px 0;
+}
+
+
+/* Geographic academic optimization */
+
+.geographic-run-controls {
+  padding: 12px 16px;
+}
+
+.geographic-run-controls .reset {
+  max-width: 340px;
+}
+
+.geographic-run-controls p {
+  margin: 8px 0 0;
+}
+
+.geographic-results {
+  padding: 18px;
+}
+
+.geographic-results h3 {
+  margin-top: 0;
+}

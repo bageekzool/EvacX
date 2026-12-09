@@ -1,10 +1,17 @@
+import { useGeographicStudy } from './useGeographicStudy'
+import {
+  GeographicRunControls,
+  GeographicSolutionLayer,
+  GeographicMetrics,
+} from './GeographicSolution'
+
+import GeographicLayers from './GeographicLayers'
 import AnalysisPage from './AnalysisPage'
 import SimulationResults from './SimulationResults'
 import { useEffect, useState } from 'react'
 import {
   MapContainer,
   TileLayer,
-  Circle,
   CircleMarker,
   Tooltip,
   useMapEvents,
@@ -125,6 +132,18 @@ function App() {
   )
 
   const intensity = scenario?.intensities[step]
+
+  const geographicStudy = useGeographicStudy({
+    points,
+    scenarioId,
+    radius,
+    riskWeight,
+    algorithm,
+    policy,
+    threshold,
+    step,
+  })
+
 
   function selectPoint(point: Point) {
     setPoints(previous =>
@@ -291,7 +310,7 @@ function App() {
             </button>
 
             <p className="muted">
-              Akademik simülasyon — arayüz testi
+              Akademik simülasyon
             </p>
 
           </aside>
@@ -360,6 +379,8 @@ function App() {
                 </span>
               </div>
 
+              <GeographicRunControls study={geographicStudy} />
+
               <MapContainer
                 center={CENTER}
                 zoom={14}
@@ -378,28 +399,17 @@ function App() {
                   visible={view === 'geographic'}
                 />
 
-                
-                {/* EVACX_SCENARIO_PREVIEW */}
 
-                {intensity !== undefined && intensity > 0 &&
-                  [1, 0.65, 0.3].map(factor => (
-                    <Circle
-                      key={factor}
-                      center={CENTER}
-                      radius={radius * factor}
-                      interactive={false}
-                      pathOptions={{
-                        color: scenarioId.startsWith('flood')
-                          ? '#3b82f6'
-                          : '#ef4444',
-                        weight: 1,
-                        opacity: 0.6,
-                        fillOpacity: 0.14 * intensity,
-                        dashArray: '6 4',
-                      }}
-                    />
-                  ))
-                }
+
+                <GeographicLayers
+                  scenarioId={scenarioId}
+                  radius={radius}
+                  step={step}
+                />
+
+                <GeographicSolutionLayer
+                  frame={geographicStudy.frame}
+                />
 
                 {points.map((point, index) => (
                   <CircleMarker
@@ -423,9 +433,15 @@ function App() {
 
               </MapContainer>
 
+              <GeographicMetrics study={geographicStudy} />
+
+
+
+
+
             </div>
 
-          
+
             <div hidden={view !== "synthetic"}>
 <SimulationResults
               scenarioId={scenarioId}

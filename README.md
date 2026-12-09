@@ -1,4 +1,91 @@
-﻿# Afet Tahliye Optimizasyonu
+## EvacX - React ve FastAPI
+
+### Projenin Amaci
+
+EvacX, coklu afet senaryolarinda dinamik ve risk
+duyarli optimizasyon modellerinin akademik olarak
+incelenmesi icin gelistirilmistir.
+
+### Kullanilan Teknolojiler
+
+- Frontend: React, TypeScript, Vite
+- Backend: Python, FastAPI, Uvicorn
+- Harita: Leaflet, React Leaflet, OpenStreetMap
+- Optimizasyon: Dijkstra, A*, Binary Integer Linear Programming
+- Matematiksel dogrulama: SciPy / HiGHS, NetworkX
+- Test: pytest, TypeScript, oxlint
+
+### Kurulum
+
+Python 3.11 ve uyumlu bir Node.js LTS surumu gereklidir.
+
+Proje ana klasorunde:
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements-react.txt
+npm.cmd --prefix frontend ci
+```
+
+### Backend Calistirma
+
+Terminal 1:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+```
+
+### Frontend Calistirma
+
+Terminal 2:
+
+```powershell
+npm.cmd --prefix frontend run dev -- --host 127.0.0.1 --port 5173 --strictPort
+```
+
+Uygulama: http://127.0.0.1:5173
+
+API dokumantasyonu: http://127.0.0.1:8000/docs
+
+### Uygulama Modulleri
+
+- Kirsehir: Kayitli cografi ag ve akademik senaryolar
+- Dinamik Optimizasyon: 400 dugumlu sentetik deney agi
+- Analizler: Algoritma, olcek ve MILP karsilastirmalari
+- Senaryolar: Alti sentetik afet senaryosu
+- Duyarlilik Analizi: Uc parametre, yedi deney
+
+### Testler
+
+```powershell
+python -m pytest tests/ -q
+npm.cmd --prefix frontend run build
+npm.cmd --prefix frontend run lint
+python -m pip check
+```
+
+### Veri Gereksinimleri
+
+Cografi gosterim icin data/processed klasorundeki
+GraphML dosyalari gereklidir. Bu dosyalar teslim
+paketine dahil edilmelidir.
+
+### Sinirlamalar
+
+Risk verileri sentetiktir. Zaman adimlari gercek
+zamanli afet tahmini degildir.
+
+Uygulama akademik deney ve model dogrulama amaclidir.
+Gercek afet kosullarinda dogrulanmamistir ve gercek
+tahliye veya navigasyon hizmeti olarak kullanilamaz.
+
+Onceki Streamlit arayuzu yedek olarak korunmustur.
+
+---
+
+# Afet Tahliye Optimizasyonu
 
 ## Proje Başlığı
 

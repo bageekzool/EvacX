@@ -30,7 +30,7 @@ type Props = {
   step: number
 }
 
-const API = 'http://127.0.0.1:8000/api/geographic'
+const API = '/api/geographic'
 
 const COLORS: Record<Category, string> = {
   normal: '#64748b',

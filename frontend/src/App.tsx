@@ -1,8 +1,33 @@
-﻿import { useEffect, useState } from 'react'
-import { Activity, BarChart3, Layers } from 'lucide-react'
-import SimulationResults from './SimulationResults'
+import { useGeographicStudy } from './useGeographicStudy'
+import {
+  GeographicRunControls,
+  GeographicSolutionLayer,
+  GeographicMetrics,
+} from './GeographicSolution'
+
+import GeographicLayers from './GeographicLayers'
 import AnalysisPage from './AnalysisPage'
+import SimulationResults from './SimulationResults'
+import { useEffect, useState } from 'react'
+import {
+  MapContainer,
+  TileLayer,
+  CircleMarker,
+  Tooltip,
+  useMapEvents,
+} from 'react-leaflet'
+import {
+  Map,
+  BarChart3,
+  Layers,
+  RotateCcw,
+  Activity,
+} from 'lucide-react'
+
+import 'leaflet/dist/leaflet.css'
 import './App.css'
+
+type Point = [number, number]
 
 type Scenario = {
   id: string
@@ -12,7 +37,11 @@ type Scenario = {
 
 type Page = 'Simülasyon' | 'Analizler' | 'Senaryolar'
 
-const labels: Record<string, string> = {
+const API = '/api'
+
+const CENTER: Point = [39.1458, 34.1619]
+
+const LABELS: Record<string, string> = {
   fire_increasing_v1: 'Yangın - Artan Risk',
   fire_recovery_v1: 'Yangın - İyileşen Risk',
   fire_fluctuating_v1: 'Yangın - Dalgalanan Risk',
@@ -21,22 +50,61 @@ const labels: Record<string, string> = {
   flood_fluctuating_v1: 'Sel - Dalgalanan Risk',
 }
 
-export default function App() {
+function MapEvents({
+  onSelect,
+  visible,
+}: {
+  onSelect: (point: Point) => void
+  visible: boolean
+}) {
+  const map = useMapEvents({
+    click(event) {
+      onSelect([
+        event.latlng.lat,
+        event.latlng.lng,
+      ])
+    },
+  })
+
+  useEffect(() => {
+    if (visible) {
+      const id = requestAnimationFrame(() => {
+        map.invalidateSize()
+      })
+
+      return () => cancelAnimationFrame(id)
+    }
+  }, [map, visible])
+
+  return null
+}
+
+function App() {
   const [page, setPage] = useState<Page>('Simülasyon')
+  const [view, setView] = useState<
+    'geographic' | 'synthetic'
+  >('geographic')
+
   const [scenarios, setScenarios] = useState<Scenario[]>([])
-  const [scenarioId, setScenarioId] = useState('fire_increasing_v1')
+  const [scenarioId, setScenarioId] = useState(
+    'fire_increasing_v1'
+  )
+
   const [step, setStep] = useState(0)
   const [radius, setRadius] = useState(600)
   const [riskWeight, setRiskWeight] = useState(60)
   const [algorithm, setAlgorithm] = useState('Dijkstra')
   const [policy, setPolicy] = useState('Threshold Based')
   const [threshold, setThreshold] = useState(5)
+
+  const [points, setPoints] = useState<Point[]>([])
+  const [apiStatus, setApiStatus] = useState('loading')
   const [error, setError] = useState('')
 
   useEffect(() => {
     const controller = new AbortController()
 
-    fetch('/api/scenarios', {
+    fetch(`${API}/scenarios`, {
       signal: controller.signal,
     })
       .then(response => {
@@ -45,9 +113,13 @@ export default function App() {
         }
         return response.json()
       })
-      .then(data => setScenarios(data.scenarios))
+      .then(data => {
+        setScenarios(data.scenarios)
+        setApiStatus('connected')
+      })
       .catch(err => {
         if (err.name !== 'AbortError') {
+          setApiStatus('error')
           setError(String(err))
         }
       })
@@ -55,39 +127,82 @@ export default function App() {
     return () => controller.abort()
   }, [])
 
+  const scenario = scenarios.find(
+    item => item.id === scenarioId
+  )
+
+  const intensity = scenario?.intensities[step]
+
+  const geographicStudy = useGeographicStudy({
+    points,
+    scenarioId,
+    radius,
+    riskWeight,
+    algorithm,
+    policy,
+    threshold,
+    step,
+  })
+
+
+  function selectPoint(point: Point) {
+    setPoints(previous =>
+      previous.length < 2
+        ? [...previous, point]
+        : previous
+    )
+  }
+
   return (
     <div className="app">
 
       <header className="navbar">
-        <div className="brand">Evac<span>X</span></div>
+
+        <div className="brand">
+          Evac<span>X</span>
+        </div>
 
         <nav>
-          {([
-            ['Simülasyon', Activity],
-            ['Analizler', BarChart3],
-            ['Senaryolar', Layers],
-          ] as const).map(([name, Icon]) => (
-            <button
-              key={name}
-              className={page === name ? 'active' : ''}
-              onClick={() => setPage(name)}
-            >
-              <Icon size={18} />
-              {name}
-            </button>
-          ))}
+          <button
+            className={page === 'Simülasyon' ? 'active' : ''}
+            onClick={() => setPage('Simülasyon')}
+          >
+            <Map size={18} />
+            Simülasyon
+          </button>
+
+          <button
+            className={page === 'Analizler' ? 'active' : ''}
+            onClick={() => setPage('Analizler')}
+          >
+            <BarChart3 size={18} />
+            Analizler
+          </button>
+
+          <button
+            className={page === 'Senaryolar' ? 'active' : ''}
+            onClick={() => setPage('Senaryolar')}
+          >
+            <Layers size={18} />
+            Senaryolar
+          </button>
         </nav>
 
-        <span className="connection">
-          Akademik Demo
-        </span>
+        <div className={`connection ${apiStatus}`}>
+          <span className="status-dot" />
+          {apiStatus === 'connected'
+            ? 'API Bağlı'
+            : apiStatus === 'error'
+              ? 'Bağlantı Hatası'
+              : 'Bağlanıyor'}
+        </div>
+
       </header>
 
-      {error && <p className="error">{error}</p>}
+      {error && <div className="error">{error}</div>}
 
-      <main hidden={page !== 'Simülasyon'}>
-
-        <div className="simulation">
+      {page === 'Simülasyon' && (
+        <main className="simulation">
 
           <aside className="panel settings">
 
@@ -98,15 +213,17 @@ export default function App() {
             <select
               value={scenarioId}
               onChange={e => setScenarioId(e.target.value)}
+              disabled={!scenarios.length}
             >
               {scenarios.map(item => (
                 <option key={item.id} value={item.id}>
-                  {labels[item.id] ?? item.id}
+                  {LABELS[item.id] ?? item.id}
                 </option>
               ))}
             </select>
 
             <label>Zaman Adımı — T{step}</label>
+
             <input
               type="range"
               min={0}
@@ -115,7 +232,13 @@ export default function App() {
               onChange={e => setStep(Number(e.target.value))}
             />
 
+            <div className="range-labels">
+              <span>T0</span>
+              <span>T6</span>
+            </div>
+
             <label>Sentetik Etki Alanı — {radius} m</label>
+
             <input
               type="range"
               min={100}
@@ -161,9 +284,7 @@ export default function App() {
                 onChange={e => setRiskWeight(Number(e.target.value))}
               />
 
-              <small>
-                Mesafe ağırlığı: %{100 - riskWeight}
-              </small>
+              <small>Mesafe ağırlığı: %{100 - riskWeight}</small>
 
               <label>Değişim Eşiği — %{threshold}</label>
 
@@ -178,11 +299,151 @@ export default function App() {
 
             </details>
 
+            <hr />
+
+            <button
+              className="reset"
+              onClick={() => setPoints([])}
+            >
+              <RotateCcw size={16} />
+              Seçimi Temizle
+            </button>
+
+            <p className="muted">
+              Akademik simülasyon
+            </p>
+
           </aside>
 
           <section className="workspace">
 
-            <SimulationResults
+            <div className="view-switch">
+              <button
+                className={view === 'geographic' ? 'active' : ''}
+                onClick={() => setView('geographic')}
+              >
+                Kırşehir Haritası
+              </button>
+
+              <button
+                className={view === 'synthetic' ? 'active' : ''}
+                onClick={() => setView('synthetic')}
+              >
+                Dinamik Optimizasyon
+              </button>
+            </div>
+
+            <div className={
+              view === 'geographic'
+                ? 'metrics'
+                : 'view-hidden'
+            }>
+
+              <div className="panel metric">
+                <span>Zaman Adımı</span>
+                <strong>T{step}</strong>
+              </div>
+
+              <div className="panel metric">
+                <span>Risk Şiddeti</span>
+                <strong>
+                  {intensity === undefined
+                    ? '—'
+                    : intensity.toFixed(2)}
+                </strong>
+              </div>
+
+              <div className="panel metric">
+                <span>Seçilen Nokta</span>
+                <strong>{points.length} / 2</strong>
+              </div>
+
+              <div className="panel metric">
+                <span>Algoritma</span>
+                <strong>{algorithm}</strong>
+              </div>
+
+            </div>
+
+            <div className={
+              view === 'geographic'
+                ? 'panel map-panel'
+                : 'view-hidden'
+            }>
+
+              <div className="map-header">
+                <Activity size={18} />
+                <strong>Kırşehir - Sentetik Senaryo</strong>
+                <span className="muted">
+                  Gerçek afet verisi değildir
+                </span>
+              </div>
+
+              <GeographicRunControls study={geographicStudy} />
+
+              <MapContainer
+                center={CENTER}
+                zoom={14}
+                preferCanvas={true}
+                scrollWheelZoom={true}
+                className="map-container"
+              >
+
+                <TileLayer
+                  url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+                  attribution="&copy; OpenStreetMap contributors"
+                />
+
+                <MapEvents
+                  onSelect={selectPoint}
+                  visible={view === 'geographic'}
+                />
+
+
+
+                <GeographicLayers
+                  scenarioId={scenarioId}
+                  radius={radius}
+                  step={step}
+                />
+
+                <GeographicSolutionLayer
+                  frame={geographicStudy.frame}
+                />
+
+                {points.map((point, index) => (
+                  <CircleMarker
+                    key={index}
+                    center={point}
+                    radius={8}
+                    pathOptions={{
+                      color: '#ffffff',
+                      weight: 2,
+                      fillColor: index === 0
+                        ? '#14b8a6'
+                        : '#3b82f6',
+                      fillOpacity: 1,
+                    }}
+                  >
+                    <Tooltip permanent>
+                      Referans {index === 0 ? 'A' : 'B'}
+                    </Tooltip>
+                  </CircleMarker>
+                ))}
+
+              </MapContainer>
+
+              <GeographicMetrics study={geographicStudy} />
+
+
+
+
+
+            </div>
+
+
+            <div hidden={view !== "synthetic"}>
+<SimulationResults
               scenarioId={scenarioId}
               step={step}
               radius={radius}
@@ -191,12 +452,12 @@ export default function App() {
               policy={policy}
               threshold={threshold}
             />
+            </div>
 
           </section>
 
-        </div>
-
-      </main>
+        </main>
+      )}
 
       {page === 'Analizler' && <AnalysisPage />}
 
@@ -215,10 +476,11 @@ export default function App() {
                   ))}
                 </tr>
               </thead>
+
               <tbody>
                 {scenarios.map(item => (
                   <tr key={item.id}>
-                    <td>{labels[item.id] ?? item.id}</td>
+                    <td>{LABELS[item.id] ?? item.id}</td>
                     {item.intensities.map((value, i) => (
                       <td key={i}>{value.toFixed(2)}</td>
                     ))}
@@ -228,13 +490,19 @@ export default function App() {
             </table>
           </div>
 
+          <p className="muted">
+            Risk değerleri sentetik simülasyon verileridir.
+          </p>
+
         </section>
       )}
 
       <footer>
-        EvacX · Akademik simülasyon · Gerçek afet verisi değildir.
+        EvacX · Akademik Optimizasyon Projesi
       </footer>
 
     </div>
   )
 }
+
+export default App

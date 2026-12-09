@@ -1,4 +1,4 @@
-﻿# Virtual environment
+# Virtual environment
 .venv/
 venv/
 
@@ -38,3 +38,6 @@ reports/tables/*
 .env
 *.bak
 *.nav_backup
+
+# Academic geographic dataset
+!data/processed/kirsehir_city_v2_baseline.graphml

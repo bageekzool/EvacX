@@ -87,7 +87,7 @@ export default function AnalysisPage() {
   useEffect(() => {
     const controller = new AbortController()
 
-    fetch('http://127.0.0.1:8000/api/analysis', {
+    fetch('/api/analysis', {
       signal: controller.signal,
     })
       .then(response => {

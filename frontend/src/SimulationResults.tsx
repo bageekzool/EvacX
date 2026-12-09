@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 
 import SyntheticNetwork, {
   type NetworkData,
@@ -36,7 +36,7 @@ type ResultData = {
   abstract_network: boolean
 }
 
-const API = 'http://127.0.0.1:8000/api'
+const API = '/api'
 
 function format(value: number | null, digits = 2) {
   return value === null ? '—' : value.toFixed(digits)
